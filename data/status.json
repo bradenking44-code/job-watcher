@@ -1,12 +1,207 @@
 {
-  "run_time": "2026-11-29T20:32:36Z",
+  "run_time": "2026-11-30T04:16:09Z",
   "run_date": "2026-11-29",
   "first_run_date": "2026-11-09",
   "days_with_success": 21,
-  "open": 4797,
-  "new_today": 0,
-  "new_today_ids": [],
-  "removed_today": 20,
+  "open": 4796,
+  "new_today": 194,
+  "new_today_ids": [
+    "walmart:R-2592737",
+    "walmart:R-2615344",
+    "walmart:R-2629895",
+    "walmart:R-2716712",
+    "walmart:R-2719736",
+    "walmart:R-2720773",
+    "walmart:R-2721835",
+    "walmart:R-2722242",
+    "walmart:R-2722676",
+    "walmart:R-2722678",
+    "walmart:R-2723277",
+    "walmart:R-2723873",
+    "walmart:R-2724179",
+    "walmart:R-2724180",
+    "walmart:R-2724181",
+    "walmart:R-2724183",
+    "walmart:R-2724185",
+    "walmart:R-2724196",
+    "walmart:R-2724197",
+    "walmart:R-2724200",
+    "walmart:R-2724201",
+    "walmart:R-2724211",
+    "walmart:R-2724213",
+    "walmart:R-2724220",
+    "walmart:R-2724223",
+    "walmart:R-2724224",
+    "walmart:R-2724227",
+    "walmart:R-2724228",
+    "walmart:R-2724232",
+    "walmart:R-2724233",
+    "walmart:R-2724242",
+    "walmart:R-2724245",
+    "walmart:R-2724253",
+    "walmart:R-2724258",
+    "walmart:R-2724260",
+    "walmart:R-2724263",
+    "walmart:R-2724265",
+    "walmart:R-2724271",
+    "walmart:R-2724273",
+    "walmart:R-2724286",
+    "walmart:R-2724292",
+    "walmart:R-2724295",
+    "walmart:R-2724303",
+    "walmart:R-2724304",
+    "walmart:R-2724305",
+    "walmart:R-2724308",
+    "walmart:R-2724316",
+    "walmart:R-2724317",
+    "walmart:R-2724319",
+    "walmart:R-2724320",
+    "walmart:R-2724322",
+    "walmart:R-2724329",
+    "walmart:R-2724330",
+    "walmart:R-2724333",
+    "walmart:R-2724336",
+    "walmart:R-2724337",
+    "walmart:R-2724338",
+    "walmart:R-2724342",
+    "walmart:R-2724347",
+    "walmart:R-2724348",
+    "walmart:R-2724350",
+    "walmart:R-2724352",
+    "walmart:R-2724354",
+    "walmart:R-2724355",
+    "walmart:R-2724357",
+    "walmart:R-2724358",
+    "walmart:R-2724359",
+    "walmart:R-2724362",
+    "walmart:R-2724364",
+    "walmart:R-2724365",
+    "walmart:R-2724366",
+    "walmart:R-2724369",
+    "walmart:R-2724370",
+    "walmart:R-2724373",
+    "walmart:R-2724375",
+    "walmart:R-2724380",
+    "walmart:R-2724381",
+    "walmart:R-2724382",
+    "walmart:R-2724385",
+    "walmart:R-2724386",
+    "walmart:R-2724389",
+    "walmart:R-2724390",
+    "walmart:R-2724392",
+    "walmart:R-2724394",
+    "walmart:R-2724395",
+    "walmart:R-2724399",
+    "walmart:R-2724400",
+    "walmart:R-2724404",
+    "walmart:R-2724406",
+    "walmart:R-2724411",
+    "walmart:R-2724412",
+    "walmart:R-2724416",
+    "walmart:R-2724422",
+    "walmart:R-2724424",
+    "walmart:R-2724426",
+    "walmart:R-2724427",
+    "walmart:R-2724432",
+    "walmart:R-2724433",
+    "walmart:R-2724436",
+    "walmart:R-2724437",
+    "walmart:R-2724439",
+    "walmart:R-2724440",
+    "walmart:R-2724445",
+    "walmart:R-2724446",
+    "walmart:R-2724461",
+    "walmart:R-2724466",
+    "walmart:R-2724467",
+    "walmart:R-2724483",
+    "walmart:R-2724486",
+    "walmart:R-2724487",
+    "walmart:R-2724490",
+    "walmart:R-2724492",
+    "walmart:R-2724495",
+    "walmart:R-2724501",
+    "walmart:R-2724504",
+    "walmart:R-2724506",
+    "walmart:R-2724507",
+    "walmart:R-2724514",
+    "walmart:R-2724517",
+    "walmart:R-2724526",
+    "walmart:R-2724527",
+    "walmart:R-2724529",
+    "walmart:R-2724539",
+    "walmart:R-2724552",
+    "walmart:R-2724553",
+    "walmart:R-2724554",
+    "walmart:R-2724557",
+    "walmart:R-2724560",
+    "walmart:R-2724562",
+    "walmart:R-2724564",
+    "walmart:R-2724565",
+    "walmart:R-2724568",
+    "walmart:R-2724569",
+    "walmart:R-2724571",
+    "walmart:R-2724572",
+    "walmart:R-2724577",
+    "walmart:R-2724578",
+    "walmart:R-2724583",
+    "walmart:R-2724585",
+    "walmart:R-2724600",
+    "walmart:R-2724604",
+    "walmart:R-2724606",
+    "walmart:R-2724608",
+    "walmart:R-2724622",
+    "walmart:R-2724631",
+    "walmart:R-2724637",
+    "walmart:R-2724641",
+    "walmart:R-2724642",
+    "walmart:R-2724645",
+    "walmart:R-2724657",
+    "walmart:R-2724663",
+    "walmart:R-2724666",
+    "walmart:R-2724671",
+    "walmart:R-2724678",
+    "walmart:R-2724679",
+    "walmart:R-2724682",
+    "walmart:R-2724687",
+    "walmart:R-2724699",
+    "walmart:R-2724704",
+    "walmart:R-2724706",
+    "walmart:R-2724709",
+    "walmart:R-2724720",
+    "walmart:R-2724721",
+    "walmart:R-2724728",
+    "walmart:R-2724733",
+    "walmart:R-2724734",
+    "walmart:R-2724743",
+    "walmart:R-2724746",
+    "walmart:R-2724749",
+    "walmart:R-2724756",
+    "walmart:R-2724767",
+    "walmart:R-2724771",
+    "walmart:R-2724779",
+    "walmart:R-2724786",
+    "walmart:R-2724787",
+    "walmart:R-2724790",
+    "walmart:R-2724793",
+    "walmart:R-2724794",
+    "walmart:R-2724797",
+    "walmart:R-2724805",
+    "walmart:R-2724807",
+    "walmart:R-2724809",
+    "walmart:R-2724810",
+    "walmart:R-2724818",
+    "walmart:R-2724825",
+    "walmart:R-2724832",
+    "walmart:R-2724834",
+    "walmart:R-2724840",
+    "walmart:R-2724845",
+    "walmart:R-2724850",
+    "walmart:R-2724858",
+    "walmart:R-2724868",
+    "walmart:R-2724874",
+    "walmart:R-2724882"
+  ],
+  "removed_today": 234,
   "sources": [
     {
       "name": "ONEOK",
@@ -19,7 +214,7 @@
       "total": 99,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 4.01
+      "elapsed_seconds": 4.33
     },
     {
       "name": "Williams",
@@ -32,7 +227,7 @@
       "total": 117,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 9.41
+      "elapsed_seconds": 23.25
     },
     {
       "name": "Helmerich & Payne",
@@ -45,7 +240,7 @@
       "total": 63,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 5.74
+      "elapsed_seconds": 4.08
     },
     {
       "name": "AAON",
@@ -58,7 +253,7 @@
       "total": 227,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 5.47
+      "elapsed_seconds": 5.86
     },
     {
       "name": "TD Williamson",
@@ -71,7 +266,7 @@
       "total": 54,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 2.66
+      "elapsed_seconds": 2.85
     },
     {
       "name": "Simmons Bank",
@@ -84,7 +279,7 @@
       "total": 145,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 9.42
+      "elapsed_seconds": 6.94
     },
     {
       "name": "Airgas",
@@ -97,7 +292,7 @@
       "total": 434,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 39.98
+      "elapsed_seconds": 40.89
     },
     {
       "name": "ConocoPhillips",
@@ -110,7 +305,7 @@
       "total": 16,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 1.38
+      "elapsed_seconds": 1.55
     },
     {
       "name": "UMB Bank",
@@ -123,7 +318,7 @@
       "total": 153,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 13.6
+      "elapsed_seconds": 13.44
     },
     {
       "name": "Regent Bank",
@@ -136,7 +331,7 @@
       "total": 17,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 0.14
+      "elapsed_seconds": 0.08
     },
     {
       "name": "Arvest Bank",
@@ -149,20 +344,20 @@
       "total": 12,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 0.61
+      "elapsed_seconds": 27.18
     },
     {
       "name": "Walmart",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 2009,
       "source_id": "walmart",
       "employer": "Walmart",
-      "success": false,
-      "postings": 0,
-      "total": 0,
-      "warnings": 0,
-      "error": "SourceFetchError: Collected 1999 distinct of 2000 reported Workday postings for walmart after a repeat scan",
-      "elapsed_seconds": 592.75
+      "success": true,
+      "postings": 2009,
+      "total": 2000,
+      "warnings": 3,
+      "error": "",
+      "elapsed_seconds": 211.13
     },
     {
       "name": "Tyson Foods",
@@ -175,7 +370,7 @@
       "total": 7,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 1.41
+      "elapsed_seconds": 0.87
     },
     {
       "name": "J.B. Hunt",
@@ -188,20 +383,20 @@
       "total": 405,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 19.5
+      "elapsed_seconds": 29.06
     },
     {
       "name": "Saint Francis Health System",
       "ok": true,
-      "count": 612,
+      "count": 609,
       "source_id": "saint_francis_health_system",
       "employer": "Saint Francis Health System",
       "success": true,
-      "postings": 612,
-      "total": 612,
+      "postings": 609,
+      "total": 609,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 5.27
+      "elapsed_seconds": 5.24
     },
     {
       "name": "George's Inc.",
@@ -214,20 +409,20 @@
       "total": 121,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 4.01
+      "elapsed_seconds": 3.17
     },
     {
       "name": "Ingredion",
       "ok": true,
-      "count": 208,
+      "count": 206,
       "source_id": "ingredion",
       "employer": "Ingredion",
       "success": true,
-      "postings": 208,
-      "total": 208,
+      "postings": 206,
+      "total": 206,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 10.69
+      "elapsed_seconds": 12.08
     },
     {
       "name": "ONE Gas",
@@ -240,7 +435,7 @@
       "total": 17,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 0.98
+      "elapsed_seconds": 0.91
     },
     {
       "name": "Cherokee Nation Businesses",
@@ -253,7 +448,7 @@
       "total": 2,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 0.63
+      "elapsed_seconds": 0.6
     },
     {
       "name": "Cherokee Nation Businesses",
@@ -266,7 +461,7 @@
       "total": 83,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 1.19
+      "elapsed_seconds": 1.35
     }
   ]
 }
