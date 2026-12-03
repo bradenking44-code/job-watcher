@@ -338,12 +338,19 @@ function renderToday() {
       card.innerHTML = `<div class="source-status-head"><strong>${escapeHtml(source.employer)}</strong><span class="run-pill ${ok === false ? 'run-failed' : ok === true ? 'run-ok' : 'run-unknown'}">${ok === true ? 'SUCCESS' : ok === false ? 'FAILED' : 'NO RESULT'}</span></div><p>${ok === null ? 'No source result is recorded for the latest run.' : `${Number(result.count ?? result.postings ?? 0).toLocaleString()} source listings scanned; local matches appear in Browse.`}</p>${ok === false && result.error ? `<small>${escapeHtml(result.error)}</small>` : ''}`;
       sourceStatusList.append(card);
     });
-    const succeeded = DATA.sources.filter((source) => {
+    const reported = DATA.sources.filter((source) => results.has(source.id));
+    const succeeded = reported.filter((source) => {
       const result = results.get(source.id);
-      return result && (result.ok ?? result.success);
+      return result.ok ?? result.success;
     }).length;
+    const failed = reported.length - succeeded;
+    const awaiting = DATA.sources.length - reported.length;
     const summary = document.getElementById('source-status-summary');
-    if (summary) summary.textContent = `${succeeded} of ${DATA.sources.length} boards succeeded · ${DATA.sources.length - succeeded} need attention`;
+    if (summary) {
+      summary.textContent = awaiting
+        ? `${succeeded} of ${DATA.sources.length} boards succeeded · ${failed} failed · ${awaiting} awaiting first collection`
+        : `${succeeded} of ${DATA.sources.length} boards succeeded · ${failed} failed`;
+    }
   }
 
   const sources = document.getElementById('source-cards');

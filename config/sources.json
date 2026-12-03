@@ -205,6 +205,56 @@
       "hr_organization": "ARV"
     },
     {
+      "id": "zeeco",
+      "employer": "Zeeco",
+      "markets": ["tulsa_ok"],
+      "locality_hint": "Tulsa and Broken Arrow",
+      "ats": "Lever Postings API",
+      "api_type": "lever_postings",
+      "api_endpoint": "https://api.lever.co/v0/postings/zeeco?mode=json",
+      "career_url": "https://jobs.lever.co/zeeco"
+    },
+    {
+      "id": "casino_cash_trac",
+      "employer": "Casino Cash Trac",
+      "markets": ["tulsa_ok"],
+      "locality_hint": "Tulsa",
+      "ats": "Lever Postings API",
+      "api_type": "lever_postings",
+      "api_endpoint": "https://api.lever.co/v0/postings/casino-cash-trac?mode=json",
+      "career_url": "https://jobs.lever.co/casino-cash-trac"
+    },
+    {
+      "id": "tenstreet",
+      "employer": "Tenstreet",
+      "markets": ["tulsa_ok", "northwest_ar"],
+      "locality_hint": "Tulsa and Bentonville",
+      "ats": "Greenhouse Job Board API",
+      "api_type": "greenhouse_job_board",
+      "api_endpoint": "https://boards-api.greenhouse.io/v1/boards/tenstreet/jobs?content=false",
+      "career_url": "https://job-boards.greenhouse.io/tenstreet"
+    },
+    {
+      "id": "kepler_group",
+      "employer": "Kepler Group",
+      "markets": ["northwest_ar"],
+      "locality_hint": "Bentonville",
+      "ats": "Greenhouse Job Board API",
+      "api_type": "greenhouse_job_board",
+      "api_endpoint": "https://boards-api.greenhouse.io/v1/boards/keplergroup/jobs?content=false",
+      "career_url": "https://job-boards.greenhouse.io/keplergroup"
+    },
+    {
+      "id": "wachter",
+      "employer": "Wachter",
+      "markets": ["northwest_ar"],
+      "locality_hint": "Lowell, Bentonville, Springdale, and Fayetteville",
+      "ats": "Lever Postings API",
+      "api_type": "lever_postings",
+      "api_endpoint": "https://api.lever.co/v0/postings/wachter?mode=json",
+      "career_url": "https://jobs.lever.co/wachter"
+    },
+    {
       "id": "walmart",
       "employer": "Walmart",
       "markets": ["northwest_ar"],

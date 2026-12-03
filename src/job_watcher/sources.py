@@ -12,7 +12,7 @@ import time
 from datetime import date, timedelta
 from typing import Any
 from urllib.error import HTTPError, URLError
-from urllib.parse import quote, urlencode, urljoin, urlparse
+from urllib.parse import parse_qsl, quote, urlencode, urljoin, urlparse, urlunparse
 from urllib.request import HTTPRedirectHandler, HTTPCookieProcessor, Request, build_opener, urlopen
 
 
@@ -38,7 +38,7 @@ class _NoRedirectHandler(HTTPRedirectHandler):
         return None
 
 
-def request_json(url: str, body: dict[str, Any] | None = None) -> dict[str, Any]:
+def _request_json_value(url: str, body: dict[str, Any] | None = None) -> Any:
     """Read a public JSON endpoint, respecting rate limits and retrying transient errors."""
 
     payload = json.dumps(body).encode("utf-8") if body is not None else None
@@ -54,10 +54,7 @@ def request_json(url: str, body: dict[str, Any] | None = None) -> dict[str, Any]
         try:
             with urlopen(request, timeout=TIMEOUT_SECONDS) as response:
                 decoded = response.read().decode("utf-8")
-            result = json.loads(decoded)
-            if not isinstance(result, dict):
-                raise SourceFetchError(f"Expected a JSON object from {url}")
-            return result
+            return json.loads(decoded)
         except HTTPError as exc:
             transient = exc.code == 429 or 500 <= exc.code < 600
             if not transient or attempt == 3:
@@ -77,6 +74,24 @@ def request_json(url: str, body: dict[str, Any] | None = None) -> dict[str, Any]
                 raise SourceFetchError(f"Could not read JSON from {url}: {exc}") from exc
             time.sleep(min(2**attempt, 8))
     raise SourceFetchError(f"Could not read JSON from {url}")
+
+
+def request_json(url: str, body: dict[str, Any] | None = None) -> dict[str, Any]:
+    """Read a JSON object response from a public endpoint."""
+
+    result = _request_json_value(url, body)
+    if not isinstance(result, dict):
+        raise SourceFetchError(f"Expected a JSON object from {url}")
+    return result
+
+
+def request_json_list(url: str) -> list[Any]:
+    """Read a JSON array response from a public endpoint."""
+
+    result = _request_json_value(url)
+    if not isinstance(result, list):
+        raise SourceFetchError(f"Expected a JSON array from {url}")
+    return result
 
 
 def _retry_after_seconds(error: HTTPError) -> float | None:
@@ -441,6 +456,82 @@ def fetch_greenhouse(source: dict[str, Any], run_date: date) -> dict[str, Any]:
     return {"postings": postings, "total": total, "raw_pages": [page], "warnings": []}
 
 
+def _lever_location(categories: Any) -> str:
+    if not isinstance(categories, dict):
+        return ""
+    locations = categories.get("allLocations")
+    if isinstance(locations, list):
+        values = [str(value).strip() for value in locations if str(value).strip()]
+        if values:
+            return "; ".join(dict.fromkeys(values))
+    elif isinstance(locations, str) and locations.strip():
+        return locations.strip()
+    return str(categories.get("location") or "").strip()
+
+
+def _lever_posted_date(value: Any, run_date: date) -> str:
+    if isinstance(value, (int, float)):
+        try:
+            return datetime.fromtimestamp(float(value) / 1000, tz=timezone.utc).date().isoformat()
+        except (OverflowError, OSError, ValueError):
+            return ""
+    return parse_posted_date(value, run_date)
+
+
+def fetch_lever(source: dict[str, Any], run_date: date) -> dict[str, Any]:
+    """Fetch all published jobs from Lever's public Postings API."""
+
+    endpoint = str(source["api_endpoint"])
+    limit = 100
+    offset = 0
+    pages: list[list[Any]] = []
+    items: list[dict[str, Any]] = []
+
+    for _ in range(MAX_PAGES):
+        parts = urlparse(endpoint)
+        query = dict(parse_qsl(parts.query, keep_blank_values=True))
+        query.update({"mode": "json", "limit": str(limit), "skip": str(offset)})
+        page_url = urlunparse(parts._replace(query=urlencode(query)))
+        page = request_json_list(page_url)
+        pages.append(page)
+        for item in page:
+            if not isinstance(item, dict):
+                raise SourceFetchError(f"Lever returned a malformed job for {source['id']}")
+            items.append(item)
+        if len(page) < limit:
+            break
+        offset += len(page)
+    else:
+        raise SourceFetchError(f"Lever pagination safety limit reached for {source['id']}")
+
+    postings: list[dict[str, Any]] = []
+    for item in items:
+        external_id = str(item.get("id") or "").strip()
+        if not external_id:
+            raise SourceFetchError(f"Lever job is missing its ID for {source['id']}")
+        categories = item.get("categories") or {}
+        urls = item.get("urls") or {}
+        hosted_url = urls.get("show") if isinstance(urls, dict) else ""
+        posting_url = str(item.get("hostedUrl") or hosted_url or "").strip()
+        if not posting_url:
+            posting_url = f"{str(source.get('career_url') or '').rstrip('/')}/{external_id}"
+        posted_value = item.get("createdAt") or item.get("created_at")
+        postings.append(
+            {
+                "posting_id": f"{source['id']}:{external_id}",
+                "external_id": external_id,
+                "title": str(item.get("text") or item.get("title") or "").strip(),
+                "location": _lever_location(categories),
+                "department": str(categories.get("team") or "").strip() if isinstance(categories, dict) else "",
+                "posted_date": _lever_posted_date(posted_value, run_date),
+                "posted_label": str(posted_value or ""),
+                "url": posting_url,
+            }
+        )
+
+    return {"postings": postings, "total": len(postings), "raw_pages": pages, "warnings": []}
+
+
 def fetch_oracle_candidate_experience(
     source: dict[str, Any],
     request_config: dict[str, Any],
@@ -735,6 +826,8 @@ def fetch_source(source: dict[str, Any], config: dict[str, Any], run_date: date)
     api_type = source.get("api_type")
     if api_type == "greenhouse_job_board":
         return fetch_greenhouse(source, run_date)
+    if api_type == "lever_postings":
+        return fetch_lever(source, run_date)
     if api_type == "oracle_candidate_experience":
         return fetch_oracle_candidate_experience(source, config.get("oracle_request", {}), run_date)
     if api_type == "infor_cloudsuite":
