@@ -1,7 +1,8 @@
 import gzip
 import json
-from datetime import date
+from datetime import date, datetime, timezone
 
+import job_watcher.pipeline as pipeline
 from job_watcher.pipeline import _change_report, run_pipeline
 from job_watcher.sources import SourceFetchError
 
@@ -16,6 +17,40 @@ def _posting(source_id, external_id, title):
         "posted_date": "2026-11-09",
         "url": f"https://example.test/{external_id}",
     }
+
+
+def test_pipeline_uses_utc_calendar_date_when_no_date_is_supplied(tmp_path, monkeypatch):
+    config_path = tmp_path / "sources.json"
+    config_path.write_text(json.dumps({
+        "markets": {},
+        "finance_title_terms": ["finance"],
+        "sources": [{"id": "sample", "employer": "Sample Co.", "ats": "Workday"}],
+    }), encoding="utf-8")
+
+    class FixedDateTime:
+        @staticmethod
+        def now(_tz=None):
+            return datetime(2026, 12, 1, 2, 1, tzinfo=timezone.utc)
+
+    monkeypatch.setattr(pipeline, "datetime", FixedDateTime)
+    monkeypatch.setattr(pipeline, "fetch_source", lambda *_: {
+        "postings": [_posting("sample", "A", "Finance Analyst")],
+        "total": 1,
+        "raw_pages": [],
+        "raw_details": [],
+        "warnings": [],
+    })
+
+    result = run_pipeline(
+        config_path,
+        tmp_path / "raw",
+        tmp_path / "history.csv",
+        tmp_path / "status.json",
+        tmp_path / "daily_changes.md",
+    )
+
+    assert (tmp_path / "raw" / "2026-12-01" / "sample.json.gz").is_file()
+    assert result["status"]["run_date"] == "2026-12-01"
 
 
 def test_pipeline_records_failures_and_reruns_preserve_prior_successes(tmp_path, monkeypatch):

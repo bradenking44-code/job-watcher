@@ -377,7 +377,7 @@ def test_infor_maps_arvest_json_postings(monkeypatch):
 def test_configured_sources_use_supported_structured_adapters():
     config_path = Path(__file__).parents[1] / "config" / "sources.json"
     config = json.loads(config_path.read_text(encoding="utf-8"))
-    supported = {"Workday", "Oracle Cloud Recruiting", "Greenhouse Job Board API", "Infor CloudSuite HCM"}
+    supported = {"Workday", "Oracle Cloud Recruiting", "Greenhouse Job Board API", "Lever Postings API", "Infor CloudSuite HCM"}
     sources = config["sources"]
 
     assert len(sources) >= 15
