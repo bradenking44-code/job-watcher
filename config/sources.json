@@ -79,7 +79,7 @@
   ],
   "workday_request": {
     "method": "POST",
-    "page_concurrency": 3,
+    "page_concurrency": 1,
     "parallel_min_total": 500,
     "body_template": {
       "appliedFacets": {},

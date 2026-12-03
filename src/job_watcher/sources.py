@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 import http.cookiejar
 import json
 import re
@@ -18,6 +20,7 @@ USER_AGENT = "job-watcher/0.1 (+https://github.com/bradenking44-code/job-watcher
 INFOR_USER_AGENT = "Mozilla/5.0 (compatible; JobWatcher/0.1; +https://github.com/bradenking44-code/job-watcher)"
 TIMEOUT_SECONDS = 30
 MAX_PAGES = 1000
+MAX_RETRY_AFTER_SECONDS = 300
 
 
 class SourceFetchError(RuntimeError):
@@ -36,7 +39,7 @@ class _NoRedirectHandler(HTTPRedirectHandler):
 
 
 def request_json(url: str, body: dict[str, Any] | None = None) -> dict[str, Any]:
-    """Read a public JSON endpoint, retrying transient HTTP and network failures."""
+    """Read a public JSON endpoint, respecting rate limits and retrying transient errors."""
 
     payload = json.dumps(body).encode("utf-8") if body is not None else None
     headers = {
@@ -59,11 +62,39 @@ def request_json(url: str, body: dict[str, Any] | None = None) -> dict[str, Any]
             transient = exc.code == 429 or 500 <= exc.code < 600
             if not transient or attempt == 3:
                 raise SourceFetchError(f"HTTP {exc.code} from {url}") from exc
+            if exc.code == 429:
+                retry_after = _retry_after_seconds(exc)
+                if retry_after is not None and retry_after > MAX_RETRY_AFTER_SECONDS:
+                    raise SourceFetchError(
+                        f"HTTP 429 from {url}; server requested a {retry_after:.0f}s retry delay"
+                    ) from exc
+                delay = retry_after if retry_after is not None else min(60, 10 * (2**attempt))
+            else:
+                delay = min(2**attempt, 8)
+            time.sleep(delay)
         except (URLError, TimeoutError, json.JSONDecodeError) as exc:
             if attempt == 3:
                 raise SourceFetchError(f"Could not read JSON from {url}: {exc}") from exc
-        time.sleep(min(2**attempt, 8))
+            time.sleep(min(2**attempt, 8))
     raise SourceFetchError(f"Could not read JSON from {url}")
+
+
+def _retry_after_seconds(error: HTTPError) -> float | None:
+    """Parse Retry-After as delay seconds or an HTTP date."""
+
+    value = error.headers.get("Retry-After") if error.headers else None
+    if not value:
+        return None
+    try:
+        return max(0.0, float(value.strip()))
+    except ValueError:
+        try:
+            retry_at = parsedate_to_datetime(value)
+            if retry_at.tzinfo is None:
+                retry_at = retry_at.replace(tzinfo=timezone.utc)
+            return max(0.0, (retry_at - datetime.now(timezone.utc)).total_seconds())
+        except (TypeError, ValueError, OverflowError):
+            return None
 
 
 def parse_posted_date(value: Any, run_date: date) -> str:
@@ -201,10 +232,9 @@ def fetch_workday(
             )
 
         # Large boards can have hundreds of generic multi-location labels.
-        # Fetch each page's details with a small concurrency cap instead of
-        # serializing every extra request across the entire board.
+        # Serialize detail lookups to avoid bursts against Workday.
         if detail_tasks:
-            with ThreadPoolExecutor(max_workers=min(4, len(detail_tasks))) as detail_pool:
+            with ThreadPoolExecutor(max_workers=1) as detail_pool:
                 futures = [
                     (posting_index, external_id, external_path, detail_pool.submit(request_json, detail_url))
                     for posting_index, external_id, external_path, detail_url in detail_tasks
