@@ -1,37 +1,69 @@
 # Job Watcher updates — 2026-12-08
 
-Employer boards collected successfully: **15 of 25**.
-New postings: **39**
-Reopened postings: **20**
-Removed postings: **50**
+Employer boards collected successfully: **14 of 25**.
+New postings: **75**
+Reopened postings: **22**
+Removed postings: **76**
 
 ## New postings
 
 - [Supervisor, Maintenance - Crew 3](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Longview-TX/Supervisor--Maintenance---Crew-3_JR104016) — **AAON** · Longview, TX
+- [R&D Technician](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Redmond-OR/R-D-Technician_JR104273) — **AAON** · Redmond, OR
 - [Manager, Continuous Improvement](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Memphis-TN/Manager--Continuous-Improvement_JR104276) — **AAON** · Memphis, TN
 - [Quality Inspector](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Memphis-TN/Quality-Inspector_JR104280) — **AAON** · Memphis, TN
 - [Quality Inspector](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Memphis-TN/Quality-Inspector_JR104281) — **AAON** · Memphis, TN
 - [Quality Inspector](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Memphis-TN/Quality-Inspector_JR104282) — **AAON** · Memphis, TN
+- [Assistant Production Manager – Fabrication B-Shift (M-F 5pm - 3:30am)](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Memphis-TN/Assistant-Production-Manager---Fabrication-B-Shift--M-F-5pm---3-30am-_JR104296) — **AAON** · Memphis, TN
+- [Mortgage Servicing Customer Care Representative 1](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18485,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Little Rock, AR
 - [Relationship Banker (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18975,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Little Rock, AR
 - [Business Banker 1](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18988,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Shawnee, OK
+- [Relationship Banker  (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18989,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Norman, OK
+- [AWM Personal Advisor](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18994,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Broken Arrow, OK · tulsa_ok
+- [Relationship Banker](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18995,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · North Little Rock, AR
+- [Teller (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19006,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Neosho, MO
+- [Info Sec Analyst 1 - Threat Intelligence (On-site)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19011,9%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Rogers, AR · northwest_ar
+- [Arvest Wealth Management Personal Advisor-Outbound](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19012,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Oklahoma City, OK
 - [On-Call Bartender](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31032) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
 - [Diner Bar Hop](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31511) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
 - [On-Call Cocktail Server](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31914) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
 - [Diner Server](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32117) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
 - [Unarmed Security Guard](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32410) — **Cherokee Nation Businesses** · South Coffeyville, OK, United States
+- [Drop Count Lead](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32417) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
+- [Unarmed Security Guard](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32418) — **Cherokee Nation Businesses** · South Coffeyville, OK, United States
+- [Bartender](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32419) — **Cherokee Nation Businesses** · South Coffeyville, OK, United States
+- [Recruiter](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32420) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
+- [Table Games Dual Rate](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32421) — **Cherokee Nation Businesses** · West Siloam Springs, OK, United States · northwest_ar
+- [Host Cashier Buffet Americana - PT](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32422) — **Cherokee Nation Businesses** · Tunica, MS, United States; Robinsonville, MS, United States
+- [Automation Technician - Loving, NM](https://conocophillips.wd1.myworkdayjobs.com/en-US/External/job/Loving-NM/Automation-Technician---Loving--NM_REQ-006605) — **ConocoPhillips** · Loving, NM
+- [North Slope Operator](https://conocophillips.wd1.myworkdayjobs.com/en-US/External/job/Alpine-AK/North-Slope-Operator_REQ-006841) — **ConocoPhillips** · Alpine, AK; Kuparuk, AK; Willow, AK
+- [Senior Land Negotiator - Midland, TX](https://conocophillips.wd1.myworkdayjobs.com/en-US/External/job/Midland-TX/Senior-Land-Negotiator---Midland--TX_REQ-006847) — **ConocoPhillips** · Midland, TX
 - [Capacity Procurement Representative - ICS](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Akron-OH---12-E-Exchange-St/Capacity-Procurement-Representative---ICS_00643033) — **J.B. Hunt** · Akron, OH - 12 E Exchange St
-- [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Indianapolis-IN---4825-W-84th-St/Manager-Trainee_00654512) — **J.B. Hunt** · 2 Locations
+- [Trailer Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Chicago-IL---3650-W-47th-St-JBH/Trailer-Technician_00646197-1) — **J.B. Hunt** · Chicago, IL - 3650 W 47th St JBH
+- [Trailer Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Chicago-IL---4466-Ogden-Ave/Trailer-Technician_00648748) — **J.B. Hunt** · Chicago, IL - 4466 Ogden Ave
+- [Trailer  Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/South-Gate-CA---5650-Southern/Trailer--Technician_00652637) — **J.B. Hunt** · South Gate, CA - 5650 Southern
+- [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Indianapolis-IN---4825-W-84th-St/Manager-Trainee_00654512) — **J.B. Hunt** · Indianapolis, IN - 4825 W 84th St; Indianapolis, IN - 3320 S Arlington Ave
+- [Part-Time Dispatcher, Weekends](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/Part-Time-Dispatcher--Weekends_00655023) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate A & Marketing · northwest_ar
+- [Overnight Dispatcher](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/Overnight-Dispatcher_00655074-1) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate A & Marketing · northwest_ar
 - [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Texarkana-AR---216-Olive-St-Suite-105/Manager-Trainee_00655118) — **J.B. Hunt** · Texarkana, AR - 216 Olive St. Suite 105
 - [Sr Carrier Payable/Invoicing Representative](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/Sr-Carrier-Payable-Invoicing-Representative_00655132) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate A & Marketing · northwest_ar
 - [Sr Strategic Accounts Client Manager](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/Sr-Strategic-Accounts-Client-Manager_00655176) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate A & Marketing · northwest_ar
 - [Sr Strategic Accounts Client Manager](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Moreno-Valley-CA---23400-Cactus-Ave/Sr-Strategic-Accounts-Client-Manager_00655178) — **J.B. Hunt** · Moreno Valley, CA - 23400 Cactus Ave
 - [Mobile Trailer Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Cincinnati-OH---W-8th-Street/Mobile-Trailer-Technician_00655208) — **J.B. Hunt** · Cincinnati, OH - W. 8th Street
+- [Warranty Coordinator](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---Terminal/Warranty-Coordinator_00655214-1) — **J.B. Hunt** · Lowell, AR - Terminal · northwest_ar
 - [Mobile Trailer Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Chicago-IL---3650-W-47th-St-JBH/Mobile-Trailer-Technician_00655337-1) — **J.B. Hunt** · Chicago, IL - 3650 W 47th St JBH
+- [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Chester-NY---1-Elizabeth-Drive/Manager-Trainee_00655374) — **J.B. Hunt** · Chester, NY - 1 Elizabeth Drive
+- [Regional Service Manager I - MXO](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Quertaro-QE---Avenida-Anillo-Vial-Fray-Junpero-Serra-21260/Regional-Service-Manager-I---MXO_00655434) — **J.B. Hunt** · Querétaro, QE - Avenida Anillo Vial Fray Junípero Serra 21260
+- [Carrier Programs Representative - Perks](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Carrier-Programs-Representative---Perks_00655459) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate B & C · northwest_ar
+- [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Phoenix-AZ---Lower-Buckeye-Road/Manager-Trainee_00655518) — **J.B. Hunt** · Phoenix, AZ - Lower Buckeye Road
+- [Transportation Manager II](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Prescott-Valley-AZ---7555-E-State-Route-69/Transportation-Manager-II_00655528) — **J.B. Hunt** · Prescott Valley, AZ - 7555 E. State Route 69
+- [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Desoto-TX---Danieldale-Road/Manager-Trainee_00655532) — **J.B. Hunt** · Desoto, TX - Danieldale Road
+- [Customer Experience Account Manager](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Customer-Experience-Account-Manager_00655557) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate B & C · northwest_ar
 - [Associate Director, Retail Media Strategy & Activation](https://job-boards.greenhouse.io/keplergroup/jobs/8457751) — **Kepler Group** · New York
 - [Retail Media Associate Director, Strategy & Activation](https://job-boards.greenhouse.io/keplergroup/jobs/8457773) — **Kepler Group** · Baltimore
 - [Retail Media Associate Director, Strategy & Activation](https://job-boards.greenhouse.io/keplergroup/jobs/8457774) — **Kepler Group** · Philadelphia
 - [Operations Support, Operations Support](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10368) — **ONE Gas** · Oklahoma City, OK, United States
 - [Inspector, C&M](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10429) — **ONE Gas** · Tulsa, OK, United States · tulsa_ok
+- [Foreman, C&M](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10572) — **ONE Gas** · El Paso, TX, United States
 - [Scrub Technician](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Scrub-Technician_JR29416) — **Saint Francis Health System** · Yale Campus - Hospital
 - [Phlebotomist](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/South-Campus---Hospital/Phlebotomist_JR31618) — **Saint Francis Health System** · South Campus - Hospital
 - [Registered Nurse, RN Vinita Senior Behavioral - Renaissance ECB](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Vinita-Campus---Hospital/Registered-Nurse--RN-Vinita-Senior-Behavioral---Renaissance-ECB_JR32895) — **Saint Francis Health System** · Vinita Campus - Hospital
@@ -44,27 +76,33 @@ Removed postings: **50**
 - [Medical Assistant - Direct Primary Care - Tower 800](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Warren-Clinic-Tower/Medical-Assistant---Direct-Primary-Care---Tower-800_JR34283) — **Saint Francis Health System** · Yale Campus - Warren Clinic Tower
 - [Phlebotomist](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Saint-Francis-Eufaula/Phlebotomist_JR34299) — **Saint Francis Health System** · Saint Francis Eufaula
 - [Sales Representative](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Sales-Representative_REQ-04058) — **TD Williamson** · USA, OK, Tulsa · tulsa_ok
+- [Marketing Specialist](https://jobs.lever.co/wachter/60a5a1a8-9930-4c3e-aba4-9b2237989dab) — **Wachter** · MT Laurel, NJ
+- [Lead Data Technician](https://jobs.lever.co/wachter/8d9ca32e-d6e3-4c43-aa72-8e0573d99b5b) — **Wachter** · Nationwide
+- [Low Voltage Technician](https://jobs.lever.co/wachter/d73b56c3-1ce3-4dfa-9b8f-d6be12d2175d) — **Wachter** · Philadelphia, PA; Trenton, NJ; Wilmington, DE; MT Laurel, NJ
 - [IT Help Desk](https://jobs.lever.co/wachter/f10e14b6-6799-4734-9200-913ed73c12ac) — **Wachter** · Lenexa, KS
+- [Procurement Specialist](https://jobs.lever.co/zeeco/7c99057c-df8e-4ccb-80ec-be2b7e7dd369) — **Zeeco** · Dammam, Eastern
 - [National Account Manager - AI Infrastructure & Power Generation](https://jobs.lever.co/zeeco/b20efd21-c46c-4bde-b3c9-1ee9e5d6adc3) — **Zeeco** · United States
 
 ## Reopened postings
 
-- [Senior Portfolio Manager - Equity](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18974,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Lowell, AR · northwest_ar
+- [Relationship Banker](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18873,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Lockwood, MO
 - [Banquet Server](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31672) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
 - [Cocktail Server](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31679) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
 - [Journeyman Electrician](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31900) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
 - [Barback](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31982) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
 - [Steakhouse Server Assistant](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31994) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
 - [Table Games Floor Lead](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32237) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
+- [Diner Server](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32301) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
 - [Production Cook](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32344) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
 - [Specialty Cook](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32345) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
 - [Diner Cook](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32354) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
 - [Facilities Maintenance Associate](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32371) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
+- [Multi-skill Operator/Lease Operator - South Midland Basin](https://conocophillips.wd1.myworkdayjobs.com/en-US/External/job/Midland-TX/Multi-skill-Operator-Lease-Operator---South-Midland-Basin_REQ-006773) — **ConocoPhillips** · Midland, TX
 - [Sales Development Manager - Akron](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Akron-OH---12-E-Exchange-St/Business-Development-Manager_00617211) — **J.B. Hunt** · Akron, OH - 12 E Exchange St
 - [Trailer Technician  II](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Forest-Park-GA---Ruskin-Dr/Trailer-Technician--II_00628574) — **J.B. Hunt** · Forest Park, GA - Ruskin Dr
+- [Customer Experience Support](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/Customer-Experience-Support_00643163) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate A & Marketing · northwest_ar
 - [Operations Intern Spring 2027](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Portland-OR---Suttle-Rd/Operations-Intern-Spring-2027_00644803) — **J.B. Hunt** · Portland, OR - Suttle Rd.
 - [Operations Intern Summer 2027](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Fontana-CA---13860-Santa-Ana-Ave/Operations-Intern-Summer-2027_00651376) — **J.B. Hunt** · Fontana, CA - 13860 Santa Ana Ave; Moreno Valley, CA - 12661 Aldi; Ontario, CA - 1600 S Milliken Ave
-- [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Breinigsville-PA---Willard-Dr/Manager-Trainee-1_00653348) — **J.B. Hunt** · Breinigsville, PA - Willard Dr
 - [Supervisor, Financial Accounting](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10383) — **ONE Gas** · Tulsa, OK, United States · tulsa_ok
 - [Sr Network Security Analyst](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10536) — **ONE Gas** · Tulsa, OK, United States · tulsa_ok
 - [Nurse Navigator, RN - Heart Failure](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Nurse-Navigator--Heart-Failure-_JR32179-1) — **Saint Francis Health System** · Yale Campus - Hospital
@@ -72,6 +110,7 @@ Removed postings: **50**
 
 ## Removed postings
 
+- [Supervisor, Production - Weld ( Nights Mon. - Fri. 5pm - 3:30am)](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Memphis-TN/Supervisor--Production---Weld---Nights-Mon---Fri-5pm---3-30pm-_JR102405) — **AAON** · Memphis, TN
 - [QTL - RDM Coatings - Batch | D Shift (Fri-Sun 5PM-5AM)](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Redmond-OR/QTL---RDM-Coatings---Batch---D-Shift--Fri-Sun-5PM-5AM-_JR103609) — **AAON** · Redmond, OR
 - [Maintenance Technician Crew 3 (Wednesday-Saturday 6 a.m. - 6 p.m.)](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Tulsa-OK/Maintenance-Technician-Crew-3--Wednesday-Saturday-6-am---6-pm-_JR103895) — **AAON** · Tulsa, OK · tulsa_ok
 - [Production Trainer Specialist I - Assembly](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Memphis-TN/Production-Trainer-Specialist-I---Assembly_JR104052) — **AAON** · Memphis, TN
@@ -79,23 +118,45 @@ Removed postings: **50**
 - [Sr Customer Experience Engineer](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Tulsa-OK/Sr-Customer-Experience-Engineer_JR104233) — **AAON** · Tulsa, OK · tulsa_ok
 - [Relationship Banker  (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18212,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Springfield, MO
 - [Relationship Banker  (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18494,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Joplin, MO
+- [Relationship Banker](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18603,2%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Maumelle, AR
+- [Relationship Banker (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18668,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Gardner, KS
+- [Teller (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18903,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Mountain Home, AR
 - [Armed Security Guard](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32099) — **Cherokee Nation Businesses** · West Siloam Springs, OK, United States · northwest_ar
+- [Revenue Audit Associate](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32180) — **Cherokee Nation Businesses** · Tahlequah, OK, United States · tulsa_ok
 - [Roulette Dealer](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32238) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
+- [Sous Chef](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32386) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
+- [Table Games Dual Rate](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32390) — **Cherokee Nation Businesses** · West Siloam Springs, OK, United States · northwest_ar
+- [Player Services Cashier](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32393) — **Cherokee Nation Businesses** · Tahlequah, OK, United States · tulsa_ok
+- [Senior Crude Ship Operator](https://conocophillips.wd1.myworkdayjobs.com/en-US/External/job/London-UK/Senior-Crude-Ship-Operator_REQ-006692) — **ConocoPhillips** · London, UK
+- [F&PA Analyst](https://conocophillips.wd1.myworkdayjobs.com/en-US/External/job/Doha-Qatar/F-PA-Analyst_REQ-006797) — **ConocoPhillips** · 4 Locations
+- [Flight Attendant](https://conocophillips.wd1.myworkdayjobs.com/en-US/External/job/Anchorage-AK/Flight-Attendant_REQ-006801) — **ConocoPhillips** · Anchorage, AK
 - [Business Development Manager](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Troy-MI---340-E-Big-Beaver-Rd/Business-Development-Manager_00623958) — **J.B. Hunt** · Troy, MI - 340 E. Big Beaver Rd
-- [Trailer Mechanic](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Sumner-WA---540-142nd-Ave/Trailer-Mechanic_00637539) — **J.B. Hunt** · Sumner, WA - 540 142nd Ave.
+- [Trailer Technician Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Dallas-TX---3141-S-Walton-Walker-Blvd/Trailer-Technician-Trainee_00637444) — **J.B. Hunt** · Dallas, TX - 3141 S Walton Walker Blvd
+- [Transportation Manager II](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Van-Buren-OH---Township-Road/Transportation-Manager-II_00638855) — **J.B. Hunt** · Van Buren, OH - Township Road
+- [Sr. Refrigeration Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Rocky-Mount-NC---700-Porter-Rd/Mobile-Trailer-Mechanic_00638891) — **J.B. Hunt** · Rocky Mount, NC - 700 Porter Rd
+- [Integrated Capacity Solutions Internship, January 2027](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Brokerage-Internship--January-2027_00640743) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate B & C · northwest_ar
+- [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Conover-NC---230-Dehart-Terminal/Manager-Trainee_00641929) — **J.B. Hunt** · Conover, NC - 230 Dehart Terminal
 - [Operations Internship, May 2027](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Des-Moines-IA---5281-NE-17th-St/Operations-Internship--May-2027_00643616) — **J.B. Hunt** · Des Moines, IA - 5281 NE 17th St
 - [People Business Partner](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/People-Business-Partner_00644725) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate A & Marketing · northwest_ar
 - [Operations Internship, Spring 2027](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Las-Vegas-NV---2821-Marion-Dr/Operations-Internship--Spring-2027_00645815) — **J.B. Hunt** · Las Vegas, NV - 2821 Marion Dr
-- [Trailer Technician Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Pittston-PA---Center-Point/Trailer-Technician-Trainee_00649529) — **J.B. Hunt** · Pittston, PA - Center Point
+- [Trailer Mechanic](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Harrisburg-PA---Sycamore-Str/Trailer-Mechanic-Trainee_00647455) — **J.B. Hunt** · Harrisburg, PA - Sycamore Str
+- [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Joliet-IL---2050-Centerpoint-Way/Manager-Trainee_00649607) — **J.B. Hunt** · Joliet, IL - 2050 Centerpoint Way
 - [Intermodal Operations Internship, January 2027](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Palmetto-GA---8105-Williams-Rd/Intermodal-Operations-Internship--January-2027_00650468) — **J.B. Hunt** · Palmetto, GA - 8105 Williams Rd
 - [Part-Time Dispatcher, Nights](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/Part-Time-Dispatcher--Nights_00651074) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate A & Marketing · northwest_ar
 - [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Sparrow-Point-MD---6301-Tradepoint-Ave/Manager-Trainee_00652015) — **J.B. Hunt** · Sparrow Point, MD - 6301 Tradepoint Ave
+- [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Fresno-CA---2020-S-East-Ave/Manager-Trainee_00652080) — **J.B. Hunt** · Fresno, CA - 2020 S East Ave
 - [Operations Internship January 2027](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/Operations-Internship-January-2027_00652236) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate A & Marketing · northwest_ar
+- [Tractor Mechanic](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Westfield-MA---Lockhouse-Road-Suite-1/Tractor-Mechanic_00652521) — **J.B. Hunt** · Westfield, MA - Lockhouse Road Suite 1
+- [Tractor Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Chicago-IL---3642-W-47th-Str/Tractor-Technician_00652938) — **J.B. Hunt** · Chicago, IL - 3642 W. 47th Str
 - [Sales Development Manager - West Des Moines](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/West-Des-Moines-IA---Westown-Parkway/Sales-Development-Manager---West-Des-Moines_00653146) — **J.B. Hunt** · West Des Moines, IA - Westown Parkway
+- [Refrigeration Technician I](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Haslet-TX---1150-Intermodal-Parkway/Refrigeration-Technician-I_00653270) — **J.B. Hunt** · Haslet, TX - 1150 Intermodal Parkway
 - [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Palmer-MA---24-3rd-St/Manager-Trainee_00653905) — **J.B. Hunt** · Palmer, MA - 24 3rd St
+- [Distribution Coordinator II](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Romeoville-IL---1100-West-Airport-Road/Distribution-Coordinator-II_00654175) — **J.B. Hunt** · Romeoville, IL - 1100 West Airport Road
 - [Tractor Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Pico-Rivera-CA---8400-Slauson-Ave/Tractor-Technician_00654386) — **J.B. Hunt** · Pico Rivera, CA - 8400 Slauson Ave
+- [Trailer Mechanic](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Harrisburg-PA---Sycamore-Str/Trailer-Mechanic_00654610) — **J.B. Hunt** · Harrisburg, PA - Sycamore Str
 - [Customer Experience Representative](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/Customer-Experience-Representative_00654915-1) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate A & Marketing · northwest_ar
 - [Capacity Procurement Representative II - ICS](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Capacity-Procurement-Representative-II---ICS_00654942) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate B & C · northwest_ar
+- [Dispatcher](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Romulus-MI---37350-Ecorse-Road/Dispatcher_00654976) — **J.B. Hunt** · Romulus, MI - 37350 Ecorse Road
 - [Operations Support Sr, Operations Support](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10183) — **ONE Gas** · Overland Park, KS, United States
 - [Medical Technologist I](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/South-Campus---Hospital/Medical-Technologist-I_JR28540) — **Saint Francis Health System** · South Campus - Hospital
 - [Registered Nurse, RN - Virtual Nursing](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Registered-Nurse-I--Virtual----Virtual-Nursing_JR29050) — **Saint Francis Health System** · Yale Campus - Hospital
@@ -121,6 +182,9 @@ Removed postings: **50**
 - [Respiratory Care Supervisor](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/South-Campus---Hospital/Respiratory-Care-Supervisor_JR34164) — **Saint Francis Health System** · South Campus - Hospital
 - [Vice President, Hot Tapping & Isolation](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Vice-President--Hot-Tapping---Isolation_REQ-03876) — **TD Williamson** · USA, OK, Tulsa · tulsa_ok
 - [Payroll Coordinator](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Payroll-Coordinator_REQ-04089) — **TD Williamson** · USA, OK, Tulsa · tulsa_ok
+- [Low Voltage Service Technician](https://jobs.lever.co/wachter/01e439aa-988b-48ca-a15d-9ead1647f2cf) — **Wachter** · Dallas, TX
+- [Project Manager-Rollout Team](https://jobs.lever.co/wachter/101faa29-30b6-41c3-bb09-a89a3b801cc8) — **Wachter** · Lowell, AR; Bentonville, AR; Fayetteville, AR · northwest_ar
+- [Human Resources Business Partner](https://jobs.lever.co/zeeco/da8f24b4-d33b-42e0-a70b-9a23d32639ac) — **Zeeco** · Broken Arrow, Oklahoma · tulsa_ok
 - [T Level Work Placement Opportunity](https://jobs.lever.co/zeeco/e991cf8e-1a9d-4096-96ea-57bd0077346f) — **Zeeco** · Stamford, England
 
 ## Sources that need attention
@@ -128,10 +192,11 @@ Removed postings: **50**
 - **ONEOK** (`oneok`): SourceFetchError: HTTP 429 from https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs
 - **Williams** (`williams`): SourceFetchError: HTTP 429 from https://williams.wd5.myworkdayjobs.com/wday/cxs/williams/External/jobs
 - **Helmerich & Payne** (`helmerich_payne`): SourceFetchError: HTTP 429 from https://hpinc.wd5.myworkdayjobs.com/wday/cxs/hpinc/HPINC/jobs
+- **TD Williamson** (`td_williamson`): SourceFetchError: HTTP 429 from https://tdwilliamson.wd1.myworkdayjobs.com/wday/cxs/tdwilliamson/TDWCareers/jobs
 - **Simmons Bank** (`simmons_bank`): SourceFetchError: HTTP 429 from https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs
 - **Airgas** (`airgas`): SourceFetchError: HTTP 429 from https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirgasExternalCareer/jobs
-- **ConocoPhillips** (`conocophillips`): SourceFetchError: HTTP 429 from https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs
 - **UMB Bank** (`umb_bank`): SourceFetchError: HTTP 429 from https://umb.wd1.myworkdayjobs.com/wday/cxs/umb/UMBExternal/jobs
 - **Walmart** (`walmart`): SourceFetchError: Pagination safety limit reached for walmart
+- **Saint Francis Health System** (`saint_francis_health_system`): SourceFetchError: HTTP 429 from https://saintfrancis.wd115.myworkdayjobs.com/wday/cxs/saintfrancis/External/jobs
 - **George's Inc.** (`georges`): SourceFetchError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs
 - **Ingredion** (`ingredion`): SourceFetchError: HTTP 429 from https://ingredion.wd1.myworkdayjobs.com/wday/cxs/ingredion/IngredionCareers/jobs
