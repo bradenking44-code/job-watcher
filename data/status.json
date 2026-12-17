@@ -1,14 +1,22 @@
 {
-  "run_time": "2026-12-17T03:16:11Z",
+  "run_time": "2026-12-17T17:55:53Z",
   "run_date": "2026-12-17",
   "first_run_date": "2026-11-09",
   "days_with_success": 38,
-  "open": 5078,
-  "new_today": 78,
+  "open": 5066,
+  "new_today": 96,
   "new_today_ids": [
     "aaon:JR104344",
     "aaon:JR104345",
     "aaon:JR104346",
+    "aaon:JR104363",
+    "arvest_bank:18985:1",
+    "cherokee_nation_businesses_enterprises:32201",
+    "cherokee_nation_businesses_enterprises:32450",
+    "cherokee_nation_businesses_enterprises:32452",
+    "cherokee_nation_businesses_enterprises:32455",
+    "cherokee_nation_businesses_enterprises:32456",
+    "cherokee_nation_businesses_enterprises:32460",
     "helmerich_payne:REQ-2917",
     "helmerich_payne:REQ-3108",
     "helmerich_payne:REQ-3120",
@@ -17,6 +25,14 @@
     "kepler_group:8484870",
     "kepler_group:8484872",
     "kepler_group:8496817",
+    "saint_francis_health_system:JR25473",
+    "saint_francis_health_system:JR29378",
+    "saint_francis_health_system:JR33674",
+    "saint_francis_health_system:JR33937",
+    "saint_francis_health_system:JR34158",
+    "saint_francis_health_system:JR34520",
+    "saint_francis_health_system:JR34526",
+    "saint_francis_health_system:JR34554",
     "simmons_bank:R115476",
     "simmons_bank:R115769",
     "simmons_bank:R115820",
@@ -52,10 +68,10 @@
     "simmons_bank:R115906",
     "simmons_bank:R115907",
     "simmons_bank:R115908",
+    "td_williamson:REQ-03933",
     "td_williamson:REQ-04051",
     "td_williamson:REQ-04068",
     "td_williamson:REQ-04074",
-    "td_williamson:REQ-04090",
     "td_williamson:REQ-04116",
     "tyson_foods:R0500888",
     "umb_bank:R-9908",
@@ -83,9 +99,11 @@
     "williams:R113188",
     "williams:R113197",
     "williams:R113202",
-    "williams:R113209"
+    "williams:R113209",
+    "zeeco:145aa72c-cdce-4587-b2bf-320b4d9ad798",
+    "zeeco:7766299a-2b9d-42c4-8a3b-d1915042b8ba"
   ],
-  "removed_today": 87,
+  "removed_today": 123,
   "sources": [
     {
       "name": "ONEOK",
@@ -98,33 +116,33 @@
       "total": 0,
       "warnings": 0,
       "error": "SourceFetchError: HTTP 429 from https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs",
-      "elapsed_seconds": 115.02
+      "elapsed_seconds": 70.66
     },
     {
       "name": "Williams",
-      "ok": true,
-      "count": 117,
+      "ok": false,
+      "count": 0,
       "source_id": "williams",
       "employer": "Williams",
-      "success": true,
-      "postings": 117,
-      "total": 117,
-      "warnings": 5,
-      "error": "",
-      "elapsed_seconds": 1534.56
+      "success": false,
+      "postings": 0,
+      "total": 0,
+      "warnings": 0,
+      "error": "SourceFetchError: HTTP 429 from https://williams.wd5.myworkdayjobs.com/wday/cxs/williams/External/jobs",
+      "elapsed_seconds": 70.38
     },
     {
       "name": "Helmerich & Payne",
-      "ok": true,
-      "count": 60,
+      "ok": false,
+      "count": 0,
       "source_id": "helmerich_payne",
       "employer": "Helmerich & Payne",
-      "success": true,
-      "postings": 60,
-      "total": 60,
+      "success": false,
+      "postings": 0,
+      "total": 0,
       "warnings": 0,
-      "error": "",
-      "elapsed_seconds": 168.58
+      "error": "SourceFetchError: HTTP 429 from https://hpinc.wd5.myworkdayjobs.com/wday/cxs/hpinc/HPINC/jobs",
+      "elapsed_seconds": 315.9
     },
     {
       "name": "AAON",
@@ -137,33 +155,33 @@
       "total": 210,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 8.38
+      "elapsed_seconds": 11.12
     },
     {
       "name": "TD Williamson",
       "ok": true,
-      "count": 59,
+      "count": 57,
       "source_id": "td_williamson",
       "employer": "TD Williamson",
       "success": true,
-      "postings": 59,
-      "total": 59,
-      "warnings": 0,
+      "postings": 57,
+      "total": 57,
+      "warnings": 1,
       "error": "",
-      "elapsed_seconds": 14.14
+      "elapsed_seconds": 154.89
     },
     {
       "name": "Simmons Bank",
-      "ok": true,
-      "count": 141,
+      "ok": false,
+      "count": 0,
       "source_id": "simmons_bank",
       "employer": "Simmons Bank",
-      "success": true,
-      "postings": 141,
-      "total": 141,
+      "success": false,
+      "postings": 0,
+      "total": 0,
       "warnings": 0,
-      "error": "",
-      "elapsed_seconds": 424.52
+      "error": "SourceFetchError: HTTP 429 from https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs",
+      "elapsed_seconds": 386.42
     },
     {
       "name": "Airgas",
@@ -176,33 +194,33 @@
       "total": 0,
       "warnings": 0,
       "error": "SourceFetchError: HTTP 429 from https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirgasExternalCareer/jobs",
-      "elapsed_seconds": 71.94
+      "elapsed_seconds": 71.91
     },
     {
       "name": "ConocoPhillips",
-      "ok": true,
-      "count": 22,
+      "ok": false,
+      "count": 0,
       "source_id": "conocophillips",
       "employer": "ConocoPhillips",
-      "success": true,
-      "postings": 22,
-      "total": 22,
+      "success": false,
+      "postings": 0,
+      "total": 0,
       "warnings": 0,
-      "error": "",
-      "elapsed_seconds": 167.37
+      "error": "SourceFetchError: HTTP 429 from https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs",
+      "elapsed_seconds": 70.28
     },
     {
       "name": "UMB Bank",
-      "ok": true,
-      "count": 132,
+      "ok": false,
+      "count": 0,
       "source_id": "umb_bank",
       "employer": "UMB Bank",
-      "success": true,
-      "postings": 132,
-      "total": 132,
+      "success": false,
+      "postings": 0,
+      "total": 0,
       "warnings": 0,
-      "error": "",
-      "elapsed_seconds": 376.65
+      "error": "SourceFetchError: HTTP 429 from https://umb.wd1.myworkdayjobs.com/wday/cxs/umb/UMBExternal/jobs",
+      "elapsed_seconds": 1229.44
     },
     {
       "name": "Regent Bank",
@@ -215,20 +233,20 @@
       "total": 15,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 0.2
+      "elapsed_seconds": 0.22
     },
     {
       "name": "Arvest Bank",
       "ok": true,
-      "count": 22,
+      "count": 17,
       "source_id": "arvest_bank",
       "employer": "Arvest Bank",
       "success": true,
-      "postings": 22,
-      "total": 22,
+      "postings": 17,
+      "total": 17,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 0.97
+      "elapsed_seconds": 0.77
     },
     {
       "name": "Zeeco",
@@ -241,7 +259,7 @@
       "total": 110,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 12.87
+      "elapsed_seconds": 1.2
     },
     {
       "name": "Casino Cash Trac",
@@ -254,7 +272,7 @@
       "total": 5,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 0.69
+      "elapsed_seconds": 0.38
     },
     {
       "name": "Tenstreet",
@@ -267,7 +285,7 @@
       "total": 6,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 0.2
+      "elapsed_seconds": 0.11
     },
     {
       "name": "Kepler Group",
@@ -280,7 +298,7 @@
       "total": 67,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 0.21
+      "elapsed_seconds": 0.13
     },
     {
       "name": "Wachter",
@@ -293,7 +311,7 @@
       "total": 147,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 7.46
+      "elapsed_seconds": 3.05
     },
     {
       "name": "Walmart",
@@ -306,46 +324,46 @@
       "total": 0,
       "warnings": 0,
       "error": "SourceFetchError: HTTP 429 from https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs",
-      "elapsed_seconds": 7193.37
+      "elapsed_seconds": 70.32
     },
     {
       "name": "Tyson Foods",
-      "ok": true,
-      "count": 6,
-      "source_id": "tyson_foods",
-      "employer": "Tyson Foods",
-      "success": true,
-      "postings": 6,
-      "total": 6,
-      "warnings": 0,
-      "error": "",
-      "elapsed_seconds": 1.11
-    },
-    {
-      "name": "J.B. Hunt",
-      "ok": true,
-      "count": 373,
-      "source_id": "jb_hunt",
-      "employer": "J.B. Hunt",
-      "success": true,
-      "postings": 373,
-      "total": 373,
-      "warnings": 0,
-      "error": "",
-      "elapsed_seconds": 307.55
-    },
-    {
-      "name": "Saint Francis Health System",
       "ok": false,
       "count": 0,
-      "source_id": "saint_francis_health_system",
-      "employer": "Saint Francis Health System",
+      "source_id": "tyson_foods",
+      "employer": "Tyson Foods",
       "success": false,
       "postings": 0,
       "total": 0,
       "warnings": 0,
-      "error": "SourceFetchError: HTTP 429 from https://saintfrancis.wd115.myworkdayjobs.com/wday/cxs/saintfrancis/External/jobs",
-      "elapsed_seconds": 217.45
+      "error": "SourceFetchError: HTTP 429 from https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN1/jobs",
+      "elapsed_seconds": 70.43
+    },
+    {
+      "name": "J.B. Hunt",
+      "ok": false,
+      "count": 0,
+      "source_id": "jb_hunt",
+      "employer": "J.B. Hunt",
+      "success": false,
+      "postings": 0,
+      "total": 0,
+      "warnings": 0,
+      "error": "SourceFetchError: HTTP 429 from https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs",
+      "elapsed_seconds": 637.27
+    },
+    {
+      "name": "Saint Francis Health System",
+      "ok": true,
+      "count": 611,
+      "source_id": "saint_francis_health_system",
+      "employer": "Saint Francis Health System",
+      "success": true,
+      "postings": 611,
+      "total": 611,
+      "warnings": 0,
+      "error": "",
+      "elapsed_seconds": 410.38
     },
     {
       "name": "George's Inc.",
@@ -358,7 +376,7 @@
       "total": 0,
       "warnings": 0,
       "error": "SourceFetchError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs",
-      "elapsed_seconds": 71.07
+      "elapsed_seconds": 70.38
     },
     {
       "name": "Ingredion",
@@ -371,46 +389,46 @@
       "total": 0,
       "warnings": 0,
       "error": "SourceFetchError: HTTP 429 from https://ingredion.wd1.myworkdayjobs.com/wday/cxs/ingredion/IngredionCareers/jobs",
-      "elapsed_seconds": 213.5
+      "elapsed_seconds": 70.42
     },
     {
       "name": "ONE Gas",
       "ok": true,
-      "count": 29,
+      "count": 28,
       "source_id": "one_gas",
       "employer": "ONE Gas",
       "success": true,
-      "postings": 29,
-      "total": 29,
+      "postings": 28,
+      "total": 28,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 1.11
+      "elapsed_seconds": 1.02
     },
     {
       "name": "Cherokee Nation Businesses",
       "ok": true,
-      "count": 6,
+      "count": 7,
       "source_id": "cherokee_nation_businesses_corporate",
       "employer": "Cherokee Nation Businesses",
       "success": true,
-      "postings": 6,
-      "total": 6,
+      "postings": 7,
+      "total": 7,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 0.72
+      "elapsed_seconds": 0.61
     },
     {
       "name": "Cherokee Nation Businesses",
       "ok": true,
-      "count": 76,
+      "count": 84,
       "source_id": "cherokee_nation_businesses_enterprises",
       "employer": "Cherokee Nation Businesses",
       "success": true,
-      "postings": 76,
-      "total": 76,
+      "postings": 84,
+      "total": 84,
       "warnings": 0,
       "error": "",
-      "elapsed_seconds": 1.2
+      "elapsed_seconds": 1.41
     }
   ]
 }
