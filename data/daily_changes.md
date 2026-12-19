@@ -1,9 +1,9 @@
 # Job Watcher updates — 2026-12-19
 
-Employer boards collected successfully: **11 of 25**.
-New postings: **1578**
+Employer boards collected successfully: **14 of 25**.
+New postings: **1582**
 Reopened postings: **162**
-Removed postings: **1750**
+Removed postings: **1758**
 
 ## New postings
 
@@ -90,6 +90,10 @@ Removed postings: **1750**
 - [I&E Technician - Senior](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Plaquemine-LA/I-E-Technician---Senior_R9386-2) — **ONEOK** · Plaquemine, LA
 - [Storage Operator - Associate](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Mont-Belvieu-TX/Storage-Operator---Associate_R9397-1) — **ONEOK** · Mont Belvieu, TX
 - [Storage Operator - Intermediate](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Mont-Belvieu-TX/Storage-Operator---Intermediate_R9398-2) — **ONEOK** · Mont Belvieu, TX
+- [Shop Technician II, SmartPlug®](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/Norway-Stavanger/Shop-Technician-II--SmartPlug-_REQ-03935) — **TD Williamson** · Norway, Stavanger
+- [CDD - Coordinateur(trice) Transport & Logistique (H/F/X)](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/Belgium-Nivelles/CDD---Coordinateur-trice--Transport---Logistique--H-F-X-_REQ-04107) — **TD Williamson** · Belgium, Nivelles
+- [Senior Mechanical Engineer](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-UT-Salt-Lake-City/Senior-Mechanical-Engineer_REQ-04113) — **TD Williamson** · USA, UT, Salt Lake City
+- [Mechanic Trainee, HT&P](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-IN-Indianapolis/Mechanic-Trainee--HT-P_REQ-04117) — **TD Williamson** · USA, IN, Indianapolis
 - [Meat Cutter and Wrapper](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Fresno-CA/Fresh-Food-Associate_R-128022-2) — **Walmart** · Fresno, CA
 - [Maintenance Custodian Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Fresno-CA/Maintenance-Associate_R-128023-2) — **Walmart** · Fresno, CA
 - [Merchandise and Stocking Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Fresno-CA/Merchandise-and-Stocking-Associate_R-128024-2) — **Walmart** · Fresno, CA
@@ -1755,6 +1759,7 @@ Removed postings: **1750**
 
 - [Relationship Banker (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18923,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Mission, KS
 - [On-Call Banquet Server](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32443) — **Cherokee Nation Businesses** · Claremore, OK, United States · tulsa_ok
+- [Instrument Tech](https://conocophillips.wd1.myworkdayjobs.com/en-US/External/job/Kuparuk-AK/Instrument-Tech_REQ-006775) — **ConocoPhillips** · 2 Locations
 - [Auxiliar de Produção](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Mogi-Guau/Auxiliar-de-Produo_Req-27742) — **Ingredion** · Mogi Guaçu
 - [Warehouse Personnel](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Belcamp-MD/Warehouse-Personnel_Req-29971) — **Ingredion** · Belcamp, MD
 - [Technologist, Technical Service, Batter Breading/Savory Apps US/CAN](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Englewood-CO/Technologist--Technical-Service--Texture---Healthful-Solutions-US-CAN_Req-35774) — **Ingredion** · Englewood, CO
@@ -1847,6 +1852,13 @@ Removed postings: **1750**
 - [Operator I](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Eunice-LA/Operator-I_R9272-2) — **ONEOK** · Eunice, LA
 - [Pipeline Operator](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Watford-City-ND/Pipeline-Operator_R9295-2) — **ONEOK** · Watford City, ND
 - [Scheduler I](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Houston-TX/Scheduler-I_R9304-1) — **ONEOK** · Houston, TX
+- [Environmental Services Worker](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Environmental-Services-Worker_JR31851) — **Saint Francis Health System** · Yale Campus - Hospital
+- [Neurosurgery Physician Assistant III, Days](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Natalie-Building/Physician-Assistant-III--7-on-7-off--Nights_JR31868) — **Saint Francis Health System** · Yale Campus - Natalie Building
+- [Senior Production Planner](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/Belgium-Nivelles/Senior-Production-Planner_REQ-03314) — **TD Williamson** · Belgium, Nivelles
+- [Manager, Procurement](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/Belgium-Nivelles/Manager--Procurement_REQ-03855) — **TD Williamson** · Belgium, Nivelles
+- [Soudeur](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/Belgium-Nivelles/Soudeur_REQ-03963) — **TD Williamson** · Belgium, Nivelles
+- [Field Technician, HT&P](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-PA-Burgettstown/Field-Technician--HT-P---Trainee_REQ-03975) — **TD Williamson** · USA, PA, Burgettstown
+- [Electronics Technician](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-UT-Salt-Lake-City/Electronics-Technician_REQ-04024) — **TD Williamson** · USA, UT, Salt Lake City
 - [Power Equipment Operator](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-FORT-WORTH-06845-ECOMM-WHSE-LOGISTICS/Power-Equipment-Operator_R-1075583) — **Walmart** · (USA) TX FORT WORTH 06845 ECOMM WHSE LOGISTICS
 - [Power Equipment Operator](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-AR-SEARCY-08234-REGIONAL/Power-Equipment-Operator_R-1110464) — **Walmart** · (USA) AR SEARCY 08234 REGIONAL
 - [Freight Handler](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-FORT-WORTH-06845-ECOMM-WHSE-LOGISTICS/Freight-Handler_R-1251904-1) — **Walmart** · (USA) TX FORT WORTH 06845 ECOMM WHSE LOGISTICS
@@ -3509,14 +3521,11 @@ Removed postings: **1750**
 - **ONEOK** (`oneok`): SourceFetchError: HTTP 429 from https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs
 - **Williams** (`williams`): SourceFetchError: HTTP 429 from https://williams.wd5.myworkdayjobs.com/wday/cxs/williams/External/jobs
 - **Helmerich & Payne** (`helmerich_payne`): SourceFetchError: HTTP 429 from https://hpinc.wd5.myworkdayjobs.com/wday/cxs/hpinc/HPINC/jobs
-- **TD Williamson** (`td_williamson`): SourceFetchError: HTTP 429 from https://tdwilliamson.wd1.myworkdayjobs.com/wday/cxs/tdwilliamson/TDWCareers/jobs
 - **Simmons Bank** (`simmons_bank`): SourceFetchError: HTTP 429 from https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs
 - **Airgas** (`airgas`): SourceFetchError: HTTP 429 from https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirgasExternalCareer/jobs
-- **ConocoPhillips** (`conocophillips`): SourceFetchError: HTTP 429 from https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs
 - **UMB Bank** (`umb_bank`): SourceFetchError: HTTP 429 from https://umb.wd1.myworkdayjobs.com/wday/cxs/umb/UMBExternal/jobs
 - **Walmart** (`walmart`): SourceFetchError: HTTP 429 from https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs
 - **Tyson Foods** (`tyson_foods`): SourceFetchError: HTTP 429 from https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN1/jobs
 - **J.B. Hunt** (`jb_hunt`): SourceFetchError: HTTP 429 from https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs
-- **Saint Francis Health System** (`saint_francis_health_system`): SourceFetchError: HTTP 429 from https://saintfrancis.wd115.myworkdayjobs.com/wday/cxs/saintfrancis/External/jobs
 - **George's Inc.** (`georges`): SourceFetchError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs
 - **Ingredion** (`ingredion`): SourceFetchError: HTTP 429 from https://ingredion.wd1.myworkdayjobs.com/wday/cxs/ingredion/IngredionCareers/jobs
