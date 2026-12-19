@@ -1,9 +1,9 @@
 # Job Watcher updates — 2026-12-19
 
-Employer boards collected successfully: **20 of 25**.
-New postings: **1577**
+Employer boards collected successfully: **11 of 25**.
+New postings: **1578**
 Reopened postings: **162**
-Removed postings: **1748**
+Removed postings: **1750**
 
 ## New postings
 
@@ -1584,6 +1584,7 @@ Removed postings: **1748**
 - [Attorney- Transmission & Gulf](https://williams.wd5.myworkdayjobs.com/en-US/External/job/TX-Houston---Tower/Attorney--Transmission---Gulf_R113213) — **Williams** · TX Houston - Tower; Relocation Eligible
 - [Field Office Administrator](https://williams.wd5.myworkdayjobs.com/en-US/External/job/OH-Bowling-Green/Field-Office-Administrator_R113215-1) — **Williams** · OH Bowling Green; Relocation Not Eligible
 - [Credit Analyst I, II, III](https://williams.wd5.myworkdayjobs.com/en-US/External/job/OK-Tulsa---Headquarters/Credit-Analyst-I--II--III_R113236) — **Williams** · OK Tulsa - Headquarters · tulsa_ok
+- [Sr. Project Manager / Project Manager - Flare Systems | Heavy Engineering | Oil & Gas | Pressure Vessels](https://jobs.lever.co/zeeco/9909460a-f1b8-474f-ab57-a92c2e268028) — **Zeeco** · Mumbai, Maharashtra
 
 ## Reopened postings
 
@@ -1752,6 +1753,8 @@ Removed postings: **1748**
 
 ## Removed postings
 
+- [Relationship Banker (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18923,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Mission, KS
+- [On-Call Banquet Server](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32443) — **Cherokee Nation Businesses** · Claremore, OK, United States · tulsa_ok
 - [Auxiliar de Produção](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Mogi-Guau/Auxiliar-de-Produo_Req-27742) — **Ingredion** · Mogi Guaçu
 - [Warehouse Personnel](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Belcamp-MD/Warehouse-Personnel_Req-29971) — **Ingredion** · Belcamp, MD
 - [Technologist, Technical Service, Batter Breading/Savory Apps US/CAN](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Englewood-CO/Technologist--Technical-Service--Texture---Healthful-Solutions-US-CAN_Req-35774) — **Ingredion** · Englewood, CO
@@ -3503,8 +3506,17 @@ Removed postings: **1748**
 
 ## Sources that need attention
 
+- **ONEOK** (`oneok`): SourceFetchError: HTTP 429 from https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs
+- **Williams** (`williams`): SourceFetchError: HTTP 429 from https://williams.wd5.myworkdayjobs.com/wday/cxs/williams/External/jobs
 - **Helmerich & Payne** (`helmerich_payne`): SourceFetchError: HTTP 429 from https://hpinc.wd5.myworkdayjobs.com/wday/cxs/hpinc/HPINC/jobs
 - **TD Williamson** (`td_williamson`): SourceFetchError: HTTP 429 from https://tdwilliamson.wd1.myworkdayjobs.com/wday/cxs/tdwilliamson/TDWCareers/jobs
 - **Simmons Bank** (`simmons_bank`): SourceFetchError: HTTP 429 from https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs
 - **Airgas** (`airgas`): SourceFetchError: HTTP 429 from https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirgasExternalCareer/jobs
+- **ConocoPhillips** (`conocophillips`): SourceFetchError: HTTP 429 from https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs
 - **UMB Bank** (`umb_bank`): SourceFetchError: HTTP 429 from https://umb.wd1.myworkdayjobs.com/wday/cxs/umb/UMBExternal/jobs
+- **Walmart** (`walmart`): SourceFetchError: HTTP 429 from https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs
+- **Tyson Foods** (`tyson_foods`): SourceFetchError: HTTP 429 from https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN1/jobs
+- **J.B. Hunt** (`jb_hunt`): SourceFetchError: HTTP 429 from https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs
+- **Saint Francis Health System** (`saint_francis_health_system`): SourceFetchError: HTTP 429 from https://saintfrancis.wd115.myworkdayjobs.com/wday/cxs/saintfrancis/External/jobs
+- **George's Inc.** (`georges`): SourceFetchError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs
+- **Ingredion** (`ingredion`): SourceFetchError: HTTP 429 from https://ingredion.wd1.myworkdayjobs.com/wday/cxs/ingredion/IngredionCareers/jobs
