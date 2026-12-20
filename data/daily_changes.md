@@ -1,12 +1,46 @@
 # Job Watcher updates — 2026-12-20
 
-Employer boards collected successfully: **11 of 25**.
-New postings: **127**
-Reopened postings: **6**
-Removed postings: **136**
+Employer boards collected successfully: **23 of 25**.
+New postings: **234**
+Reopened postings: **15**
+Removed postings: **241**
 
 ## New postings
 
+- [Business Banker III](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Columbia-MO/Business-Banker-III_R115731) — **Simmons Bank** · Columbia, MO
+- [Relationship Banker I](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Hendersonville-TN/Relationship-Banker-I_R115783) — **Simmons Bank** · Hendersonville, TN
+- [Deposit Operations Specialist I](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Ada-OK/Deposit-Operations-Specialist-I_R115881) — **Simmons Bank** · Ada, OK
+- [Senior Relationship Banker](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/North-Little-Rock-AR/Senior-Relationship-Banker_R115885) — **Simmons Bank** · North Little Rock, AR
+- [Private Banker II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Jackson-TN/Private-Banker-II_R115891-1) — **Simmons Bank** · Jackson, TN
+- [Financial Center Manager I](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Rogers-AR/Financial-Center-Manager-I_R115901) — **Simmons Bank** · Rogers, AR · northwest_ar
+- [Private Banker](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Springfield-MO/Private-Banker_R115902) — **Simmons Bank** · Springfield, MO
+- [Senior Relationship Banker](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Oklahoma-City-OK/Senior-Relationship-Banker_R115903) — **Simmons Bank** · Oklahoma City, OK
+- [Relationship Banker II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Kansas-City-MO/Relationship-Banker-II_R115904) — **Simmons Bank** · Kansas City, MO
+- [Client Specialist II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Jackson-TN/Client-Specialist-II_R115905) — **Simmons Bank** · Jackson, TN
+- [Relationship Banker I](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Martin-TN/Relationship-Banker-I_R115911) — **Simmons Bank** · Martin, TN
+- [Relationship Banker II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Mabank-TX/Relationship-Banker-II_R115912) — **Simmons Bank** · Mabank, TX
+- [Relationship Banker II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Franklin-TN/Relationship-Banker-II_R115915) — **Simmons Bank** · Franklin, TN
+- [Relationship Banker I](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Madill-OK/Relationship-Banker-I_R115920) — **Simmons Bank** · Madill, OK
+- [Relationship Banker II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Sedalia-MO/Relationship-Banker-II_R115924) — **Simmons Bank** · Sedalia, MO
+- [Relationship Banker I](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Sedalia-MO/Relationship-Banker-I_R115925) — **Simmons Bank** · Sedalia, MO
+- [Senior Private Wealth Strategist](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Dallas-TX/Senior-Private-Wealth-Strategist_R115927) — **Simmons Bank** · Dallas, TX
+- [Loan Specialist II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Little-Rock-AR/Loan-Specialist-II_R115934) — **Simmons Bank** · Little Rock, AR; Searcy, AR; Fayetteville, AR; Rogers, AR; Jonesboro, AR · northwest_ar
+- [Loan Specialist II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Little-Rock-AR/Loan-Specialist-II_R115935-1) — **Simmons Bank** · Little Rock, AR; Searcy, AR; Fayetteville, AR; Rogers, AR; Jonesboro, AR · northwest_ar
+- [Loan Specialist II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Little-Rock-AR/Loan-Specialist-II_R115936) — **Simmons Bank** · Little Rock, AR; Searcy, AR; Fayetteville, AR; Rogers, AR; Jonesboro, AR · northwest_ar
+- [Investment Strategist II](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Milwaukee-WI/Investment-Strategist-II_R-9682) — **UMB Bank** · Milwaukee WI; Madison WI
+- [Investment Strategist Sr](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Denver-CO/Investment-Strategist-Sr_R-9786) — **UMB Bank** · Denver CO
+- [Investment Strategist I](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Overland-Park-KS/Investment-Strategist-I_R-9806) — **UMB Bank** · Overland Park KS
+- [Personal Banker I](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Santa-Fe-NM/Personal-Banker-I_R-9893-1) — **UMB Bank** · Santa Fe NM
+- [Commercial Relationship Manager III](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Milwaukee-WI/Commercial-Relationship-Manager-III_R-9903) — **UMB Bank** · Milwaukee WI
+- [Personal Banker II](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Scottsdale-AZ/Personal-Banker-II_R-9909-1) — **UMB Bank** · Scottsdale AZ; AZ - Scottsdale - 16210 N Scottsdale Rd
+- [Personal Banker I](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Abilene-TX/Personal-Banker-I_R-9916-1) — **UMB Bank** · Abilene TX
+- [Motion Designer](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Motion-Designer_R-9918) — **UMB Bank** · Kansas City MO
+- [Personal Banker I](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Albuquerque-NM/Personal-Banker-I_R-9924-1) — **UMB Bank** · Albuquerque NM
+- [Custody Documentation Administrator](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Custody-Documentation-Administrator_R-9926) — **UMB Bank** · Kansas City MO
+- [Branch Manager I](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Arvada-CO/Branch-Manager-I_R-9939-1) — **UMB Bank** · Arvada CO; CO - Arvada - 12501 W 52nd Ave
+- [Business Banking Team Lead II](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Lubbock-TX/Business-Banking-Team-Lead-II_R-9940) — **UMB Bank** · Lubbock TX
+- [Corp Trust Intern](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Corp-Trust-Intern_R-9943) — **UMB Bank** · Kansas City MO
+- [Commercial Loan Closing Coordinator II](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Commercial-Loan-Closing-Coordinator_R-9944) — **UMB Bank** · Kansas City MO; Dubuque IA; Denver CO
 - [Freezer, Cooler and Deli Stocker Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Palmdale-CA/Freezer--Cooler-and-Deli-Stocker-Associate_R-176282-2) — **Walmart** · Palmdale, CA
 - [(USA) Senior Manager I, Operations Improvement, Facility](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-IL-BELVIDERE-02675-GROCERY/XMLNAME--USA--Senior-Manager-I--Operations-Improvement--Facility_R-2513794) — **Walmart** · (USA) IL BELVIDERE 02675 GROCERY
 - [Staff Pharmacist](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-VA-TIMBERVILLE-06952-WM-SUPERCENTER/Staff-Pharmacist_R-2678601) — **Walmart** · (USA) VA TIMBERVILLE 06952 WM SUPERCENTER
@@ -14,16 +48,22 @@ Removed postings: **136**
 - [(CAN) Préposé au traitement des commandes OMNI](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Rouyn-Noranda-QC/XMLNAME--CAN--Prpos-au-traitement-des-commandes-OMNI_R-2715141-1) — **Walmart** · Rouyn-Noranda, QC
 - [(USA) Principal, Software Engineer](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-J-Street-Offices-Suite-2-AR-BENTONVILLE-Home-Office/XMLNAME--USA--Principal--Software-Engineer_R-2724844-1) — **Walmart** · (USA) J Street Offices, Suite #2 AR BENTONVILLE Home Office · northwest_ar
 - [(CAN) Distribution Centre Team Associate - Receiving - Sunday, Monday and Tuesday from 5:30am to 4pm (Part-Time)](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Mississauga-ON/XMLNAME--CAN--Distribution-Centre-Team-Associate---Receiving---Sunday--Monday-and-Tuesday-from-5-30am-to-4pm--Part-Time-_R-2735156-1) — **Walmart** · Mississauga, ON
+- [(USA) Staff Pharmacist (Hourly) - Sam's ***PART-TIME***](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/West-Mifflin-PA/XMLNAME--USA--Staff-Pharmacist--Hourly----Sam-s----PART-TIME---_R-2735253) — **Walmart** · West Mifflin, PA
 - [(USA) Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-IL-MORRIS-00844-WM-SUPERCENTER/XMLNAME--USA--Pharmacy-Pre-Grad-Intern---WM_R-2737083-1) — **Walmart** · (USA) IL MORRIS 00844 WM SUPERCENTER
 - [(USA) Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bourbonnais-IL/XMLNAME--USA--Pharmacy-Pre-Grad-Intern---WM_R-2737127-1) — **Walmart** · Bourbonnais, IL
 - [(USA) Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Pontiac-IL/XMLNAME--USA--Pharmacy-Pre-Grad-Intern---WM_R-2737269-1) — **Walmart** · Pontiac, IL
+- [(USA) Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Watseka-IL/XMLNAME--USA--Pharmacy-Pre-Grad-Intern---WM_R-2737273-2) — **Walmart** · Watseka, IL
 - [(USA) Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Kankakee-IL/XMLNAME--USA--Pharmacy-Pre-Grad-Intern---WM_R-2737275-1) — **Walmart** · Kankakee, IL
 - [(USA) Staff Pharmacist](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-IL-STREATOR-04699-WM-SUPERCENTER/XMLNAME--USA--Staff-Pharmacist_R-2739135) — **Walmart** · (USA) IL STREATOR 04699 WM SUPERCENTER
 - [(USA) Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bardstown-KY/XMLNAME--USA--Pharmacy-Pre-Grad-Intern---WM_R-2740764) — **Walmart** · Bardstown, KY
+- [Pharmacy Assistant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-BC-COURTENAY-03163-WM-SUPERCENTER/Pharmacy-Assistant_R-2741274) — **Walmart** · (CAN) BC COURTENAY 03163 WM SUPERCENTER
 - [(USA) Pharmacy Manager, Store # 02406](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-FL-DELRAY-BEACH-02406-NEIGHBORHOOD-MARKET/XMLNAME--USA--Pharmacy-Manager--Store---02406_R-2741625) — **Walmart** · (USA) FL DELRAY BEACH 02406 NEIGHBORHOOD MARKET
 - [(USA) Pharmacy Manager, Store # 03011](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-FL-BOYNTON-BEACH-03011-NEIGHBORHOOD-MARKET/XMLNAME--USA--Pharmacy-Manager--Store---03011_R-2741634) — **Walmart** · (USA) FL BOYNTON BEACH 03011 NEIGHBORHOOD MARKET
 - [Vision Center Manager](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-PA-TEMPLE-02614-WM-SUPERCENTER/Vision-Center-Manager_R-2741670-1) — **Walmart** · (USA) PA TEMPLE 02614 WM SUPERCENTER
+- [(USA) Merchandising Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Saint-Clairsville-OH/XMLNAME--USA--Merchandising-Lead_R-2741724) — **Walmart** · Saint Clairsville, OH
+- [(USA) Freight Flow Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Saint-Clairsville-OH/XMLNAME--USA--Freight-Flow-Associate_R-2741740) — **Walmart** · Saint Clairsville, OH
 - [(USA) Staff Pharmacist](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-OH-SAINT-CLAIRSVILLE-02199-WM-SUPERCENTER/XMLNAME--USA--Staff-Pharmacist_R-2741908) — **Walmart** · (USA) OH SAINT CLAIRSVILLE 02199 WM SUPERCENTER
+- [(USA) Staff Pharmacist](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-HOUSTON-05612-WM-SUPERCENTER/XMLNAME--USA--Staff-Pharmacist_R-2742022) — **Walmart** · (USA) TX HOUSTON 05612 WM SUPERCENTER
 - [(USA) Pharmacy Manager, Store # 03360](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-AZ-CHANDLER-03360-WM-SUPERCENTER/XMLNAME--USA--Pharmacy-Manager--Store---03360_R-2742410-2) — **Walmart** · (USA) AZ CHANDLER 03360 WM SUPERCENTER
 - [(CAN) Front End Team Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Val-DOr-QC/XMLNAME--CAN--Front-End-Team-Lead_R-2742534) — **Walmart** · Val-D'Or, QC
 - [(USA) Overnight Stocking Coach, Non-Complex](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-NJ-VINELAND-03339-WM-SUPERCENTER/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex_R-2742669-1) — **Walmart** · (USA) NJ VINELAND 03339 WM SUPERCENTER
@@ -120,7 +160,6 @@ Removed postings: **136**
 - [O/N Merchandising Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Dallas-TX/O-N-Merchandising-Lead_R-2743644) — **Walmart** · Dallas, TX
 - [(CAN) Office Support Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Saskatoon-SK/XMLNAME--CAN--Office-Support-Associate_R-2743649) — **Walmart** · Saskatoon, SK
 - [Pharmacy Tech Certified Sam's](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-OK-TULSA-06342-SAMS-CLUB/Pharmacy-Tech-Certified-Sam-s_R-2743650-2) — **Walmart** · (USA) OK TULSA 06342 SAM'S CLUB · tulsa_ok
-- [Untitled role](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal) — **Walmart** · Location not provided
 - [(USA) Freight Flow Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MO-COLUMBIA-08163-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2743652) — **Walmart** · (USA) MO COLUMBIA 08163 SAM'S CLUB
 - [(USA) Personal Shopper - Sam's (PT)](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-AUSTIN-06453-SAMS-CLUB/XMLNAME--USA--Personal-Shopper---Sam-s--PT-_R-2743655) — **Walmart** · (USA) TX AUSTIN 06453 SAM'S CLUB
 - [(CAN) Caissier](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Rouyn-Noranda-QC/XMLNAME--CAN--Caissier_R-2743658) — **Walmart** · Rouyn-Noranda, QC
@@ -134,14 +173,91 @@ Removed postings: **136**
 - [(CAN) Food & Consumables Team Associate (Dairy/Frozen Associate)](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Leduc-AB/XMLNAME--CAN--Food---Consumables-Team-Associate--Dairy-Frozen-Associate-_R-2743701) — **Walmart** · Leduc, AB
 - [(CAN) OMNI Customer Fulfillment Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Cold-Lake-AB/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2743702) — **Walmart** · Cold Lake, AB
 - [Tire and Battery Service Advisor](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MI-KENTWOOD-06319-SAMS-CLUB/Tire-and-Battery-Service-Advisor_R-2743703) — **Walmart** · (USA) MI KENTWOOD 06319 SAM'S CLUB
+- [(USA) Member Team Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Holland-OH/XMLNAME--USA--Member-Team-Lead_R-2743706) — **Walmart** · Holland, OH
+- [Member Specialist - PT](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Holland-OH/Member-Specialist---PT_R-2743707) — **Walmart** · Holland, OH
+- [Personal Shopper - Sam's](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Fort-Myers-FL/Personal-Shopper---Sam-s_R-2743709) — **Walmart** · Fort Myers, FL
+- [(USA) Carwash/Gas Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Salt-Lake-City-UT/XMLNAME--USA--Carwash-Gas-Attendant_R-2743711) — **Walmart** · Salt Lake City, UT
+- [Food & Consumables Team Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-NB-SAINT-JOHN-01175-WAL-MART/Food---Consumables-Team-Associate_R-2743712) — **Walmart** · (CAN) NB SAINT JOHN 01175 WAL-MART
+- [(USA) Produce Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MT-BILLINGS-04805-SAMS-CLUB/XMLNAME--USA--Produce-Lead_R-2743721) — **Walmart** · (USA) MT BILLINGS 04805 SAM'S CLUB
+- [(CAN) Stocking 1 Team Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Thompson-MB/XMLNAME--CAN--Stocking-1-Team-Associate_R-2743722) — **Walmart** · Thompson, MB
+- [(USA) Store Manager - Supercenter](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Defiance-OH/XMLNAME--USA--Store-Manager---Supercenter_R-2743742-1) — **Walmart** · Defiance, OH
+- [OMNI Customer Fulfillment Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-AB-EDMONTON-01149-WM-SUPERCENTER/OMNI-Customer-Fulfillment-Associate_R-2743746) — **Walmart** · (CAN) AB EDMONTON 01149 WM SUPERCENTER
+- [(CAN) Stock Unloader Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Thompson-MB/XMLNAME--CAN--Stock-Unloader-Associate_R-2743748) — **Walmart** · Thompson, MB
+- [(CAN) Stock Unloader Associate (Part Time)](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Thompson-MB/XMLNAME--CAN--Stock-Unloader-Associate--Part-Time-_R-2743749) — **Walmart** · Thompson, MB
+- [(USA) Personal Shopper - Sam's](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-NC-ASHEVILLE-06452-SAMS-CLUB/XMLNAME--USA--Personal-Shopper---Sam-s_R-2743760) — **Walmart** · (USA) NC ASHEVILLE 06452 SAM'S CLUB
+- [(USA) Freight Flow Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-AMARILLO-08279-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2743767) — **Walmart** · (USA) TX AMARILLO 08279 SAM'S CLUB
+- [(USA) Personal Shopper - Sam's FT (4AM - 1230PM)](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Saint-Charles-MO/XMLNAME--USA--Personal-Shopper---Sam-s-FT--4AM---1230PM-_R-2743771) — **Walmart** · Saint Charles, MO
+- [Meat Lead Fresh Meat](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-NC-MATTHEWS-08219-SAMS-CLUB/Meat-Lead-Fresh-Meat_R-2743776) — **Walmart** · (USA) NC MATTHEWS 08219 SAM'S CLUB
+- [(USA) Merchandising Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Metairie-LA/XMLNAME--USA--Merchandising-Lead_R-2743784) — **Walmart** · Metairie, LA
+- [Member Team Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-NC-MOORESVILLE-04917-SAMS-CLUB/Member-Team-Lead_R-2743789) — **Walmart** · (USA) NC MOORESVILLE 04917 SAM'S CLUB
+- [Backroom Associate - Sam's Club](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Fort-Worth-TX/Backroom-Associate---Sam-s-Club_R-2743790) — **Walmart** · Fort Worth, TX
+- [(USA) Cake Decorator PT](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-FL-JACKSONVILLE-08253-SAMS-CLUB/XMLNAME--USA--Cake-Decorator-PT_R-2743793) — **Walmart** · (USA) FL JACKSONVILLE 08253 SAM'S CLUB
+- [Bakery Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-FL-TALLAHASSEE-08120-SAMS-CLUB/Bakery-Lead_R-2743798) — **Walmart** · (USA) FL TALLAHASSEE 08120 SAM'S CLUB
+- [(USA) Backroom Associate - Sam's Club](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Metairie-LA/XMLNAME--USA--Backroom-Associate---Sam-s-Club_R-2743809) — **Walmart** · Metairie, LA
+- [(CAN) Grocery Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Westbank-BC/XMLNAME--CAN--Grocery-Associate_R-2743817) — **Walmart** · Westbank, BC
+- [(CAN) Associé, marchandise générale](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Baie-Comeau-QC/Associ--marchandise-gnrale_R-2743820) — **Walmart** · Baie-Comeau, QC
+- [(CAN) Deli Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Westbank-BC/XMLNAME--CAN--Deli-Associate_R-2743823) — **Walmart** · Westbank, BC
+- [(USA) Assistant Quality Control Manager - Supply Chain](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-FL-COCOA-08851-GROCERY/XMLNAME--USA--Assistant-Quality-Control-Manager---Supply-Chain_R-2743824-1) — **Walmart** · (USA) FL COCOA 08851 GROCERY
+- [(USA) Carwash/Gas Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-KS-LENEXA-08208-SAMS-CLUB/XMLNAME--USA--Carwash-Gas-Attendant_R-2743825) — **Walmart** · (USA) KS LENEXA 08208 SAM'S CLUB
+- [(CAN) Meat Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Westbank-BC/XMLNAME--CAN--Meat-Associate_R-2743827) — **Walmart** · Westbank, BC
+- [(USA) Personal Shopper - Sam's](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-NY-NIAGARA-FALLS-06406-SAMS-CLUB/XMLNAME--USA--Personal-Shopper---Sam-s_R-2743829) — **Walmart** · (USA) NY NIAGARA FALLS 06406 SAM'S CLUB
+- [Area Manager - Floor (Grocery)](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Wintersville-OH/Area-Manager---Floor--Grocery-_R-2743833) — **Walmart** · Wintersville, OH
+- [(USA) Tire & Battery Technician - Automotive](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-VICTORIA-06471-SAMS-CLUB/XMLNAME--USA--Tire---Battery-Technician---Automotive_R-2743836) — **Walmart** · (USA) TX VICTORIA 06471 SAM'S CLUB
+- [(CAN) Préposé au stockage et aux chariots](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Laval-QC/Prpos-au-stockage-et-aux-chariots_R-2743838) — **Walmart** · Laval, QC
+- [(USA) Personal Shopper - Sam's](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-CO-LOVELAND-08147-SAMS-CLUB/XMLNAME--USA--Personal-Shopper---Sam-s_R-2743842) — **Walmart** · (USA) CO LOVELAND 08147 SAM'S CLUB
+- [(USA) Freight Flow Associate-1](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-KS-KANSAS-CITY-04870-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-1_R-2743843) — **Walmart** · (USA) KS KANSAS CITY 04870 SAM'S CLUB
+- [(CAN) Asset Protection Operations Team Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-ON-BRAMPTON-03130-WM-SUPERCENTER/XMLNAME--CAN--Asset-Protection-Operations-Team-Associate_R-2743850) — **Walmart** · (CAN) ON BRAMPTON 03130 WM SUPERCENTER
+- [Food & Consumables Team Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-NB-SAINT-JOHN-01175-WAL-MART/Food---Consumables-Team-Associate_R-2743852) — **Walmart** · (CAN) NB SAINT JOHN 01175 WAL-MART
+- [(USA) Freight Flow Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-NC-MOORESVILLE-04917-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2743854) — **Walmart** · (USA) NC MOORESVILLE 04917 SAM'S CLUB
+- [(CAN) Leader de nuit](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Levis-QC/XMLNAME--CAN--Leader-de-nuit_R-2743858) — **Walmart** · Levis, QC
+- [(CAN) Gérant du service à la clientèle](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Levis-QC/XMLNAME--CAN--Grant-du-service--la-clientle_R-2743861) — **Walmart** · Levis, QC
+- [(USA) Member Specialist](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-DENTON-04905-SAMS-CLUB/XMLNAME--USA--Member-Specialist_R-2743863) — **Walmart** · (USA) TX DENTON 04905 SAM'S CLUB
+- [(USA) Freight Flow Associate-5](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Orlando-FL/XMLNAME--USA--Freight-Flow-Associate-5_R-2743875) — **Walmart** · Orlando, FL
+- [(CAN) Pharmacy Assistant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-ON-FORT-ERIE-03649-WM-SUPERCENTER/XMLNAME--CAN--Pharmacy-Assistant_R-2743882) — **Walmart** · (CAN) ON FORT ERIE 03649 WM SUPERCENTER
+- [(CAN) Overnight Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-BC-CRANBROOK-03183-WM-SUPERCENTER/XMLNAME--CAN--Overnight-Associate_R-2743883) — **Walmart** · (CAN) BC CRANBROOK 03183 WM SUPERCENTER
+- [(CAN) Associé, équipe des activités de protection des biens](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Baie-Comeau-QC/XMLNAME--CAN--Associ--quipe-des-activits-de-protection-des-biens_R-2743888) — **Walmart** · Baie-Comeau, QC
+- [(USA) Tire and Battery Service Advisor](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Weslaco-TX/XMLNAME--USA--Tire-and-Battery-Service-Advisor_R-2743900) — **Walmart** · Weslaco, TX
+- [(USA) Carwash/Gas Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-IA-WATERLOO-06514-SAMS-CLUB/XMLNAME--USA--Carwash-Gas-Attendant_R-2743907) — **Walmart** · (USA) IA WATERLOO 06514 SAM'S CLUB
+- [Deli Bakery Team Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-MB-WINNIPEG-03116-WM-SUPERCENTER/Deli-Bakery-Team-Associate_R-2743916) — **Walmart** · (CAN) MB WINNIPEG 03116 WM SUPERCENTER
+- [(CAN) Overnight Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Westbank-BC/XMLNAME--CAN--Overnight-Associate_R-2743918) — **Walmart** · Westbank, BC
+- [(USA) Tire & Battery Technician - Automotive](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Mcallen-TX/XMLNAME--USA--Tire---Battery-Technician---Automotive_R-2743920) — **Walmart** · Mcallen, TX
+- [(USA) Tire and Battery Center Team Leader](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-NC-GOLDSBORO-06443-SAMS-CLUB/XMLNAME--USA--Tire-and-Battery-Center-Team-Leader_R-2743921) — **Walmart** · (USA) NC GOLDSBORO 06443 SAM'S CLUB
+- [(USA) Carwash/Gas Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Mcallen-TX/XMLNAME--USA--Carwash-Gas-Attendant_R-2743925) — **Walmart** · Mcallen, TX
+- [(USA) Personal Shopper - Sam's](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Paducah-KY/XMLNAME--USA--Personal-Shopper---Sam-s_R-2743927) — **Walmart** · Paducah, KY
+- [Produce Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Abilene-TX/Produce-Lead_R-2743929) — **Walmart** · Abilene, TX
+- [(USA) Member Team Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Abilene-TX/XMLNAME--USA--Member-Team-Lead_R-2743932) — **Walmart** · Abilene, TX
+- [(USA) Member Team Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Abilene-TX/XMLNAME--USA--Member-Team-Lead_R-2743933) — **Walmart** · Abilene, TX
+- [(CAN) Associé au comptoir du service à la clientèle](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Saint-Georges-QC/Associ-au-comptoir-du-service--la-clientle_R-2743935) — **Walmart** · Saint-Georges, QC
+- [(USA) Member Team Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-CT-NEWINGTON-06636-SAMS-CLUB/XMLNAME--USA--Member-Team-Lead_R-2743941) — **Walmart** · (USA) CT NEWINGTON 06636 SAM'S CLUB
+- [(CAN) Overnight Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/E-London-ON/XMLNAME--CAN--Overnight-Associate_R-2743943) — **Walmart** · E. London, ON
+- [(CAN) Food & Consumables Team Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-MB-SELKIRK-01027-WM-SUPERCENTER/XMLNAME--CAN--Food---Consumables-Team-Associate_R-2743945) — **Walmart** · (CAN) MB SELKIRK 01027 WM SUPERCENTER
+- [(USA) Personal Shopper - Sam's](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-HOUSTON-08244-SAMS-CLUB/XMLNAME--USA--Personal-Shopper---Sam-s_R-2743955) — **Walmart** · (USA) TX HOUSTON 08244 SAM'S CLUB
+- [(CAN) Bakery Associate (Internal)](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-ON-GEORGETOWN-03034-WM-SUPERCENTER/XMLNAME--CAN--Bakery-Associate--Internal-_R-2743956) — **Walmart** · (CAN) ON GEORGETOWN 03034 WM SUPERCENTER
+- [(USA) Personal Shopper - Sam's](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-IL-ROCKFORD-08297-SAMS-CLUB/XMLNAME--USA--Personal-Shopper---Sam-s_R-2743958) — **Walmart** · (USA) IL ROCKFORD 08297 SAM'S CLUB
+- [Tire & Battery Technician - Automotive](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Great-Falls-MT/Tire---Battery-Technician---Automotive_R-2743966) — **Walmart** · Great Falls, MT
+- [Merchandising Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-NM-FARMINGTON-06347-SAMS-CLUB/Merchandising-Lead_R-2743971) — **Walmart** · (USA) NM FARMINGTON 06347 SAM'S CLUB · northwest_ar
+- [Member Specialist](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Layton-UT/Member-Specialist_R-2743972) — **Walmart** · Layton, UT
+- [(USA) Personal Shopper - Sam's](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Tucson-AZ/XMLNAME--USA--Personal-Shopper---Sam-s_R-2743974) — **Walmart** · Tucson, AZ
+- [(USA) Member Team Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-HOUSTON-08244-SAMS-CLUB/XMLNAME--USA--Member-Team-Lead_R-2743981) — **Walmart** · (USA) TX HOUSTON 08244 SAM'S CLUB
+- [(CAN) Fashion Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-BC-MERRITT-01036-WAL-MART/XMLNAME--CAN--Fashion-Associate_R-2743984) — **Walmart** · (CAN) BC MERRITT 01036 WAL-MART
+- [(USA) Prepared Food Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Riverdale-UT/XMLNAME--USA--Prepared-Food-Lead_R-2743989) — **Walmart** · Riverdale, UT
 
 ## Reopened postings
 
+- [Relationship Banker II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Memphis-TN/Relationship-Banker-II_R115611) — **Simmons Bank** · Memphis, TN
+- [Portfolio Mgr Senior-Commercial](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/St-Louis-MO/Portfolio-Mgr-Senior-Commercial_R-9487) — **UMB Bank** · St. Louis MO
+- [Model Risk Analyst](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Model-Risk-Analyst_R-9488) — **UMB Bank** · Kansas City MO
+- [Sr. Commercial Relationship Manager - Food, Beverage & Agribusiness](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/CA-REMOTE/Comml-Relationship-Manager-III_R-9635) — **UMB Bank** · CA-REMOTE
+- [Freight Handler](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-FORT-WORTH-06845-ECOMM-WHSE-LOGISTICS/Freight-Handler_R-1251904-1) — **Walmart** · (USA) TX FORT WORTH 06845 ECOMM WHSE LOGISTICS
+- [Freight Handler](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Groveport-OH/Freight-Handler_R-1251948-1) — **Walmart** · Groveport, OH
 - [Power Equipment Operator](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-SANGER-08235-REGIONAL/Power-Equipment-Operator_R-2568303) — **Walmart** · (USA) TX SANGER 08235 REGIONAL
 - [Summer 2027  Intern: Field Supply Chain - Area Manager Corporate Intern](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-LANCASTER-08348-GROCERY/Summer-2027--Intern--Field-Supply-Chain---Area-Manager-Corporate-Intern_R-2617828) — **Walmart** · (USA) TX LANCASTER 08348 GROCERY
 - [(USA) .com Maintenance Technician](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-FORT-WORTH-06845-ECOMM-WHSE-LOGISTICS/XMLNAME--USA--com-Maintenance-Technician_R-2632182) — **Walmart** · (USA) TX FORT WORTH 06845 ECOMM WHSE LOGISTICS
 - [(USA) .com Multi-Skilled Technician](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-FORT-WORTH-06845-ECOMM-WHSE-LOGISTICS/XMLNAME--USA--com-Multi-Skilled-Technician_R-2632256) — **Walmart** · (USA) TX FORT WORTH 06845 ECOMM WHSE LOGISTICS
+- [2027 Summer Intern: Area Manager, Fleet Transportation Corporate Intern](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/XMLNAME-2027-Summer-Intern--Area-Manager--Fleet-Transportation-Corporate-Intern_R-2638908) — **Walmart** · Bentonville, AR; (USA) SC WELLFORD 07123 DISPATCH GROCERY; (USA) TN MIDWAY 06839 DISPATCH TRUCKING; US GA MONROE 06855 DISPATCH GROCERY; (USA) PA WOODLAND 06827 DISPATCH TRUCKING; (USA) VA SUTHERLAND 06823 DISPATCH TRUCKING; (USA) CA FONTANA 07847 DISPATCH GROCERY; (USA) TX SANGER 06868 DISPATCH TRUCKING; (USA) CO LOVELAND 06819 DISPATCH TRUCKING; (USA) CA APPLE VALLEY 07833 DISPATCH TRUCKING · northwest_ar
+- [(USA) Staff Pharmacist (Hourly) - Sam's **PART-TIME/PRN](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MD-SALISBURY-06383-SAMS-CLUB/XMLNAME--USA--Staff-Pharmacist--Hourly----Sam-s---PART-TIME-PRN_R-2689379-1) — **Walmart** · (USA) MD SALISBURY 06383 SAM'S CLUB
 - [Staff Pharmacist - $17,500 Sign On Available](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-AR-CAMDEN-00171-WM-SUPERCENTER/Staff-Pharmacist_R-2690563) — **Walmart** · (USA) AR CAMDEN 00171 WM SUPERCENTER
+- [(CAN) Overnight Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Waterloo-ON/XMLNAME--CAN--Overnight-Associate_R-2710257) — **Walmart** · Waterloo, ON
 - [(USA) Sam's Lift Driver](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-FL-JACKSONVILLE-04964-REGIONAL/XMLNAME--USA--Sam-s-Lift-Driver_R-2714417) — **Walmart** · (USA) FL JACKSONVILLE 04964 REGIONAL
 
 ## Removed postings
@@ -149,6 +265,33 @@ Removed postings: **136**
 - [Housekeeper](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32442) — **Cherokee Nation Businesses** · West Siloam Springs, OK, United States · northwest_ar
 - [Food and Beverage Attendant](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32445) — **Cherokee Nation Businesses** · Sallisaw, OK, United States
 - [Gas Technician Support, Line Locate](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10582) — **ONE Gas** · Tulsa, OK, United States · tulsa_ok
+- [Relationship Banker I](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Mountain-View-AR/Relationship-Banker-I_R115560) — **Simmons Bank** · Mountain View, AR
+- [Director of Enterprise Risk Management](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Little-Rock-AR/Director-of-Enterprise-Risk-Management_R115639) — **Simmons Bank** · Little Rock, AR; Dallas, TX; Rogers, AR; St. Louis, MO · northwest_ar
+- [Relationship Banker II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Wichita-KS/Relationship-Banker-II_R115717) — **Simmons Bank** · Wichita, KS
+- [Consumer Client Specialist](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Little-Rock-AR/Consumer-Client-Specialist_R115718-1) — **Simmons Bank** · Little Rock, AR; Houston, TX; Dallas, TX; Memphis, TN
+- [Relationship Banker I](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Athens-TX/Relationship-Banker-I_R115753) — **Simmons Bank** · Athens, TX
+- [Relationship Banker I](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Cleveland-TN/Relationship-Banker-I_R115773) — **Simmons Bank** · Cleveland, TN
+- [Relationship Banker II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Brownsville-TN/Relationship-Banker-II_R115774-1) — **Simmons Bank** · Brownsville, TN
+- [Senior Relationship Banker- $1K Sign On Bonus](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/El-Dorado-Springs-MO/Senior-Relationship-Banker---1K-Sign-On-Bonus_R115798) — **Simmons Bank** · El Dorado Springs, MO
+- [Trust Assistant](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Springfield-MO/Trust-Assistant_R115808) — **Simmons Bank** · Springfield, MO
+- [Financial Center Manager III](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Olathe-KS/Financial-Center-Manager-III_R115838) — **Simmons Bank** · Olathe, KS
+- [Relationship Banker I](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Dresden-TN/Relationship-Banker-I_R115849) — **Simmons Bank** · Dresden, TN
+- [Financial Center Manager](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Saginaw-TX/Financial-Center-Manager_R115854) — **Simmons Bank** · Saginaw, TX
+- [Financial Center Manager II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Tishomingo-OK/Financial-Center-Manager-II_R115877) — **Simmons Bank** · Tishomingo, OK
+- [Senior Relationship Banker](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Cleveland-TN/Senior-Relationship-Banker_R115893) — **Simmons Bank** · Cleveland, TN
+- [Relationship Banker II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/St-Louis-MO/Relationship-Banker-II_R115897) — **Simmons Bank** · St. Louis, MO
+- [Community Mortgage Banker](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/MO-REMOTE/Community-Mortgage-Banker_R-7615) — **UMB Bank** · MO-REMOTE
+- [Consumer Loan Coordinator II](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Consumer-Loan-Coordinator-II_R-8945) — **UMB Bank** · Kansas City MO
+- [Investment Strategist Sr](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/CO---Denver---1670-Broadway/Investment-Strategist-Sr_R-9394) — **UMB Bank** · CO - Denver - 1670 Broadway; TX - Dallas - 5950 Berkshire Lane, #1600; Plano TX; MO - Clayton - 7700 Forsyth Blvd Ste 120
+- [Corporate Trust Internship](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Corporate-Trust-Internship_R-9498) — **UMB Bank** · Kansas City MO
+- [Personal Banker II](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Midland-TX/Personal-Banker-II_R-9516-1) — **UMB Bank** · Midland TX
+- [Client Advisor-Commercial Card](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Client-Advisor-1_R-9558) — **UMB Bank** · Kansas City MO
+- [Corporate Trust Relationship Manager II](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Denver-CO/Corporate-Trust-Relationship-Manager-II_R-9691) — **UMB Bank** · Denver CO
+- [Institutional Banking Shared Services Product Owner](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Institution-Banking-Shared-Services-Product-Owner_R-9728) — **UMB Bank** · Kansas City MO
+- [Executive Assistant to CEO](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Denver-CO/Executive-Assistant-to-CEO_R-9759) — **UMB Bank** · Denver CO
+- [Securities Services Operations Associate](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Securities-Services-Operations-Associate_R-9800) — **UMB Bank** · Kansas City MO
+- [Investor Services Analyst I](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Ogden-UT/Investor-Services-Analyst-I_R-9896) — **UMB Bank** · Ogden UT; Chadds Ford PA
+- [Business Banking Underwriter](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Business-Banking-Underwriter_R-9908) — **UMB Bank** · Kansas City MO; Dubuque IA; Denver CO
 - [Meat Cutter and Wrapper](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Apple-Valley-MN/Fresh-Food-Associate_R-128094-2) — **Walmart** · Apple Valley, MN
 - [Maintenance Custodian Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Apple-Valley-MN/Maintenance-Associate_R-128095-2) — **Walmart** · Apple Valley, MN
 - [Meat Cutter and Wrapper](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Eagan-MN/Fresh-Food-Associate_R-128098-2) — **Walmart** · Eagan, MN
@@ -202,13 +345,17 @@ Removed postings: **136**
 - [Meat Cutter and Wrapper](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Aurora-CO/Fresh-Food-Associate_R-129564-2) — **Walmart** · Aurora, CO
 - [Maintenance Custodian Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Aurora-CO/Maintenance-Associate_R-129565-2) — **Walmart** · Aurora, CO
 - [Merchandise and Stocking Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Aurora-CO/Merchandise-and-Stocking-Associate_R-129566-2) — **Walmart** · Aurora, CO
+- [Meat Cutter and Wrapper](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Denver-CO/Fresh-Food-Associate_R-129568-2) — **Walmart** · Denver, CO
+- [Maintenance Custodian Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Denver-CO/Maintenance-Associate_R-129569-2) — **Walmart** · Denver, CO
 - [Merchandise and Stocking Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Denver-CO/Merchandise-and-Stocking-Associate_R-129570-2) — **Walmart** · Denver, CO
+- [Meat Cutter and Wrapper](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Fort-Collins-CO/Fresh-Food-Associate_R-129572) — **Walmart** · Fort Collins, CO
 - [Maintenance Custodian Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Fort-Collins-CO/Maintenance-Associate_R-129573-1) — **Walmart** · Fort Collins, CO
 - [Merchandise and Stocking Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Fort-Collins-CO/Merchandise-and-Stocking-Associate_R-129574-2) — **Walmart** · Fort Collins, CO
 - [Meat Cutter and Wrapper](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Lone-Tree-CO/Fresh-Food-Associate_R-129576-2) — **Walmart** · Lone Tree, CO
 - [Maintenance Custodian Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Lone-Tree-CO/Maintenance-Associate_R-129577-1) — **Walmart** · Lone Tree, CO
 - [Merchandise and Stocking Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Lone-Tree-CO/Merchandise-and-Stocking-Associate_R-129578-2) — **Walmart** · Lone Tree, CO
 - [Meat Cutter and Wrapper](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Littleton-CO/Fresh-Food-Associate_R-129580-2) — **Walmart** · Littleton, CO
+- [Maintenance Custodian Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Littleton-CO/Maintenance-Associate_R-129581-2) — **Walmart** · Littleton, CO
 - [Merchandise and Stocking Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Littleton-CO/Merchandise-and-Stocking-Associate_R-129582-2) — **Walmart** · Littleton, CO
 - [Meat Cutter and Wrapper](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Catonsville-MD/Fresh-Food-Associate_R-129608-2) — **Walmart** · Catonsville, MD
 - [Meat Cutter and Wrapper](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Frederick-MD/Fresh-Food-Associate_R-129612-2) — **Walmart** · Frederick, MD
@@ -217,16 +364,34 @@ Removed postings: **136**
 - [Meat Cutter and Wrapper](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Tucson-AZ/Fresh-Food-Associate_R-129724-2) — **Walmart** · Tucson, AZ
 - [Maintenance Custodian Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Tucson-AZ/Maintenance-Associate_R-129725-2) — **Walmart** · Tucson, AZ
 - [Merchandise and Stocking Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Tucson-AZ/Merchandise-and-Stocking-Associate_R-129726) — **Walmart** · Tucson, AZ
+- [Meat Cutter and Wrapper](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Loveland-CO/Fresh-Food-Associate_R-129887-2) — **Walmart** · Loveland, CO
+- [Maintenance Custodian Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Loveland-CO/Maintenance-Associate_R-129888-2) — **Walmart** · Loveland, CO
+- [Meat Cutter and Wrapper](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Saint-Cloud-MN/Fresh-Food-Associate_R-130003-1) — **Walmart** · Saint Cloud, MN
+- [Maintenance Custodian Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Saint-Cloud-MN/Maintenance-Associate_R-130004-1) — **Walmart** · Saint Cloud, MN
+- [Merchandise and Stocking Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Saint-Cloud-MN/Merchandise-and-Stocking-Associate_R-130005-2) — **Walmart** · Saint Cloud, MN
 - [Meat Cutter and Wrapper](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Hagerstown-MD/Fresh-Food-Associate_R-130040-2) — **Walmart** · Hagerstown, MD
 - [Maintenance Custodian Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Hagerstown-MD/Maintenance-Associate_R-130041-2) — **Walmart** · Hagerstown, MD
 - [Merchandise and Stocking Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Hagerstown-MD/Merchandise-and-Stocking-Associate_R-130042-2) — **Walmart** · Hagerstown, MD
+- [Meat Cutter and Wrapper](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Colorado-Springs-CO/Fresh-Food-Associate_R-130269-2) — **Walmart** · Colorado Springs, CO
+- [Maintenance Custodian Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Colorado-Springs-CO/Maintenance-Associate_R-130270-2) — **Walmart** · Colorado Springs, CO
+- [Merchandise and Stocking Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Colorado-Springs-CO/Merchandise-and-Stocking-Associate_R-130271) — **Walmart** · Colorado Springs, CO
 - [Merchandise and Stocking Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MD-SALISBURY-06383-SAMS-CLUB/Merchandise-and-Stocking-Associate_R-131371-2) — **Walmart** · (USA) MD SALISBURY 06383 SAM'S CLUB
 - [Freezer, Cooler and Deli Stocker Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Glendale-AZ/Freezer--Cooler-and-Deli-Stocker-Associate_R-176234-2) — **Walmart** · Glendale, AZ
 - [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Glendale-AZ/Member-Assist-Cart-Attendant_R-176235-2) — **Walmart** · Glendale, AZ
 - [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Glendale-AZ/Cafe-Associate_R-176236-2) — **Walmart** · Glendale, AZ
+- [Freezer, Cooler and Deli Stocker Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Apple-Valley-MN/Freezer--Cooler-and-Deli-Stocker-Associate_R-176240-2) — **Walmart** · Apple Valley, MN
+- [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Apple-Valley-MN/Member-Assist-Cart-Attendant_R-176241-2) — **Walmart** · Apple Valley, MN
+- [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Apple-Valley-MN/Cafe-Associate_R-176242-2) — **Walmart** · Apple Valley, MN
+- [Freezer, Cooler and Deli Stocker Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Eagan-MN/Freezer--Cooler-and-Deli-Stocker-Associate_R-176243-2) — **Walmart** · Eagan, MN
+- [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Eagan-MN/Member-Assist-Cart-Attendant_R-176244-2) — **Walmart** · Eagan, MN
+- [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Eagan-MN/Cafe-Associate_R-176245-2) — **Walmart** · Eagan, MN
+- [Freezer, Cooler and Deli Stocker Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Thornton-CO/Freezer--Cooler-and-Deli-Stocker-Associate_R-176261-2) — **Walmart** · Thornton, CO
 - [Freezer, Cooler and Deli Stocker Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Severn-MD/Freezer--Cooler-and-Deli-Stocker-Associate_R-176294-2) — **Walmart** · Severn, MD
 - [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Severn-MD/Member-Assist-Cart-Attendant_R-176295-2) — **Walmart** · Severn, MD
 - [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Severn-MD/Cafe-Associate_R-176296-1) — **Walmart** · Severn, MD
+- [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Denver-CO/Cafe-Associate_R-176311-2) — **Walmart** · Denver, CO
+- [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bloomington-MN/Member-Assist-Cart-Attendant_R-176337-2) — **Walmart** · Bloomington, MN
+- [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bloomington-MN/Cafe-Associate_R-176338-2) — **Walmart** · Bloomington, MN
 - [Freezer, Cooler and Deli Stocker Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Gilbert-AZ/Freezer--Cooler-and-Deli-Stocker-Associate_R-176406) — **Walmart** · Gilbert, AZ
 - [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Gilbert-AZ/Member-Assist-Cart-Attendant_R-176407-2) — **Walmart** · Gilbert, AZ
 - [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Gilbert-AZ/Cafe-Associate_R-176408-2) — **Walmart** · Gilbert, AZ
@@ -240,18 +405,50 @@ Removed postings: **136**
 - [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Surprise-AZ/Member-Assist-Cart-Attendant_R-176552-2) — **Walmart** · Surprise, AZ
 - [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Surprise-AZ/Cafe-Associate_R-176553-2) — **Walmart** · Surprise, AZ
 - [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Yuma-AZ/Member-Assist-Cart-Attendant_R-176629-2) — **Walmart** · Yuma, AZ
+- [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Yuma-AZ/Cafe-Associate_R-176630-2) — **Walmart** · Yuma, AZ
 - [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Chandler-AZ/Member-Assist-Cart-Attendant_R-176633-2) — **Walmart** · Chandler, AZ
+- [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Chandler-AZ/Cafe-Associate_R-176634-2) — **Walmart** · Chandler, AZ
 - [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Timonium-MD/Member-Assist-Cart-Attendant_R-176653-2) — **Walmart** · Timonium, MD
 - [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Timonium-MD/Cafe-Associate_R-176654-2) — **Walmart** · Timonium, MD
+- [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Fridley-MN/Member-Assist-Cart-Attendant_R-176711-2) — **Walmart** · Fridley, MN
+- [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Woodbury-MN/Member-Assist-Cart-Attendant_R-176717-2) — **Walmart** · Woodbury, MN
 - [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Annapolis-MD/Member-Assist-Cart-Attendant_R-176797-1) — **Walmart** · Annapolis, MD
 - [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Annapolis-MD/Cafe-Associate_R-176798-2) — **Walmart** · Annapolis, MD
 - [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Salisbury-MD/Cafe-Associate_R-176847-2) — **Walmart** · Salisbury, MD
 - [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Laurel-MD/Member-Assist-Cart-Attendant_R-176917-2) — **Walmart** · Laurel, MD
 - [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Laurel-MD/Cafe-Associate_R-176918-2) — **Walmart** · Laurel, MD
+- [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Flagstaff-AZ/Cafe-Associate_R-177056-2) — **Walmart** · Flagstaff, AZ
+- [Freezer, Cooler and Deli Stocker Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Gilbert-AZ/Freezer--Cooler-and-Deli-Stocker-Associate_R-177057-2) — **Walmart** · Gilbert, AZ
+- [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Gilbert-AZ/Member-Assist-Cart-Attendant_R-177058-2) — **Walmart** · Gilbert, AZ
+- [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Phoenix-AZ/Member-Assist-Cart-Attendant_R-177061-2) — **Walmart** · Phoenix, AZ
+- [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Phoenix-AZ/Cafe-Associate_R-177062-1) — **Walmart** · Phoenix, AZ
+- [Freezer, Cooler and Deli Stocker Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Phoenix-AZ/Freezer--Cooler-and-Deli-Stocker-Associate_R-177063-2) — **Walmart** · Phoenix, AZ
+- [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Phoenix-AZ/Member-Assist-Cart-Attendant_R-177064-1) — **Walmart** · Phoenix, AZ
+- [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Phoenix-AZ/Cafe-Associate_R-177065-2) — **Walmart** · Phoenix, AZ
+- [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Baltimore-MD/Cafe-Associate_R-177122) — **Walmart** · Baltimore, MD
 - [Freezer, Cooler and Deli Stocker Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Catonsville-MD/Freezer--Cooler-and-Deli-Stocker-Associate_R-177123-2) — **Walmart** · Catonsville, MD
 - [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Catonsville-MD/Member-Assist-Cart-Attendant_R-177124-2) — **Walmart** · Catonsville, MD
+- [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Catonsville-MD/Cafe-Associate_R-177125-2) — **Walmart** · Catonsville, MD
+- [Freezer, Cooler and Deli Stocker Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Frederick-MD/Freezer--Cooler-and-Deli-Stocker-Associate_R-177126-2) — **Walmart** · Frederick, MD
 - [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Frederick-MD/Member-Assist-Cart-Attendant_R-177127-2) — **Walmart** · Frederick, MD
 - [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Frederick-MD/Cafe-Associate_R-177128-2) — **Walmart** · Frederick, MD
+- [Freezer, Cooler and Deli Stocker Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Gaithersburg-MD/Freezer--Cooler-and-Deli-Stocker-Associate_R-177129) — **Walmart** · Gaithersburg, MD
+- [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Gaithersburg-MD/Member-Assist-Cart-Attendant_R-177130) — **Walmart** · Gaithersburg, MD
+- [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Gaithersburg-MD/Cafe-Associate_R-177131-2) — **Walmart** · Gaithersburg, MD
+- [Freezer, Cooler and Deli Stocker Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Waldorf-MD/Freezer--Cooler-and-Deli-Stocker-Associate_R-177132-1) — **Walmart** · Waldorf, MD
+- [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Waldorf-MD/Member-Assist-Cart-Attendant_R-177133) — **Walmart** · Waldorf, MD
+- [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Waldorf-MD/Cafe-Associate_R-177134-2) — **Walmart** · Waldorf, MD
+- [Cafe Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Hagerstown-MD/Cafe-Associate_R-177268-2) — **Walmart** · Hagerstown, MD
+- [Freezer, Cooler and Deli Stocker Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Timonium-MD/Freezer--Cooler-and-Deli-Stocker-Associate_R-177422-2) — **Walmart** · Timonium, MD
+- [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Flagstaff-AZ/Member-Assist-Cart-Attendant_R-177611-2) — **Walmart** · Flagstaff, AZ
+- [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Baltimore-MD/Member-Assist-Cart-Attendant_R-177635-2) — **Walmart** · Baltimore, MD
+- [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Tucson-AZ/Member-Assist-Cart-Attendant_R-177664-2) — **Walmart** · Tucson, AZ
+- [Member Assist Cart Attendant](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Hagerstown-MD/Member-Assist-Cart-Attendant_R-177811-2) — **Walmart** · Hagerstown, MD
+- [Prepared Meals and Rotisserie Chicken Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Severn-MD/Prepared-Meals-and-Rotisserie-Chicken-Associate_R-230360-2) — **Walmart** · Severn, MD
+- [Prepared Meals and Rotisserie Chicken Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Gilbert-AZ/Prepared-Meals-and-Rotisserie-Chicken-Associate_R-230399-2) — **Walmart** · Gilbert, AZ
+- [Prepared Meals and Rotisserie Chicken Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Avondale-AZ/Prepared-Meals-and-Rotisserie-Chicken-Associate_R-230400-2) — **Walmart** · Avondale, AZ
+- [Prepared Meals and Rotisserie Chicken Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Timonium-MD/Prepared-Meals-and-Rotisserie-Chicken-Associate_R-230492-2) — **Walmart** · Timonium, MD
+- [Prepared Meals and Rotisserie Chicken Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Gaithersburg-MD/Prepared-Meals-and-Rotisserie-Chicken-Associate_R-230725-2) — **Walmart** · Gaithersburg, MD
 - [Baker and Packager Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Albuquerque-NM/Baker-and-Packager-Associate_R-231528-2) — **Walmart** · Albuquerque, NM
 - [Baker and Packager Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Las-Cruces-NM/Baker-and-Packager-Associate_R-231578-2) — **Walmart** · Las Cruces, NM
 - [Baker and Packager Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Albuquerque-NM/Baker-and-Packager-Associate_R-231646-2) — **Walmart** · Albuquerque, NM
@@ -259,43 +456,55 @@ Removed postings: **136**
 - [Baker and Packager Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Farmington-NM/Baker-and-Packager-Associate_R-231755-2) — **Walmart** · Farmington, NM · northwest_ar
 - [Baker and Packager Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Santa-Fe-NM/Baker-and-Packager-Associate_R-231802-2) — **Walmart** · Santa Fe, NM
 - [Baker and Packager Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Albuquerque-NM/Baker-and-Packager-Associate_R-231945-2) — **Walmart** · Albuquerque, NM
+- [(USA) Manager, Creative - Finishing & Compositing](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-LA-CREATIVE-HUB-5404-JANDY-CA-LOS-ANGELES-Home-Office/XMLNAME--USA--Manager--Creative_R-2626681-1) — **Walmart** · (USA) LA CREATIVE HUB 5404 JANDY CA LOS ANGELES Home Office
+- [(IND) SENIOR, SOFTWARE ENGINEER](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2655375-1) — **Walmart** · IN KA BANGALORE Home Office Building 10
+- [Senior Director, Government Affairs and Public Policy, Americas](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-WASHINGTON-DC-GOVERNMENT-AFFAIRS-DC-WASHINGTON-Home-Office/Senior-Director--Government-Affairs-and-Public-Policy--Americas_R-2697353) — **Walmart** · (USA) WASHINGTON DC GOVERNMENT AFFAIRS DC WASHINGTON Home Office
 - [Cake Decorator](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-CA-LA-HABRA-04735-SAMS-CLUB/Cake-Decorator_R-2710971) — **Walmart** · (USA) CA LA HABRA 04735 SAM'S CLUB
 - [(USA) Backroom Associate - Sam's Club](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-CA-ROSEVILLE-06621-SAMS-CLUB/XMLNAME--USA--Backroom-Associate---Sam-s-Club_R-2713133) — **Walmart** · (USA) CA ROSEVILLE 06621 SAM'S CLUB
 - [Freezer/Cooler/Deli](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Chino-CA/Freezer-Cooler-Deli_R-2713190-1) — **Walmart** · Chino, CA
 - [Backroom Associate - Sam's Club](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Fullerton-CA/Backroom-Associate---Sam-s-Club_R-2713245) — **Walmart** · Fullerton, CA
+- [(CAN) Manager, Health and Safety- (CAN) National Manager, Health & Safety – Facility Services](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Mississauga-ON/XMLNAME--CAN--Manager--Health-and-Safety---CAN--National-Manager--Health---Safety---Facility-Services_R-2715887) — **Walmart** · Mississauga, ON
 - [(USA) Personal Shopper Lead - Sam's](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-CA-FRESNO-04704-SAMS-CLUB/XMLNAME--USA--Personal-Shopper-Lead---Sam-s_R-2716356) — **Walmart** · (USA) CA FRESNO 04704 SAM'S CLUB
 - [Member Specialist](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Chino-CA/Member-Specialist_R-2716688) — **Walmart** · Chino, CA
 - [(USA) Whlsale Trade Order Proc](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Gardena-CA/XMLNAME--USA--Whlsale-Trade-Order-Proc_R-2717560) — **Walmart** · Gardena, CA
+- [(USA) Senior Manager, Creative - Fashion](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-LA-CREATIVE-HUB-5404-JANDY-CA-LOS-ANGELES-Home-Office/XMLNAME--USA--Senior-Manager--Creative_R-2717826-1) — **Walmart** · (USA) LA CREATIVE HUB 5404 JANDY CA LOS ANGELES Home Office
+- [(USA) Freight Flow Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-CA-LA-HABRA-04735-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2718915) — **Walmart** · (USA) CA LA HABRA 04735 SAM'S CLUB
+- [(USA) Member Team Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Santa-Clarita-CA/XMLNAME--USA--Member-Team-Lead_R-2718953) — **Walmart** · Santa Clarita, CA
+- [(USA) Member Specialist](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-CA-SOUTH-GATE-06626-SAMS-CLUB/XMLNAME--USA--Member-Specialist_R-2719081) — **Walmart** · (USA) CA SOUTH GATE 06626 SAM'S CLUB
+- [(USA) Member Specialist](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-CA-PALM-DESERT-06609-SAMS-CLUB/XMLNAME--USA--Member-Specialist_R-2719369) — **Walmart** · (USA) CA PALM DESERT 06609 SAM'S CLUB
+- [(USA) Merchandising](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Corona-CA/XMLNAME--USA--Merchandising_R-2719390) — **Walmart** · Corona, CA
+- [Member Team Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-CA-BAKERSFIELD-04819-SAMS-CLUB/Member-Team-Lead_R-2719405) — **Walmart** · (USA) CA BAKERSFIELD 04819 SAM'S CLUB
+- [(USA) Personal Shopper - Sam's](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-CA-LA-HABRA-04735-SAMS-CLUB/XMLNAME--USA--Personal-Shopper---Sam-s_R-2720560) — **Walmart** · (USA) CA LA HABRA 04735 SAM'S CLUB
+- [(USA) Freight Flow Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-CA-RIVERSIDE-06378-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2721753) — **Walmart** · (USA) CA RIVERSIDE 06378 SAM'S CLUB
+- [(USA) Member Specialist](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Fullerton-CA/XMLNAME--USA--Member-Specialist_R-2723517) — **Walmart** · Fullerton, CA
+- [(USA) Backroom Associate - Sam's Club](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-CA-ONTARIO-06619-SAMS-CLUB/XMLNAME--USA--Backroom-Associate---Sam-s-Club_R-2723749) — **Walmart** · (USA) CA ONTARIO 06619 SAM'S CLUB
+- [(USA) Member Team Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Yuba-City-CA/XMLNAME--USA--Member-Team-Lead_R-2723777) — **Walmart** · Yuba City, CA
 - [(USA) Cake Decorator](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MI-COMSTOCK-PARK-06359-SAMS-CLUB/XMLNAME--USA--Cake-Decorator_R-2731027) — **Walmart** · (USA) MI COMSTOCK PARK 06359 SAM'S CLUB
 - [(USA) Member Specialist](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MI-LANSING-04781-SAMS-CLUB/XMLNAME--USA--Member-Specialist_R-2732089) — **Walmart** · (USA) MI LANSING 04781 SAM'S CLUB
 - [(USA) Member Specialist](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Muskegon-MI/XMLNAME--USA--Member-Specialist_R-2732634) — **Walmart** · Muskegon, MI
 - [Tire & Battery Technician - Automotive](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MI-KENTWOOD-06319-SAMS-CLUB/Tire---Battery-Technician---Automotive_R-2732962) — **Walmart** · (USA) MI KENTWOOD 06319 SAM'S CLUB
 - [(USA) Freight Flow Associate-4](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Novi-MI/XMLNAME--USA--Freight-Flow-Associate-4_R-2733931) — **Walmart** · Novi, MI
 - [(USA) Cake Decorator](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MI-GRAND-BLANC-04944-SAMS-CLUB/XMLNAME--USA--Cake-Decorator_R-2734913) — **Walmart** · (USA) MI GRAND BLANC 04944 SAM'S CLUB
+- [(USA) Backroom Associate - Sam's Club](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Mount-Pleasant-MI/XMLNAME--USA--Backroom-Associate---Sam-s-Club_R-2735225) — **Walmart** · Mount Pleasant, MI
+- [(USA) Cake Decorator](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Mount-Pleasant-MI/XMLNAME--USA--Cake-Decorator_R-2735290) — **Walmart** · Mount Pleasant, MI
 - [(USA) Senior Meat Cutter](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MI-HOLLAND-06417-SAMS-CLUB/XMLNAME--USA--Senior-Meat-Cutter_R-2735534) — **Walmart** · (USA) MI HOLLAND 06417 SAM'S CLUB
+- [(USA) Personal Shopper - Sam's](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MI-LANSING-04781-SAMS-CLUB/XMLNAME--USA--Personal-Shopper---Sam-s_R-2735770) — **Walmart** · (USA) MI LANSING 04781 SAM'S CLUB
 - [(USA) Personal Shopper - Sam's](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Port-Huron-MI/XMLNAME--USA--Personal-Shopper---Sam-s_R-2735848) — **Walmart** · Port Huron, MI
+- [(USA) Optical Associate, Non-Certified – Sam’s Club](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Novi-MI/XMLNAME--USA--Optical-Associate--Non-Certified---Sam-s-Club_R-2736408) — **Walmart** · Novi, MI
 - [(USA) Freight Flow Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Nashville-TN/XMLNAME--USA--Freight-Flow-Associate_R-2737530) — **Walmart** · Nashville, TN
+- [(USA) Tire & Battery Technician - Automotive](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Battle-Creek-MI/XMLNAME--USA--Tire---Battery-Technician---Automotive_R-2738090) — **Walmart** · Battle Creek, MI
 - [(USA) Staff Pharmacist](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MI-CANTON-03476-WM-SUPERCENTER/XMLNAME--USA--Staff-Pharmacist_R-2740862) — **Walmart** · (USA) MI CANTON 03476 WM SUPERCENTER
 - [Full-Time Overnight Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-NS-YARMOUTH-01016-WM-SUPERCENTER/Full-Time-Overnight-Associate_R-2741909) — **Walmart** · (CAN) NS YARMOUTH 01016 WM SUPERCENTER
+- [(USA) Asset Protection Associate - All DC/FC](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-VA-PRINCE-GEORGE-07303-REGIONAL/XMLNAME--USA--Asset-Protection-Associate---All-DC-FC_R-2742090-1) — **Walmart** · (USA) VA PRINCE GEORGE 07303 REGIONAL
 - [(CAN) Stocking 2 Team Lead](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Stettler-AB/XMLNAME--CAN--Stocking-2-Team-Lead_R-2742259) — **Walmart** · Stettler, AB
 - [Overnight Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Campbell-River-BC/Overnight-Associate_R-2742277) — **Walmart** · Campbell River, BC
+- [(CAN) Customer Service Manager](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Camrose-AB/XMLNAME--CAN--Customer-Service-Manager_R-2742304) — **Walmart** · Camrose, AB
+- [Technician, Facility Services, HVAC-Refrigeration](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Dearborn-MI/Technician--Facility-Services--HVAC-Refrigeration_R-2742649) — **Walmart** · Dearborn, MI
 - [(CAN) Préposé au traitement des commandes OMNI](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-QC-SAINTE-AGATHE-DES-MONTS-01020-WM-SUPERCENTER/XMLNAME--CAN--Prpos-au-traitement-des-commandes-OMNI_R-2742671) — **Walmart** · (CAN) QC SAINTE-AGATHE-DES-MONTS 01020 WM SUPERCENTER
 - [(CAN) General Merchandise Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-ON-CAMBRIDGE-03152-WM-SUPERCENTER/XMLNAME--CAN--General-Merchandise-Associate_R-2742680) — **Walmart** · (CAN) ON CAMBRIDGE 03152 WM SUPERCENTER
 - [Untitled role](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal) — **Walmart** · Location not provided
 
 ## Sources that need attention
 
-- **ONEOK** (`oneok`): SourceFetchError: HTTP 429 from https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs
-- **Williams** (`williams`): SourceFetchError: HTTP 429 from https://williams.wd5.myworkdayjobs.com/wday/cxs/williams/External/jobs
-- **Helmerich & Payne** (`helmerich_payne`): SourceFetchError: HTTP 429 from https://hpinc.wd5.myworkdayjobs.com/wday/cxs/hpinc/HPINC/jobs
-- **TD Williamson** (`td_williamson`): SourceFetchError: HTTP 429 from https://tdwilliamson.wd1.myworkdayjobs.com/wday/cxs/tdwilliamson/TDWCareers/jobs
-- **Simmons Bank** (`simmons_bank`): SourceFetchError: HTTP 429 from https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs
 - **Airgas** (`airgas`): SourceFetchError: HTTP 429 from https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirgasExternalCareer/jobs
-- **ConocoPhillips** (`conocophillips`): SourceFetchError: HTTP 429 from https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs
-- **UMB Bank** (`umb_bank`): SourceFetchError: HTTP 429 from https://umb.wd1.myworkdayjobs.com/wday/cxs/umb/UMBExternal/jobs
-- **Walmart** (`walmart`): SourceFetchError: HTTP 429 from https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs
-- **Tyson Foods** (`tyson_foods`): SourceFetchError: HTTP 429 from https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN1/jobs
-- **J.B. Hunt** (`jb_hunt`): SourceFetchError: HTTP 429 from https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs
-- **Saint Francis Health System** (`saint_francis_health_system`): SourceFetchError: HTTP 429 from https://saintfrancis.wd115.myworkdayjobs.com/wday/cxs/saintfrancis/External/jobs
-- **George's Inc.** (`georges`): SourceFetchError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs
 - **Ingredion** (`ingredion`): SourceFetchError: HTTP 429 from https://ingredion.wd1.myworkdayjobs.com/wday/cxs/ingredion/IngredionCareers/jobs
