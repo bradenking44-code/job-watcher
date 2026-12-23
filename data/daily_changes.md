@@ -1,16 +1,22 @@
 # Job Watcher updates — 2026-12-23
 
-Employer boards collected successfully: **21 of 25**.
-New postings: **34**
-Reopened postings: **5**
-Removed postings: **47**
+Employer boards collected successfully: **12 of 25**.
+New postings: **41**
+Reopened postings: **9**
+Removed postings: **62**
 
 ## New postings
 
+- [Supplier Quality Assurance Technician](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Memphis-TN/Supplier-Quality-Assurance-Technician_JR103805) — **AAON** · Memphis, TN
 - [Warehouse Production Leader](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Longview-TX/Warehouse-Production-Leader_JR104389) — **AAON** · Longview, TX
+- [Director Category Management](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Tulsa-OK/Director-Category-Management_JR104390) — **AAON** · Tulsa, OK; Remote - Florida; Remote - Colorado; Remote - Illinois; Remote - Maryland; Remote - Missouri; Remote - Montana; Remote - Arkansas; Remote - Louisiana; Remote - Kentucky; Remote - Arizona; Remote - Georgia; Remote - Kansas; Remote - Mississippi; Remote - Alabama; Remote - Oklahoma; Remote - Pennsylvania; Remote - Idaho; Remote - Oregon; Remote - Indiana; Remote - California · tulsa_ok
+- [Relationship Banker  (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19041,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Midwest City, OK
 - [Mortgage Quality Assurance Analyst](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19042,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Lowell, AR · northwest_ar
+- [HVAC Licensed Journeyman](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32490) — **Cherokee Nation Businesses** · West Siloam Springs, OK, United States · northwest_ar
+- [Inventory Control Specialist F&B](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32491) — **Cherokee Nation Businesses** · Tunica, MS, United States; Robinsonville, MS, United States
 - [Eagle Ford - Sr Process Safety Engineer](https://conocophillips.wd1.myworkdayjobs.com/en-US/External/job/Kenedy-TX/Eagle-Ford---Sr-Process-Safety-Engineer_REQ-006796) — **ConocoPhillips** · Kenedy, TX
 - [LIVE HANGER - grade 5](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Harrisonburg-VA/LIVE-HANGER---grade-5_JR-2026010013) — **George's Inc.** · Harrisonburg, VA
+- [Maintenance Apprentice - Level 1](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Springdale-AR/Maintenance-Apprentice---Level-1_JR-2026010035-1) — **George's Inc.** · Springdale, AR · northwest_ar
 - [Auxiliar de Produção](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Mogi-Guau/Auxiliar-de-Produo_Req-41232) — **Ingredion** · Mogi Guaçu
 - [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Commerce-CA---6055-Randolph-St/Manager-Trainee_00657010) — **J.B. Hunt** · Commerce, CA - 6055 Randolph St
 - [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Fresno-CA---2020-S-East-Ave/Manager-Trainee_00657052) — **J.B. Hunt** · Fresno, CA - 2020 S East Ave
@@ -39,21 +45,35 @@ Removed postings: **47**
 - [Project Engineer](https://jobs.lever.co/zeeco/984c5a75-a81f-41f7-8ddf-b00a1298b95c) — **Zeeco** · Tulsa, Oklahoma · tulsa_ok
 - [Project Manager/Engineer](https://jobs.lever.co/zeeco/a13e4429-40da-45a9-a9d9-8f04f2729341) — **Zeeco** · Plainville, Connecticut; Tulsa, Oklahoma · tulsa_ok
 - [Entry Level Structural/Civil/Mechanical Engineer](https://jobs.lever.co/zeeco/b06ec6e2-b787-4d23-9411-2444072e76dc) — **Zeeco** · Tulsa, Oklahoma · tulsa_ok
+- [Manager / Assistant Manager - Chartered Accountant - Finance & Accounts (Manufacturing / Oil & Gas)](https://jobs.lever.co/zeeco/d82e11f0-d65f-4f6f-8d66-d6f052947cd5) — **Zeeco** · Mumbai
 - [Service Engineer – Fired Heater Division](https://jobs.lever.co/zeeco/dcbb73cc-069f-4c1c-9039-adc9526c4ca5) — **Zeeco** · Tulsa, Oklahoma · tulsa_ok
 - [Applications Engineer - Vapor](https://jobs.lever.co/zeeco/ed817302-d43f-4cdd-a54e-e040fad3c995) — **Zeeco** · Tulsa, Oklahoma · tulsa_ok
 
 ## Reopened postings
 
+- [Relationship Banker  (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18742,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Neosho, MO
+- [Relationship Banker (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18745,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Bartlesville, OK · tulsa_ok
+- [Teller (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19006,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Neosho, MO
 - [Journeyman Electrician](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31900) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
 - [Armed Security Guard](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32065) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
 - [Armed Security Guard](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32160) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
+- [Food and Beverage Attendant](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32362) — **Cherokee Nation Businesses** · Claremore, OK, United States · tulsa_ok
 - [Materials Analyst II, Purchasing and Materials](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10594) — **ONE Gas** · Tulsa, OK, United States · tulsa_ok
 - [Nurse Technician - Cardiac Telemetry](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Nurse-Technician---Cardiac-Telemetry_JR33158) — **Saint Francis Health System** · Yale Campus - Hospital
 
 ## Removed postings
 
 - [Assembler I Line 5 I C-Shift (Fri-Sun 6am-6pm)](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Redmond-OR/Assembler-I-Line-5-I-C-Shift--Fri-Sun-6am-6pm-_JR103439) — **AAON** · Redmond, OR
+- [Manager, Materials Control](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Memphis-TN/Manager--Materials-Control_JR103925) — **AAON** · Memphis, TN
+- [Relationship Banker 4](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18958,8%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Hot Springs, AR
+- [Relationship Banker  (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18989,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Norman, OK
+- [Teller](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19022,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Tulsa, OK · tulsa_ok
+- [Teller (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19029,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Broken Arrow, OK · tulsa_ok
+- [Arvest Wealth Management Trust Officer 3](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19032,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Oklahoma City, OK
+- [Teller](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19035,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Siloam Springs, AR · northwest_ar
+- [Banquet Captain](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32158) — **Cherokee Nation Businesses** · Claremore, OK, United States · tulsa_ok
 - [Sr Table Games Dual Rate](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32387) — **Cherokee Nation Businesses** · West Siloam Springs, OK, United States · northwest_ar
+- [Housekeeper](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32475) — **Cherokee Nation Businesses** · Roland, OK, United States
 - [Regional Director, Food Safety and Quality Assurance](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Edinburg-VA/Regional-Director--Food-Safety-and-Quality-Assurance_JR-2026009581) — **George's Inc.** · Edinburg, VA
 - [Reliability Engineer](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/North-Kansas-City-MO/Reliability-Engineer_Req-38106-1) — **Ingredion** · North Kansas City, MO
 - [Senior Project Engineer](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/London-ON/Senior-Project-Engineer_Req-39394) — **Ingredion** · London, ON
@@ -63,6 +83,7 @@ Removed postings: **47**
 - [Vendedor Técnico Sr](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Mogi-Guau/Vendedor-Tcnico-Sr_Req-40901) — **Ingredion** · Mogi Guaçu
 - [Trailer Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Chicago-IL---3642-W-47th-Str/Refrigeration-Technician_00637420) — **J.B. Hunt** · Chicago, IL - 3642 W. 47th Str
 - [Warranty Coordinator](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---Terminal/Warranty-Coordinator_00655214-1) — **J.B. Hunt** · Lowell, AR - Terminal · northwest_ar
+- [Line Locator Entry - IBEW, Customer Service Field](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10577) — **ONE Gas** · Leavenworth, KS, United States
 - [Commercial Business Analyst](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Tulsa-OK/Commercial-Business-Analyst_R9263-1) — **ONEOK** · Tulsa, OK · tulsa_ok
 - [Storage Operator - Associate](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Mont-Belvieu-TX/Storage-Operator---Associate_R9397-1) — **ONEOK** · Mont Belvieu, TX
 - [Storage Operator - Intermediate](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Mont-Belvieu-TX/Storage-Operator---Intermediate_R9398-2) — **ONEOK** · Mont Belvieu, TX
@@ -81,6 +102,8 @@ Removed postings: **47**
 - [Audit Specialist (Paid Internship)](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/UT---Ogden---2225-Washington-Blvd/Audit-Specialist--Paid-Internship-_R-9555) — **UMB Bank** · UT - Ogden - 2225 Washington Blvd; UT-REMOTE; ID-REMOTE
 - [Personal Banker I- $1000 sign on bonus](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Fresno-CA/Personal-Banker-I_R-9841-1) — **UMB Bank** · Fresno CA; CA - Fresno  - 255 E River Park Cir, Suite 180
 - [Personal Banker I](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Salina-KS/Personal-Banker-I_R-9845-1) — **UMB Bank** · Salina KS
+- [Low Voltage Technician](https://jobs.lever.co/wachter/274e7e63-3df7-4544-be1e-4d849edb2fd6) — **Wachter** · Dallas, TX
+- [Low Voltage Technician](https://jobs.lever.co/wachter/d73b56c3-1ce3-4dfa-9b8f-d6be12d2175d) — **Wachter** · Philadelphia, PA; Trenton, NJ; Wilmington, DE; MT Laurel, NJ
 - [Environmental Specialist II/III/IV (Air Compliance)](https://williams.wd5.myworkdayjobs.com/en-US/External/job/WV-Moundsville---Office/Environmental-Specialist-II-III-IV_R111981) — **Williams** · WV Moundsville - Office; PA Pittsburgh; OH Cambridge - Cambridge Wheeling Main
 - [Project Manager/Engineer](https://jobs.lever.co/zeeco/013c6394-d82d-4ad2-92f2-d8705dafc3f5) — **Zeeco** · Plainville, Connecticut; Tulsa, Oklahoma · tulsa_ok
 - [Project Engineer](https://jobs.lever.co/zeeco/02026853-e922-4fae-a353-44ee20a7ef68) — **Zeeco** · Tulsa, Oklahoma · tulsa_ok
@@ -90,7 +113,9 @@ Removed postings: **47**
 - [Controls Engineer](https://jobs.lever.co/zeeco/48ab06e1-d002-4eea-a801-c3bda39d1d25) — **Zeeco** · Tulsa, Oklahoma · tulsa_ok
 - [Applications Engineer - Vapor](https://jobs.lever.co/zeeco/4d1b1f2d-7ec4-4fb4-adaf-d01feb8b9edc) — **Zeeco** · Tulsa, Oklahoma · tulsa_ok
 - [Service Engineer - Power Division](https://jobs.lever.co/zeeco/56416e9b-6b90-4478-8278-3d7660e3ee30) — **Zeeco** · Tulsa, Oklahoma · tulsa_ok
+- [Assistant Manager - Chartered Accountant - Finance & Accounts (Manufacturing / Oil & Gas)](https://jobs.lever.co/zeeco/581ed270-f513-4fba-94d0-98f365155ab6) — **Zeeco** · Mumbai, Maharashtra
 - [Senior Project Engineer](https://jobs.lever.co/zeeco/5f63e60a-dd40-4700-83e5-d957b593f0c5) — **Zeeco** · Tulsa, Oklahoma · tulsa_ok
+- [Talent Acquisition Specialist](https://jobs.lever.co/zeeco/7766299a-2b9d-42c4-8a3b-d1915042b8ba) — **Zeeco** · Stamford, England
 - [Applications Engineer](https://jobs.lever.co/zeeco/793d7e52-1c56-4940-a856-cb0902074386) — **Zeeco** · Tulsa, Oklahoma · tulsa_ok
 - [Entry Level Process Engineer - Flares](https://jobs.lever.co/zeeco/98d4ed9f-c67d-40d3-a096-831240164a35) — **Zeeco** · Tulsa, Oklahoma · tulsa_ok
 - [Entry Level Structural/Civil/Mechanical Engineer](https://jobs.lever.co/zeeco/a6272b1b-c863-4d05-b20a-0ce690019b30) — **Zeeco** · Tulsa, Oklahoma · tulsa_ok
@@ -99,10 +124,20 @@ Removed postings: **47**
 - [Entry Level Mechanical Design Engineer](https://jobs.lever.co/zeeco/ce8c44a2-6971-46d3-972d-6a58ab865a38) — **Zeeco** · Tulsa, Oklahoma · tulsa_ok
 - [Project Engineer](https://jobs.lever.co/zeeco/d17dd4f9-b1bc-498b-9fb8-a5bedeebc083) — **Zeeco** · Tulsa, Oklahoma · tulsa_ok
 - [Project Engineer](https://jobs.lever.co/zeeco/d1a25e00-fa13-4d88-9e57-eb314a14b6b5) — **Zeeco** · Tulsa, Oklahoma · tulsa_ok
+- [Structural Design Engineer (Heavy Engineering and Oil and Gas)](https://jobs.lever.co/zeeco/ff1393c2-b3d7-4cfc-b7f1-9cbf1130a19f) — **Zeeco** · Pune, Maharashtra
 
 ## Sources that need attention
 
+- **ONEOK** (`oneok`): SourceFetchError: HTTP 429 from https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs
+- **Williams** (`williams`): SourceFetchError: HTTP 429 from https://williams.wd5.myworkdayjobs.com/wday/cxs/williams/External/jobs
 - **Helmerich & Payne** (`helmerich_payne`): SourceFetchError: HTTP 429 from https://hpinc.wd5.myworkdayjobs.com/wday/cxs/hpinc/HPINC/jobs
+- **TD Williamson** (`td_williamson`): SourceFetchError: HTTP 429 from https://tdwilliamson.wd1.myworkdayjobs.com/wday/cxs/tdwilliamson/TDWCareers/jobs
 - **Simmons Bank** (`simmons_bank`): SourceFetchError: HTTP 429 from https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs
 - **Airgas** (`airgas`): SourceFetchError: HTTP 429 from https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirgasExternalCareer/jobs
+- **ConocoPhillips** (`conocophillips`): SourceFetchError: HTTP 429 from https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs
+- **UMB Bank** (`umb_bank`): SourceFetchError: HTTP 429 from https://umb.wd1.myworkdayjobs.com/wday/cxs/umb/UMBExternal/jobs
 - **Walmart** (`walmart`): SourceFetchError: HTTP 429 from https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs
+- **Tyson Foods** (`tyson_foods`): SourceFetchError: HTTP 429 from https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN1/jobs
+- **J.B. Hunt** (`jb_hunt`): SourceFetchError: HTTP 429 from https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs
+- **Saint Francis Health System** (`saint_francis_health_system`): SourceFetchError: HTTP 429 from https://saintfrancis.wd115.myworkdayjobs.com/wday/cxs/saintfrancis/External/jobs
+- **Ingredion** (`ingredion`): SourceFetchError: HTTP 429 from https://ingredion.wd1.myworkdayjobs.com/wday/cxs/ingredion/IngredionCareers/jobs
