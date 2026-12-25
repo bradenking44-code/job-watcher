@@ -3,7 +3,7 @@
 Employer boards collected successfully: **16 of 25**.
 New postings: **588**
 Reopened postings: **42**
-Removed postings: **621**
+Removed postings: **625**
 
 ## New postings
 
@@ -643,6 +643,9 @@ Removed postings: **621**
 
 ## Removed postings
 
+- [Teller](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18629,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Broken Arrow, OK · tulsa_ok
+- [Well Intervention Engineer - Midland, TX](https://conocophillips.wd1.myworkdayjobs.com/en-US/External/job/Midland-TX/Well-Intervention-Engineer---Midland--TX_REQ-006871) — **ConocoPhillips** · Midland, TX
+- [Nurse Technician - Med Surg](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Nurse-Technician---Med-Surg_JR33805-1) — **Saint Francis Health System** · Muskogee Campus - Hospital
 - [EVP Deposit Product, Payments, and Pricing](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Little-Rock-AR/EVP-Deposit-Product--Payments--and-Pricing_R115129) — **Simmons Bank** · Little Rock, AR
 - [Relationship Banker II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Lockwood-MO/Relationship-Banker-II_R115284) — **Simmons Bank** · Lockwood, MO
 - [Banker Foundation Trainee](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Little-Rock-AR/Banker-Foundation-Trainee_R115553) — **Simmons Bank** · Little Rock, AR
@@ -1264,15 +1267,16 @@ Removed postings: **621**
 - [(CAN) Overnight Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Saskatoon-SK/XMLNAME--CAN--Overnight-Associate_R-2745345) — **Walmart** · Saskatoon, SK
 - [(USA) Senior Meat Cutter](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Weslaco-TX/XMLNAME--USA--Senior-Meat-Cutter_R-2745349) — **Walmart** · Weslaco, TX
 - [Packing Operator, Manufacturing (Monday-Thursday, 2:00pm-12:30am) - $22.40/hr.](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Robinson-TX/Packing-Operator--Manufacturing--Monday-Thursday--2-00pm-12-30am-----2240-hr_R-2745388) — **Walmart** · Robinson, TX
+- [Technical Staff Specialist](https://williams.wd5.myworkdayjobs.com/en-US/External/job/TX-Houston---Tower/Technical-Staff-Specialist_R113246) — **Williams** · TX Houston - Tower
 
 ## Sources that need attention
 
 - **ONEOK** (`oneok`): SourceFetchError: HTTP 429 from https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs
-- **Williams** (`williams`): SourceFetchError: HTTP 429 from https://williams.wd5.myworkdayjobs.com/wday/cxs/williams/External/jobs
 - **Helmerich & Payne** (`helmerich_payne`): SourceFetchError: HTTP 429 from https://hpinc.wd5.myworkdayjobs.com/wday/cxs/hpinc/HPINC/jobs
 - **TD Williamson** (`td_williamson`): SourceFetchError: HTTP 429 from https://tdwilliamson.wd1.myworkdayjobs.com/wday/cxs/tdwilliamson/TDWCareers/jobs
+- **Simmons Bank** (`simmons_bank`): SourceFetchError: HTTP 429 from https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs
 - **Airgas** (`airgas`): SourceFetchError: HTTP 429 from https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirgasExternalCareer/jobs
-- **ConocoPhillips** (`conocophillips`): SourceFetchError: HTTP 429 from https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs
 - **UMB Bank** (`umb_bank`): SourceFetchError: HTTP 429 from https://umb.wd1.myworkdayjobs.com/wday/cxs/umb/UMBExternal/jobs
+- **Walmart** (`walmart`): SourceFetchError: Pagination safety limit reached for walmart
 - **George's Inc.** (`georges`): SourceFetchError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs
 - **Ingredion** (`ingredion`): SourceFetchError: HTTP 429 from https://ingredion.wd1.myworkdayjobs.com/wday/cxs/ingredion/IngredionCareers/jobs
