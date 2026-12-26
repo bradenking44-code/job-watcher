@@ -1,15 +1,26 @@
 # Job Watcher updates — 2026-12-26
 
-Employer boards collected successfully: **17 of 25**.
-New postings: **14**
+Employer boards collected successfully: **16 of 25**.
+New postings: **25**
 Reopened postings: **0**
-Removed postings: **22**
+Removed postings: **29**
 
 ## New postings
 
+- [Fixed Asset Accountant](https://hpinc.wd5.myworkdayjobs.com/en-US/HPINC/job/Tulsa-OK-USA/Fixed-Asset-Accountant_REQ-3098) — **Helmerich & Payne** · Tulsa-OK-USA · tulsa_ok
+- [Datacenter & Cloud Operations Manager](https://hpinc.wd5.myworkdayjobs.com/en-US/HPINC/job/Tulsa-OK-USA/Datacenter---Cloud-Operations-Manager_REQ-3115-1) — **Helmerich & Payne** · Tulsa-OK-USA · tulsa_ok
+- [Pricing Analyst](https://hpinc.wd5.myworkdayjobs.com/en-US/HPINC/job/Tulsa-OK-USA/Pricing-Analyst_REQ-3131) — **Helmerich & Payne** · Tulsa-OK-USA · tulsa_ok
 - [Supervisor - Measurement (DOT)](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Lubbock-TX/Supervisor---Measurement--DOT-_R9416-2) — **ONEOK** · Lubbock, TX
 - [Pipeline Operator - Intermediate](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Pineville-LA/Pipeline-Operator---Intermediate_R9423-1) — **ONEOK** · Pineville, LA
 - [Project Manager - Engineering](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Tulsa-OK/Project-Manager---Engineering_R9432-1) — **ONEOK** · Tulsa, OK · tulsa_ok
+- [Registered Nurse, RN - Emergency Center Muskogee](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse-I-Emergency-Center-Muskogee_JR30692) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [Registered Nurse, RN Medical Surgical Observation](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse-I-2-S-Observation_JR33011-1) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [Registered Nurse, RN Medical Surgical Observation](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse-I-2-S-Observation_JR33012) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [Registered Nurse, RN - Emergency Center Muskogee](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse-I_JR33200) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [Registered Nurse (Internal Traveler), RN - Medical Surgical](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse--Internal-Traveler---RN---Medical-Surgical_JR34126-1) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [Registered Nurse (Internal Traveler), RN - PCU](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse--Internal-Traveler---RN---PCU_JR34128) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [LPN - Emergency Center Muskogee](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/LPN---Emergency-Center-Muskogee_JR34417) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [LPN - Emergency Center Muskogee](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/LPN---Emergency-Center-Muskogee_JR34632) — **Saint Francis Health System** · Muskogee Campus - Hospital
 - [(CAN) Overnight Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Surrey-BC/XMLNAME--CAN--Overnight-Associate_R-2738257) — **Walmart** · Surrey, BC
 - [(USA) Overnight Stocking Coach, Non-Complex](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-IRVING-02649-WM-SUPERCENTER/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex_R-2744344-2) — **Walmart** · (USA) TX IRVING 02649 WM SUPERCENTER
 - [(IND) SENIOR, SOFTWARE ENGINEER](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2745959) — **Walmart** · IN KA BANGALORE Home Office Building 11
@@ -24,10 +35,16 @@ Removed postings: **22**
 
 ## Removed postings
 
+- [Info Sec Analyst 1 - Threat Intelligence (On-site)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19011,9%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Rogers, AR · northwest_ar
+- [Facilities Maintenance Associate](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32432) — **Cherokee Nation Businesses** · Fort Gibson, OK, United States
+- [Fixed Asset Accountant](https://hpinc.wd5.myworkdayjobs.com/en-US/HPINC/job/Houston-TX-USA/Fixed-Asset-Accountant_REQ-2917) — **Helmerich & Payne** · Houston-TX-USA; Tulsa-OK-USA; Odessa-TX-USA · tulsa_ok
+- [Senior Manager, Global Real Estate](https://hpinc.wd5.myworkdayjobs.com/en-US/HPINC/job/Tulsa-OK-USA/Senior-Manager--Global-Real-Estate_REQ-2978) — **Helmerich & Payne** · Tulsa-OK-USA · tulsa_ok
+- [Manager, IT Business Operations](https://hpinc.wd5.myworkdayjobs.com/en-US/HPINC/job/Tulsa-OK-USA/Manager--IT-Business-Operations_REQ-3108) — **Helmerich & Payne** · Tulsa-OK-USA · tulsa_ok
 - [Senior Project Engineer (Automation / Control)](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Banglen/Senior-Project-Engineer--Automation---Control-_Req-38916) — **Ingredion** · Banglen
 - [Maintenance Supervisor](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Banglen/Maintenance-Supervisor_Req-39180) — **Ingredion** · Banglen
 - [Operations Lead](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Richland-WA/Operations-Lead_Req-39881) — **Ingredion** · Richland, WA
 - [Account Manager, Industrial Solutions – Midwest](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Home-Office---Ohio/Account-Manager--Industrial-Solutions---Midwest_Req-40792) — **Ingredion** · Home Office - Ohio; Home Office - Indiana; Home Office - Pennsylvania
+- [Practicante de SSOMA](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Lima/Practicante-de-SSOMA_Req-41267) — **Ingredion** · Lima
 - [Project Manager - Engineering](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Tulsa-OK/Project-Manager---Engineering_R8270-1) — **ONEOK** · Tulsa, OK · tulsa_ok
 - [Plant Operator - Senior](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Geismar-LA/Plant-Operator---Senior_R9252-2) — **ONEOK** · Geismar, LA
 - [Equipment Analyst (Bridgeport, Weatherford, Denton, TX)](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Bridgeport-TX/Equipment-Analyst--Bridgeport--Weatherford--Denton--TX-_R9300-1) — **ONEOK** · Bridgeport, TX
@@ -35,6 +52,7 @@ Removed postings: **22**
 - [Operations Controller (NU)](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Tulsa-OK/Operations-Controller--NU-_R9376-2) — **ONEOK** · Tulsa, OK · tulsa_ok
 - [Plant Operator - Intermediate](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Plaquemine-LA/Plant-Operator---Intermediate_R9383) — **ONEOK** · Plaquemine, LA
 - [Registered Nurse (Internal Traveler), RN - Progressive Care Unit](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse--Internal-Traveler---RN---Progressive-Care-Unit_JR33873) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [Registered Nurse, RN - Labor and Delivery](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse--RN---Labor-and-Delivery_JR34294) — **Saint Francis Health System** · Muskogee Campus - Hospital
 - [(CAN) Distribution Centre Team Associate - Receiving - Sunday, Monday and Tuesday from 5:30am to 4pm (Part-Time)](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Mississauga-ON/XMLNAME--CAN--Distribution-Centre-Team-Associate---Receiving---Sunday--Monday-and-Tuesday-from-5-30am-to-4pm--Part-Time-_R-2735156-1) — **Walmart** · Mississauga, ON
 - [(IND) Software Engineer III](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--Software-Engineer-III_R-2738258-1) — **Walmart** · IN KA BANGALORE Home Office Building 11
 - [(CAN) Technician - HVAC/R](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-ON-TORONTO-STOCKYARDS-01004-WM-SUPERCENTER/XMLNAME--CAN--Technician---HVAC-R_R-2742653) — **Walmart** · (CAN) ON TORONTO (STOCKYARDS) 01004 WM SUPERCENTER
@@ -49,11 +67,12 @@ Removed postings: **22**
 
 ## Sources that need attention
 
+- **ONEOK** (`oneok`): SourceFetchError: HTTP 429 from https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs
 - **Williams** (`williams`): SourceFetchError: HTTP 429 from https://williams.wd5.myworkdayjobs.com/wday/cxs/williams/External/jobs
-- **Helmerich & Payne** (`helmerich_payne`): SourceFetchError: HTTP 429 from https://hpinc.wd5.myworkdayjobs.com/wday/cxs/hpinc/HPINC/jobs
-- **TD Williamson** (`td_williamson`): SourceFetchError: HTTP 429 from https://tdwilliamson.wd1.myworkdayjobs.com/wday/cxs/tdwilliamson/TDWCareers/jobs
-- **Simmons Bank** (`simmons_bank`): SourceFetchError: HTTP 429 from https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs
 - **Airgas** (`airgas`): SourceFetchError: HTTP 429 from https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirgasExternalCareer/jobs
+- **ConocoPhillips** (`conocophillips`): SourceFetchError: HTTP 429 from https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs
 - **UMB Bank** (`umb_bank`): SourceFetchError: HTTP 429 from https://umb.wd1.myworkdayjobs.com/wday/cxs/umb/UMBExternal/jobs
+- **Walmart** (`walmart`): SourceFetchError: HTTP 429 from https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs
 - **Tyson Foods** (`tyson_foods`): SourceFetchError: HTTP 429 from https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN1/jobs
+- **J.B. Hunt** (`jb_hunt`): SourceFetchError: HTTP 429 from https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs
 - **George's Inc.** (`georges`): SourceFetchError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs
