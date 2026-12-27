@@ -1,13 +1,32 @@
 # Job Watcher updates — 2026-12-27
 
 Employer boards collected successfully: **13 of 25**.
-New postings: **0**
-Reopened postings: **0**
-Removed postings: **1**
+New postings: **9**
+Reopened postings: **1**
+Removed postings: **4**
+
+## New postings
+
+- [Registered Nurse, RN - Progressive Care Unit](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse-I-PCU_JR30584) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [Registered Nurse, RN - Medical Surgical](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse-I-Med-Surg-7-Tower_JR32365) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [Registered Nurse, RN - Medical Surgical](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse-I-Med-Surg-6-Tower_JR32555) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [Registered Nurse (Internal Traveler), RN - ICU](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse--Internal-Traveler--ICU_JR32926) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [Registered Nurse, RN - Intensive care Unit](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse--RN---Intensive-care-Unit_JR33318) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [LPN - Medical Surgical](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/LPN---Medical-Surgical_JR33446) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [Registered Nurse, RN - Intensive Care Unit](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse--RN---Intensive-Care-Unit_JR33489) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [Registered Nurse, RN - Medical Surgical](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse--RN---Medical-Surgical_JR33597) — **Saint Francis Health System** · Muskogee Campus - Hospital
+- [Registered Nurse (Internal Traveler), RN - Medical Surgical](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse--Internal-Traveler---RN---Medical-Surgical_JR34260) — **Saint Francis Health System** · Muskogee Campus - Hospital
+
+## Reopened postings
+
+- [LPN - Medical Surgical](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/LPN---Medical-Surgical_JR33600) — **Saint Francis Health System** · Muskogee Campus - Hospital
 
 ## Removed postings
 
+- [Field Technician, Damage Prevention](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10597) — **ONE Gas** · Harlingen, TX, United States
+- [Registered Nurse, RN - Medical Surgical](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Tower/Registered-Nurse-I-Medical-Surgical_JR27269) — **Saint Francis Health System** · Muskogee Campus - Tower
 - [Nurse Technician - Cardiac Telemetry](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Nurse-Technician---Cardiac-Telemetry_JR28250) — **Saint Francis Health System** · Yale Campus - Hospital
+- [Registered Nurse, RN - Progressive Care Unit](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Nurse-I-PCU_JR30281) — **Saint Francis Health System** · Muskogee Campus - Hospital
 
 ## Sources that need attention
 
@@ -19,7 +38,7 @@ Removed postings: **1**
 - **Airgas** (`airgas`): SourceFetchError: HTTP 429 from https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirgasExternalCareer/jobs
 - **ConocoPhillips** (`conocophillips`): SourceFetchError: HTTP 429 from https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs
 - **UMB Bank** (`umb_bank`): SourceFetchError: HTTP 429 from https://umb.wd1.myworkdayjobs.com/wday/cxs/umb/UMBExternal/jobs
-- **Walmart** (`walmart`): SourceFetchError: HTTP 429 from https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs
+- **Walmart** (`walmart`): SourceFetchError: Pagination safety limit reached for walmart
 - **Tyson Foods** (`tyson_foods`): SourceFetchError: HTTP 429 from https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN1/jobs
 - **George's Inc.** (`georges`): SourceFetchError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs
 - **Ingredion** (`ingredion`): SourceFetchError: HTTP 429 from https://ingredion.wd1.myworkdayjobs.com/wday/cxs/ingredion/IngredionCareers/jobs
