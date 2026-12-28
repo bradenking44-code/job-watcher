@@ -1,14 +1,33 @@
 # Job Watcher updates — 2026-12-28
 
-Employer boards collected successfully: **23 of 25**.
-New postings: **97**
-Reopened postings: **1**
-Removed postings: **101**
+Employer boards collected successfully: **14 of 25**.
+New postings: **120**
+Reopened postings: **8**
+Removed postings: **146**
 
 ## New postings
 
-- [IT Support Technician](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Longview-TX/IT-Support-Technician_JR104391-1) — **AAON** · Longview, TX
 - [VP Engineering](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Tulsa-OK/VP-Engineering_JR104397) — **AAON** · Tulsa, OK · tulsa_ok
+- [TMPS Sales Advisor 1](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19007,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Tulsa, OK · tulsa_ok
+- [Sr Firewall/Network Engineer](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32495) — **Cherokee Nation Businesses** · Tulsa, OK, United States · tulsa_ok
+- [Sr Firewall/Network Engineer](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32495) — **Cherokee Nation Businesses** · Tulsa, OK, United States · tulsa_ok
+- [Facilities Maintenance Associate](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32496) — **Cherokee Nation Businesses** · Tahlequah, OK, United States · tulsa_ok
+- [Vet Tech](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32497) — **Cherokee Nation Businesses** · Claremore, OK, United States · tulsa_ok
+- [Entry Clerk](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32498) — **Cherokee Nation Businesses** · Claremore, OK, United States · tulsa_ok
+- [Maintenance Technician - Level 1](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Springdale-AR/Maintenance-Technician---Level-1_JR-2026009903-1) — **George's Inc.** · Springdale, AR · northwest_ar
+- [LEAD I - grade 4](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Harrisonburg-VA/LEAD-I---grade-4_JR-2026010052) — **George's Inc.** · Harrisonburg, VA
+- [Supervisor, Feed Mill](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Long-Street-Feed-Mill/Supervisor--Feed-Mill_JR-2026010054) — **George's Inc.** · Long Street Feed Mill
+- [Customer Experience Representative - ICS](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Olathe-KS---10515-S-K-7-Hwy/Customer-Experience-Representative---ICS_00656971) — **J.B. Hunt** · Olathe, KS - 10515 S K 7 Hwy
+- [Client Manager I - ICS](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Denver-CO---4475-E-50th-Ave/Client-Manager-I---ICS_00656983) — **J.B. Hunt** · Denver, CO - 4475 E 50th Ave
+- [Transportation Manger II](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Waxahachie-TX---710-FM-664/Transportation-Manger-II_00657615) — **J.B. Hunt** · Waxahachie, TX - 710 FM 664
+- [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Dallas-TX---3140-Duncanville-Rd/Manager-Trainee_00657672-1) — **J.B. Hunt** · Dallas, TX - 3140 Duncanville Rd
+- [Tractor Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Batesville-AR---596-Ramsey-Rd/Tractor-Technician_00657744) — **J.B. Hunt** · Batesville, AR - 596 Ramsey Rd
+- [Building Custodian](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Houston-TX---Gellhorn-Dr/Building-Custodian_00657748) — **J.B. Hunt** · Houston, TX - Gellhorn Dr.
+- [Mobile Trailer Technician II](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/East-Brunswick-NJ---Edgeboro-Rd/Mobile-Trailer-Technician-II_00657893) — **J.B. Hunt** · East Brunswick, NJ - Edgeboro Rd
+- [Manager, Enterprise Security](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10466) — **ONE Gas** · United States; Tulsa, OK, United States · tulsa_ok
+- [Gas Technician, Customer Service Field](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10614) — **ONE Gas** · Monahans, TX, United States
+- [Field Technician Sr, P&M and Instrumentation](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10640) — **ONE Gas** · Anadarko, OK, United States
+- [Project Manager](https://jobs.lever.co/wachter/06bd9ad2-9d5a-48d6-8d99-5d17d79ed9e5) — **Wachter** · Mount Laurel, NJ
 - [Freight Flow Associate - FT](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Katy-TX/Freight-Flow-Associate---FT_R-2699819) — **Walmart** · Katy, TX
 - [Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/New-Albany-MS/Pharmacy-Pre-Grad-Intern---WM_R-2733503) — **Walmart** · New Albany, MS
 - [Pharmacy Assistant -Part Time](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-ON-OAKVILLE-03200-WM-SUPERCENTER/Pharmacy-Assistant--Part-Time_R-2746961) — **Walmart** · (CAN) ON OAKVILLE 03200 WM SUPERCENTER
@@ -104,18 +123,71 @@ Removed postings: **101**
 - [(USA) Freight Flow Associate-2](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-FL-CLEARWATER-06420-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-2_R-2747654) — **Walmart** · (USA) FL CLEARWATER 06420 SAM'S CLUB
 - [(USA) Freight Flow Associate-1](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-FL-CLEARWATER-06420-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-1_R-2747655) — **Walmart** · (USA) FL CLEARWATER 06420 SAM'S CLUB
 - [(USA) Personal Shopper - Sam's](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Freehold-NJ/XMLNAME--USA--Personal-Shopper---Sam-s_R-2747658) — **Walmart** · Freehold, NJ
+- [Planning Lead / Planning Manager - Construction Services (Heavy Engineering)](https://jobs.lever.co/zeeco/349fe497-d3da-4298-92be-280faa97260c) — **Zeeco** · Site
+- [Mechanical Lead - Global Field Services (Heavy Engineering)](https://jobs.lever.co/zeeco/7d86b966-5b5d-44fc-a98b-37f48611d24a) — **Zeeco** · Site
+- [Sales & Applications Engineer - Burners, Flare Systems & Combustion Solutions (Heavy Engineering / Oil and Gas)](https://jobs.lever.co/zeeco/8f8f5401-28d5-486c-8cad-72c7c30fc651) — **Zeeco** · Mumbai, Maharashtra
+- [Refractory Inspector (API 936 Certified) - Heavy Engineering and Manufacturing](https://jobs.lever.co/zeeco/a98448a6-c790-46c3-95a5-1c79477e2653) — **Zeeco** · Wada, Maharashtra
 
 ## Reopened postings
 
+- [Assistant Production Manager - Assembly (Fri.-Mon.)](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Memphis-TN/Assistant-Production-Manager---Assembly--Fri-Mon-_JR103973) — **AAON** · Memphis, TN
+- [Info Sec Analyst 1 - Threat Intelligence (On-site)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19011,9%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Rogers, AR · northwest_ar
+- [Banquet Server](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31672) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
+- [Guest Service Agent](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31932) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
+- [Armed Security Guard](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32327) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
+- [IT Audio Visual Analyst III](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32461) — **Cherokee Nation Businesses** · Tulsa, OK, United States · tulsa_ok
+- [Trailer Mechanic](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Sumner-WA---540-142nd-Ave/Trailer-Mechanic_00637539) — **J.B. Hunt** · Sumner, WA - 540 142nd Ave.
 - [(USA) Seasonal Whse Associate-LOGS S4 IB](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-GA-LITHIA-SPRINGS-04993-ECOMM-WHSE-LOGISTICS/XMLNAME--USA--Seasonal-Whse-Associate-LOGS-S4-IB_R-2712861) — **Walmart** · (USA) GA LITHIA SPRINGS 04993 ECOMM WHSE LOGISTICS
 
 ## Removed postings
 
+- [QC Testing Technician I](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Redmond-OR/QC-Testing-Technician-I_JR102277) — **AAON** · Redmond, OR
+- [Welder Helper (Nights M-F 5pm-3:30am)](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Memphis-TN/Welder-Helper--Nights-M-F-5pm-3-30am-_JR103981) — **AAON** · Memphis, TN
+- [Manufacturing Worker - Panel Assembler (M-F 6am-4:30pm)](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Memphis-TN/Manufacturing-Worker---Panel-Assembler--M-F-6am-4-30pm-_JR104150) — **AAON** · Memphis, TN
+- [End of Line Tester: Mon-Thurs 6am-4:30pm](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Redmond-OR/End-of-Line-Tester--Mon-Thurs-6am-4-30pm_JR104161) — **AAON** · Redmond, OR
+- [Machine Operator (A-Shift M-F 6am-4:30pm)](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Memphis-TN/Machine-Operator--A-Shift-M-F-6am-4-30pm-_JR104246) — **AAON** · Memphis, TN
+- [Machine Operator I (B-Shift M-F 5pm-3:30am)](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Memphis-TN/Machine-Operator-I--B-Shift-M-F-5pm-3-30am-_JR104247-1) — **AAON** · Memphis, TN
+- [I&C Engineer I](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Longview-TX/I-C-Engineer-I_JR104260) — **AAON** · Longview, TX
+- [Assistant Production Manager – Fabrication B-Shift (M-F 5pm - 3:30am)](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Memphis-TN/Assistant-Production-Manager---Fabrication-B-Shift--M-F-5pm---3-30am-_JR104296) — **AAON** · Memphis, TN
+- [Teller](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18979,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Owasso, OK · tulsa_ok
+- [Outrider Dayrate](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/30499) — **Cherokee Nation Businesses** · Claremore, OK, United States · tulsa_ok
+- [Unarmed Security Guard](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/30552) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
+- [Racing Maintenance Equipment Driver](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31605) — **Cherokee Nation Businesses** · Claremore, OK, United States · tulsa_ok
+- [Cocktail Server](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31679) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
+- [Armed Security Guard](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32065) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
+- [Room Chef](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32113) — **Cherokee Nation Businesses** · Tahlequah, OK, United States · tulsa_ok
+- [Sr Inventory and Data Entry Associate](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32177) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
+- [Dishwasher](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32208) — **Cherokee Nation Businesses** · Tahlequah, OK, United States · tulsa_ok
+- [Placing Judge/Photo Finish](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32437) — **Cherokee Nation Businesses** · Claremore, OK, United States · tulsa_ok
+- [Food and Beverage Attendant](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32456) — **Cherokee Nation Businesses** · Ramona, OK, United States
+- [Armed Security Guard](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32470) — **Cherokee Nation Businesses** · South Coffeyville, OK, United States
+- [On-Call Banquet Server](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32478) — **Cherokee Nation Businesses** · Tahlequah, OK, United States · tulsa_ok
+- [Food and Beverage Attendant](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32482) — **Cherokee Nation Businesses** · Fort Gibson, OK, United States
+- [Lead Outpost Cashier](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32483) — **Cherokee Nation Businesses** · Tahlequah, OK, United States · tulsa_ok
+- [Maintenance Technician (2nd Shift) **$2000 Sign-On Bonus**](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Cassville-MO/Maintenance-Technician--2nd-Shift-----2000-Sign-On-Bonus--_JR-2026009709) — **George's Inc.** · Cassville, MO
+- [LIVE HANGER - grade 5](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Harrisonburg-VA/LIVE-HANGER---grade-5_JR-2026010013) — **George's Inc.** · Harrisonburg, VA
 - [Senior Auditor](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/So-Paulo/Senior-Auditor_Req-36488) — **Ingredion** · São Paulo
 - [Training Specialist](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Bedford-Park-IL/Training-Specialist_Req-40843) — **Ingredion** · Bedford Park, IL
+- [Warehouse Associate II](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Conover-NC---1123-4th-ST-SW/Warehouse-Associate-II_00603572) — **J.B. Hunt** · Conover, NC - 1123 4th ST SW
+- [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Dublin-OH---425-Metro-Place-Suite-500/Manager-Trainee_00637736) — **J.B. Hunt** · Dublin, OH - 425 Metro Place Suite 500
+- [Trailer Technician I](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Memphis-TN---Tuggle-Rd/Trailer-Technician-I_00642592) — **J.B. Hunt** · Memphis, TN - Tuggle Rd
+- [Trailer Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Palmetto-GA---8105-Williams-Rd/Trailer-Technician_00642703) — **J.B. Hunt** · Palmetto, GA - 8105 Williams Rd
+- [Integrated Capacity Solutions Intern Summer 2027](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Dallas-TX---3140-Duncanville-Rd/Operations-Intern-Summer-2027_00646897) — **J.B. Hunt** · Dallas, TX - 3140 Duncanville Rd
+- [Operations Intern Summer 2027](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Danville-AR---East-8th-Street/Operations-Intern-Summer-2027_00648469) — **J.B. Hunt** · Danville, AR - East 8th Street; Lowell, AR - JB Hunt Corporate A & Marketing · northwest_ar
+- [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Cromwell-KY---489-Cromwell-Rd/Manager-Trainee_00654388) — **J.B. Hunt** · Cromwell, KY - 489 Cromwell Rd
+- [Mobile Trailer Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Chicago-IL---3650-W-47th-St-JBH/Mobile-Trailer-Technician_00655337-1) — **J.B. Hunt** · Chicago, IL - 3650 W 47th St JBH
+- [Customer Experience Account Manager](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Customer-Experience-Account-Manager_00655557) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate B & C · northwest_ar
+- [Trailer Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/San-Bernardino-CA---Santa-Fe/Trailer-Technician_00656319) — **J.B. Hunt** · San Bernardino, CA - Santa Fe
+- [Operations Internship Summer 2027](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Dallas-TX---3141-S-Walton-Walker-Blvd/Operations-Internship-Summer-2027_00656363) — **J.B. Hunt** · Dallas, TX - 3141 S Walton Walker Blvd; Roanoke, TX - 600 Gateway Parkway
+- [NOC Team Leader, Nights](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10280) — **ONE Gas** · United States; Tulsa, OK, United States · tulsa_ok
+- [Field Technician, C&M](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10448) — **ONE Gas** · Mineral Wells, TX, United States
+- [Public Relations Manager - Kansas, Communications](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10492) — **ONE Gas** · Overland Park, KS, United States
+- [Gas Technician, Customer Service Field](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10508) — **ONE Gas** · Broken Arrow, OK, United States · tulsa_ok
+- [Gas Technician, Customer Service Field](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10616) — **ONE Gas** · Harlingen, TX, United States
 - [Nurse Technician - Intensive Care Unit](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/South-Campus---Hospital/Nurse-Technician---Intensive-Care-Unit_JR18047) — **Saint Francis Health System** · South Campus - Hospital
 - [Sr. Commercial Relationship Specialist / Commercial Relationship Specialist](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Salt-Lake-City-UT/Sr-Commercial-Relationship-Specialist_R-8852) — **UMB Bank** · Salt Lake City UT
 - [Client Manager - Energy / Sr. Client Manager - Energy](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Fort-Worth-TX/Client-Manager---Energy---Sr-Client-Manager---Energy_R-9386) — **UMB Bank** · Fort Worth TX; Dallas TX
+- [Lead Technology Surveyor (Remote, National Travel)](https://jobs.lever.co/wachter/37281794-51d7-428f-a5eb-c324b53642e6) — **Wachter** · Atlanta, GA; Kansas City, KS; Mount Laurel, NJ; Albany, NY
 - [(USA) Senior, Software Engineer](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Crossman-Integrity-Building-CA-SUNNYVALE-Home-Office/XMLNAME--USA--Senior--Software-Engineer_R-2587447-1) — **Walmart** · (USA) Crossman Integrity Building CA SUNNYVALE Home Office; (USA) Bentonville Global Tech AR BENTONVILLE Home Office · northwest_ar
 - [(USA) Principal, Technology Operations - Marketing Strategies](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Principal--Technology-Operations---Customer-Growth-Strategy_R-2623602) — **Walmart** · (USA) Upstream Building AR Bentonville Home Office; (USA) BELLEVUE SKYLINE OFFICE WA BELLEVUE Home Office · northwest_ar
 - [(USA) Staff, Data Engineer](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Staff--Data-Engineer_R-2684645-1) — **Walmart** · (USA) Together Building AR Bentonville Home Office · northwest_ar
@@ -212,8 +284,20 @@ Removed postings: **101**
 - [(CAN) Overnight Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Overnight-Associate_R-2746136) — **Walmart** · Kamloops, BC
 - [(USA) Pharmacy Tech Sam's](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-HOUSTON-08281-SAMS-CLUB/XMLNAME--USA--Pharmacy-Tech-Sam-s_R-2746908) — **Walmart** · (USA) TX HOUSTON 08281 SAM'S CLUB
 - [OMNI Customer Fulfillment Associate](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-BC-CRANBROOK-03183-WM-SUPERCENTER/OMNI-Customer-Fulfillment-Associate_R-2746967) — **Walmart** · (CAN) BC CRANBROOK 03183 WM SUPERCENTER
+- [Planning Lead / Planning Manager - Construction Services](https://jobs.lever.co/zeeco/35bfb98c-4623-4027-9b9d-3ab5aa5ae63b) — **Zeeco** · Mumbai, Maharashtra
+- [Senior Manager / Manager - Process Engineer (Fired Heater)](https://jobs.lever.co/zeeco/8b56c52e-5729-4b4e-b4a5-f29fc24a2d2c) — **Zeeco** · Pune, Maharashtra
+- [Mechanical Lead - Global Field Services](https://jobs.lever.co/zeeco/95dad253-0029-46c3-aa48-f62acfdfdf2c) — **Zeeco** · Mumbai, Maharashtra
 
 ## Sources that need attention
 
+- **ONEOK** (`oneok`): SourceFetchError: HTTP 429 from https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs
+- **Williams** (`williams`): SourceFetchError: HTTP 429 from https://williams.wd5.myworkdayjobs.com/wday/cxs/williams/External/jobs
+- **Helmerich & Payne** (`helmerich_payne`): SourceFetchError: HTTP 429 from https://hpinc.wd5.myworkdayjobs.com/wday/cxs/hpinc/HPINC/jobs
+- **TD Williamson** (`td_williamson`): SourceFetchError: HTTP 429 from https://tdwilliamson.wd1.myworkdayjobs.com/wday/cxs/tdwilliamson/TDWCareers/jobs
+- **Simmons Bank** (`simmons_bank`): SourceFetchError: HTTP 429 from https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs
 - **Airgas** (`airgas`): SourceFetchError: HTTP 429 from https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirgasExternalCareer/jobs
-- **Tyson Foods** (`tyson_foods`): SourceFetchError: HTTP 429 from https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN1/jobs
+- **ConocoPhillips** (`conocophillips`): SourceFetchError: HTTP 429 from https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs
+- **UMB Bank** (`umb_bank`): SourceFetchError: HTTP 429 from https://umb.wd1.myworkdayjobs.com/wday/cxs/umb/UMBExternal/jobs
+- **Walmart** (`walmart`): SourceFetchError: HTTP 429 from https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs
+- **Saint Francis Health System** (`saint_francis_health_system`): SourceFetchError: HTTP 429 from https://saintfrancis.wd115.myworkdayjobs.com/wday/cxs/saintfrancis/External/jobs
+- **Ingredion** (`ingredion`): SourceFetchError: HTTP 429 from https://ingredion.wd1.myworkdayjobs.com/wday/cxs/ingredion/IngredionCareers/jobs
