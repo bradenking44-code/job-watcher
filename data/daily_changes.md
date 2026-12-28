@@ -3,7 +3,7 @@
 Employer boards collected successfully: **13 of 25**.
 New postings: **9**
 Reopened postings: **1**
-Removed postings: **4**
+Removed postings: **6**
 
 ## New postings
 
@@ -23,6 +23,8 @@ Removed postings: **4**
 
 ## Removed postings
 
+- [Dishwasher](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32487) — **Cherokee Nation Businesses** · West Siloam Springs, OK, United States · northwest_ar
+- [Food and Beverage Attendant](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32488) — **Cherokee Nation Businesses** · West Siloam Springs, OK, United States · northwest_ar
 - [Field Technician, Damage Prevention](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/jobs/job/10597) — **ONE Gas** · Harlingen, TX, United States
 - [Registered Nurse, RN - Medical Surgical](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Tower/Registered-Nurse-I-Medical-Surgical_JR27269) — **Saint Francis Health System** · Muskogee Campus - Tower
 - [Nurse Technician - Cardiac Telemetry](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Nurse-Technician---Cardiac-Telemetry_JR28250) — **Saint Francis Health System** · Yale Campus - Hospital
@@ -38,7 +40,7 @@ Removed postings: **4**
 - **Airgas** (`airgas`): SourceFetchError: HTTP 429 from https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirgasExternalCareer/jobs
 - **ConocoPhillips** (`conocophillips`): SourceFetchError: HTTP 429 from https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs
 - **UMB Bank** (`umb_bank`): SourceFetchError: HTTP 429 from https://umb.wd1.myworkdayjobs.com/wday/cxs/umb/UMBExternal/jobs
-- **Walmart** (`walmart`): SourceFetchError: Pagination safety limit reached for walmart
+- **Walmart** (`walmart`): SourceFetchError: HTTP 429 from https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs
 - **Tyson Foods** (`tyson_foods`): SourceFetchError: HTTP 429 from https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN1/jobs
 - **George's Inc.** (`georges`): SourceFetchError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs
 - **Ingredion** (`ingredion`): SourceFetchError: HTTP 429 from https://ingredion.wd1.myworkdayjobs.com/wday/cxs/ingredion/IngredionCareers/jobs
