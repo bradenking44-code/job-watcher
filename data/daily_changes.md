@@ -1,196 +1,30 @@
-# Job Watcher updates — 2026-12-30
+# Job Watcher updates — 2026-12-31
 
-Employer boards collected successfully: **15 of 25**.
-New postings: **72**
-Reopened postings: **21**
-Removed postings: **75**
-
-## New postings
-
-- [Relationship Banker (Bilingual)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19047,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Tulsa, OK · tulsa_ok
-- [Relationship Banker](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19048,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Bentonville, AR · northwest_ar
-- [Teller](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19059,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Norman, OK
-- [Teller (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19060,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Tulsa, OK · tulsa_ok
-- [Commercial Banker 3](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19066,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Fayetteville, AR · northwest_ar
-- [Dishwasher](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32503) — **Cherokee Nation Businesses** · Tahlequah, OK, United States · tulsa_ok
-- [Revenue Audit Associate I](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32505) — **Cherokee Nation Businesses** · South Coffeyville, OK, United States
-- [Revenue Audit Associate I](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32506) — **Cherokee Nation Businesses** · Sallisaw, OK, United States
-- [Supervisor, Production](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Batesville-AR/Supervisor--Production_JR-2026010059) — **George's Inc.** · Batesville, AR
-- [SANITATION - grade 3-1](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Cassville-MO/SANITATION---grade-3-1_JR-2026010060) — **George's Inc.** · Cassville, MO
-- [Maintenance Technician - Level 2](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Springdale-AR/Maintenance-Technician---Level-2_JR-2026010063) — **George's Inc.** · Springdale, AR · northwest_ar
-- [Maintenance Technician - Level 2](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Harrisonburg-VA/Maintenance-Technician---Level-2_JR-2026010069) — **George's Inc.** · Harrisonburg, VA
-- [Maintenance Technician - Level 3](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Harrisonburg-VA/Maintenance-Technician---Level-3_JR-2026010071) — **George's Inc.** · Harrisonburg, VA
-- [FEED SCALE LOADOUT - grade 2](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Batesville-AR/FEED-SCALE-LOADOUT---grade-2_JR-2026010080) — **George's Inc.** · Batesville, AR
-- [Wastewater Tech - Unlicensed (3rd Shift)](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Cassville-MO/Wastewater-Tech---Unlicensed--3rd-Shift-_JR-2026010081) — **George's Inc.** · Cassville, MO
-- [Estagiário de CS & CX](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/So-Paulo/Estagirio-de-CS---CX_Req-39447) — **Ingredion** · São Paulo
-- [Plant Coordinator](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/North-Kansas-City-MO/Plant-Coordinator_Req-40754) — **Ingredion** · North Kansas City, MO
-- [Electricista](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Tlalnepantla-Mx/Electricista_Req-40990) — **Ingredion** · Tlalnepantla, Méx.
-- [Estagiário Inovação](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Mogi-Guau/Estagirio-Inovao_Req-41284) — **Ingredion** · Mogi Guaçu
-- [Practicante técnico de Mantenimiento](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Lima/Practicante-tcnico-de-Mantenimiento_Req-41310-1) — **Ingredion** · Lima
-- [Aprendiz técnico electricista](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Lima/Aprendiz-tcnico-electricista_Req-41311) — **Ingredion** · Lima
-- [Estagiário em Inovação - Aplicação de Ingredientes](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Mogi-Guau/Estagirio-em-Inovao---Aplicao-de-Ingredientes_Req-41318) — **Ingredion** · Mogi Guaçu
-- [Practicante de Mejora Continua](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Lima/Practicante-de-Mejora-Continua_Req-41365) — **Ingredion** · Lima
-- [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Commerce-CA---6055-Randolph-St/Manager-Trainee_00657753) — **J.B. Hunt** · Commerce, CA - 6055 Randolph St
-- [Customer Experience Representative](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Customer-Experience-Representative_00658104-1) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate B & C · northwest_ar
-- [Transportation Manager II](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Burleson-TX---Highpoint-Parkway/Transportation-Manager-II_00658114) — **J.B. Hunt** · Burleson, TX - Highpoint Parkway
-- [Transportation Manager II](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Edgerton-KS---30700-W-191st-Street/Transportation-Manager-II_00658124) — **J.B. Hunt** · Edgerton, KS - 30700 W 191st Street
-- [Body Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Joliet-IL---2050-Centerpoint-Way/Body-Technician_00658179-1) — **J.B. Hunt** · Joliet, IL - 2050 Centerpoint Way
-- [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Haslet-TX---1150-Intermodal-Parkway/Manager-Trainee_00658189) — **J.B. Hunt** · Haslet, TX - 1150 Intermodal Parkway
-- [Inspector](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Dallas-TX---W-Kiest-Blvd/Inspector_00658236) — **J.B. Hunt** · Dallas, TX - W. Kiest Blvd.
-- [Tractor Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/San-Bernardino-CA---Santa-Fe/Tractor-Technician_00658243) — **J.B. Hunt** · San Bernardino, CA - Santa Fe
-- [Transportation Manager II](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Haslet-TX---1150-Intermodal-Parkway/Transportation-Manager-II_00658258) — **J.B. Hunt** · Haslet, TX - 1150 Intermodal Parkway
-- [Personal Banker](https://job-boards.greenhouse.io/regentbank/jobs/4573031009) — **Regent Bank** · Tulsa, OK · tulsa_ok
-- [Nurse Technician - Intensive Care Unit](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/South-Campus---Hospital/Nurse-Technician---Intensive-Care-Unit_JR18051-1) — **Saint Francis Health System** · South Campus - Hospital
-- [Registered Nurse, RN - Access Center](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Registered-Nurse--RN---Access-Center_JR31316) — **Saint Francis Health System** · Yale Campus - Hospital
-- [LPN - Medical Surgical](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Tower/LPN-II-Med-Surg-6-Tower_JR32279) — **Saint Francis Health System** · Muskogee Campus - Tower
-- [Registered Nurse, RN - Cardiac Telemetry](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Registered-Nurse--RN---Cardiac-Telemetry_JR32374) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Nurse Technician - Cardiac Progressive Care Unit](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Nurse-Technician---Cardiac-Progressive-Care-Unit_JR32442) — **Saint Francis Health System** · Yale Campus - Hospital
-- [LPN - Medical Surgical](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/LPN-II-Med-Surg-6-Tower-ECB_JR32723) — **Saint Francis Health System** · Muskogee Campus - Hospital
-- [Physical Therapist - Outpatient Rehab](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Physical-Therapist_JR32744) — **Saint Francis Health System** · Muskogee Campus - Hospital
-- [Registered Nurse, RN - Natalie ASC, OPAD](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Natalie-Building/Registered-Nurse--RN---Natalie-ASC--OPAD_JR33558) — **Saint Francis Health System** · Yale Campus - Natalie Building
-- [Senior Buyer](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Blandine-Building/Senior-Buyer_JR34070) — **Saint Francis Health System** · Yale Campus - Blandine Building
-- [Nurse Technician - Senior Behavioral](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Laureate-Campus/Nurse-Technician---Senior-Behavioral_JR34360-1) — **Saint Francis Health System** · Laureate Campus
-- [Laundry Worker I](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Laundry-Worker-I_JR34402-1) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Scrub Technician- Endoscopy](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Warren-Clinic---Springer/Scrub-Technician--Endoscopy_JR34469) — **Saint Francis Health System** · Warren Clinic - Springer
-- [Clinical Dietitian I](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Clinical-Dietitian-I_JR34488) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Registered Nurse, RN-General Surgery-Trauma](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Registered-Nurse--RN-General-Surgery-Trauma_JR34513-1) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Surgery Assistant](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/South-Campus---Hospital/Surgery-Assistant_JR34519) — **Saint Francis Health System** · South Campus - Hospital
-- [Clinical Dietitian I](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Clinical-Dietitian-I_JR34559-1) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Patient Access Scheduler](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Patient-Access-Scheduler_JR34573) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Patient Service Representative - Family Medicine - Coweta](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Warren-Clinic---Coweta/Patient-Service-Representative---Family-Medicine---Coweta_JR34591) — **Saint Francis Health System** · Warren Clinic - Coweta
-- [Project Coordinator - Project Management Office](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Blandine-Building/Project-Coordinator---Project-Management-Office_JR34597) — **Saint Francis Health System** · Yale Campus - Blandine Building
-- [Environmental Services Worker](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/South-Campus---Cardinal-Building/Environmental-Services-Worker_JR34616) — **Saint Francis Health System** · South Campus - Cardinal Building
-- [Nurse Technician - Med Surg Telemetry](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/South-Campus---Hospital/Nurse-Technician---Med-Surg-Telemetry_JR34628) — **Saint Francis Health System** · South Campus - Hospital
-- [Quality Improvement & Outcomes Analyst - Adult](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Quality-Improvement---Outcomes-Analyst---Adult_JR34661) — **Saint Francis Health System** · Yale Campus - Hospital
-- [LPN - Cardiac Telemetry](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/LPN---Cardiac-Telemetry_JR34662) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Registered Nurse, RN - Nephrology](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Warren-Building/Registered-Nurse--RN---Nephrology_JR34677) — **Saint Francis Health System** · Yale Campus - Warren Building
-- [Room Service Ambassador](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Room-Service-Ambassador_JR34679) — **Saint Francis Health System** · Yale Campus - Hospital
-- [APRN, CNP III](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Warren-Clinic-Tower/APRN--CNP-III_JR34683) — **Saint Francis Health System** · Yale Campus - Warren Clinic Tower
-- [APRN, CNP II, Cardiology Outreach](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Heart-Hospital/APRN--CNP-II--Cardiology-Outreach_JR34685) — **Saint Francis Health System** · Yale Campus - Heart Hospital
-- [Pulmonary Critical Care, APRN, CNP III, Days](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Pulmonary-Critical-Care--APRN--CNP-III--Days_JR34691) — **Saint Francis Health System** · Muskogee Campus - Hospital
-- [PA, Pain Management, Yale Campus](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Natalie-Building/PA--Pain-Management--Yale-Campus_JR34692) — **Saint Francis Health System** · Yale Campus - Natalie Building
-- [Clinical Secretary - Cardiac Specialty Stepdown](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Clinical-Secretary---Cardiac-Specialty-Stepdown_JR34694) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Environmental Services Worker](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/South-Campus---Hospital/Environmental-Services-Worker_JR34705) — **Saint Francis Health System** · South Campus - Hospital
-- [Nurse Technician - Med Surg](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Nurse-Technician---Med-Surg_JR34707) — **Saint Francis Health System** · Muskogee Campus - Hospital
-- [Radiology Technologist Multi-Modality](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/South-Campus---Hospital/Radiology-Technologist-Multi-Modality-I_JR34709) — **Saint Francis Health System** · South Campus - Hospital
-- [Pharmacy Technician I - Muskogee](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Pharmacy-Technician-I---Muskogee_JR34721) — **Saint Francis Health System** · Muskogee Campus - Hospital
-- [Registered Nurse, RN - Pediatric Emergency Center](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Trauma-Tower/Registered-Nurse--RN---Pediatric-Emergency-Center_JR34726) — **Saint Francis Health System** · Yale Campus - Trauma Tower
-- [Registered Nurse, RN Internal Traveler - Oncology / Inpatient Hospice Services](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Registered-Nurse--RN-Internal-Traveler---Oncology---Inpatient-Hospice-Services_JR34727) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Registered Ultrasound Technologist](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Ultrasound-Technologist_JR34742) — **Saint Francis Health System** · Muskogee Campus - Hospital
-- [Operations Process Analyst](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Operations-Process-Analyst_R-9970) — **UMB Bank** · Kansas City MO
-- [Senior 3D Drafter / 3D Drafter - Autodesk Inventor | Boilers | Power Plant | Heavy Engineering](https://jobs.lever.co/zeeco/0c9a6173-e1b1-47a9-8fd5-5c69303e4685) — **Zeeco** · Pune, Maharashtra
-
-## Reopened postings
-
-- [Teller (Floater)](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18903,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Mountain Home, AR
-- [Golf Grill Attendant](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32318) — **Cherokee Nation Businesses** · Tahlequah, OK, United States · tulsa_ok
-- [Security Officer, Swing PT](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31082) — **Cherokee Nation Businesses** · Tunica, MS, United States; Robinsonville, MS, United States
-- [Bartender Barback, Grave - FT](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32221) — **Cherokee Nation Businesses** · Tunica, MS, United States; Robinsonville, MS, United States
-- [Golf Grill Attendant](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32318) — **Cherokee Nation Businesses** · Tahlequah, OK, United States · tulsa_ok
-- [Steakhouse Server Assistant](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32462) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
-- [Diner Busser](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32464) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
-- [Buffet Busser](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32467) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
-- [Marketing Manager](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32469) — **Cherokee Nation Businesses** · West Siloam Springs, OK, United States · northwest_ar
-- [Lead Mutuel Teller](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32477) — **Cherokee Nation Businesses** · Claremore, OK, United States · tulsa_ok
-- [Warehouse Personnel](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Belcamp-MD/Warehouse-Personnel_Req-29971) — **Ingredion** · Belcamp, MD
-- [Project Engineer](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Cedar-Rapids-IA/Project-Engineer_Req-37757) — **Ingredion** · Cedar Rapids, IA
-- [Operador de Logística](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Balsa-Nova/Operador-de-Logistica_Req-40544-1) — **Ingredion** · Balsa Nova
-- [Process Engineer](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Salem-OR/Process-Engineer_Req-40653) — **Ingredion** · Salem, OR
-- [Trailer Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Stockton-CA---Loomis-Road/Trailer-Technician_00654130-1) — **J.B. Hunt** · Stockton, CA - Loomis Road
-- [Food Service Associate (Production)](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Food-Service-Associate--Production-_JR32355) — **Saint Francis Health System** · Muskogee Campus - Hospital
-- [Environmental Services, Housekeeping - Labor and Delivery](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Environmental-Services--Housekeeping---Labor-and-Delivery_JR32435) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Patient Service Representative - Breast Surgery - Natalie Building - Warren Clinic](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Natalie-Building/Patient-Service-Representative---Breast-Surgery---Natalie-Building---Warren-Clinic_JR32903) — **Saint Francis Health System** · Yale Campus - Natalie Building
-- [Surgical Technologist](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Surgical-Technologist-I_JR33798-1) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Barista](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/South-Campus---Cardinal-Building/Barista_JR34305-1) — **Saint Francis Health System** · South Campus - Cardinal Building
-- [Registered Nurse, RN - Surgery Admit & Discharge](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Registered-Nurse--RN---Surgery-Admit---Discharge_JR34477) — **Saint Francis Health System** · Yale Campus - Hospital
+Employer boards collected successfully: **16 of 25**.
+New postings: **0**
+Reopened postings: **0**
+Removed postings: **9**
 
 ## Removed postings
 
-- [R&D Engineering Technician](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Redmond-OR/R-D-Engineering-Technician_JR103375) — **AAON** · Redmond, OR
-- [Maintenance Technician Crew 2 (Sunday-Wednesday 6 p.m. - 6 a.m.)](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Tulsa-OK/Maintenance-Technician-Crew-2--Sunday-Wednesday-6-pm---6-am-_JR103889) — **AAON** · Tulsa, OK · tulsa_ok
-- [Maintenance Technician Crew 4 (Wednesday-Saturday 6 p.m. - 6 a.m.)](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Tulsa-OK/Maintenance-Technician-Crew-4--Wednesday-Saturday-6-pm---6-am-_JR103900) — **AAON** · Tulsa, OK · tulsa_ok
-- [HRIS Analyst III](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Tulsa-OK/HRIS-Analyst-III_JR104072) — **AAON** · Tulsa, OK · tulsa_ok
-- [Quality Auditor Shift A (M-TH 6 a.m. - 4:30 p.m.)](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Redmond-OR/Quality-Auditor-Shift-A--M-TH-6-am---4-30-pm-_JR104268) — **AAON** · Redmond, OR
-- [Sr. Employee Relations Specialist](https://aaon.wd108.myworkdayjobs.com/en-US/AAON/job/Tulsa-OK/Sr-Employee-Relations-Specialist_JR104308) — **AAON** · Tulsa, OK · tulsa_ok
-- [Relationship Banker](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19043,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Conway, AR
-- [Cage Shift Manager](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31708) — **Cherokee Nation Businesses** · Catoosa, OK, United States · tulsa_ok
-- [Casino Custodian](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32364) — **Cherokee Nation Businesses** · South Coffeyville, OK, United States
-- [HVAC Licensed Journeyman](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/32490) — **Cherokee Nation Businesses** · West Siloam Springs, OK, United States · northwest_ar
-- [JANITOR - grade 1-3](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Cassville-MO/JANITOR---grade-1-3_JR-2026007906) — **George's Inc.** · Cassville, MO
-- [Supervisor, Production](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Batesville-AR/Supervisor--Production_JR-2026009976) — **George's Inc.** · Batesville, AR
-- [Talento Femenino - Producción y Mantenimiento](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Lima/Talento-Femenino---rea-de-Mantenimiento_Req-37675) — **Ingredion** · Lima
-- [Predictive Maintenance and Reliability Lead](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/London-ON/Predictive-Maintenance-and-Reliability-Lead_Req-39167) — **Ingredion** · London, ON
-- [Project Engineer - Ahmedabad](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Ahmedabad/Senior-Mechanical-Project-Engineer_Req-40146) — **Ingredion** · Ahmedabad
-- [Maintenance & Reliability Manager](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/London-ON/Maintenance---Reliability-Manager_Req-40313) — **Ingredion** · London, ON
-- [Jr Analyst, Accounts Receivable & Collections](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Tulsa-OK/Jr-Analyst--Accounts-Receivable---Collections_Req-40522) — **Ingredion** · Tulsa, OK · tulsa_ok
-- [Corporate Development & Strategy Intern](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Singapore/Corporate-Development---Strategy-Intern_Req-40734) — **Ingredion** · Singapore
-- [Sup Almacén Pt](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Guadalajara-JAL/Sup-Almacn-Pt_Req-40765) — **Ingredion** · Guadalajara, JAL
-- [Order Coordinator](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Winston-Salem-NC/Order-Coordinator_Req-40793) — **Ingredion** · Winston-Salem, NC
-- [Competitive Intelligence Intern](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Guadalajara-JAL/Competitive-Intelligence-Intern_Req-41051) — **Ingredion** · Guadalajara, JAL
-- [Operador Materiais](https://ingredion.wd1.myworkdayjobs.com/en-US/IngredionCareers/job/Mogi-Guau/Operador-Materiais_Req-41243) — **Ingredion** · Mogi Guaçu
-- [Trailer Technician Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Dallas-TX---W-Kiest-Blvd/Trailer-Technician-Trainee_00636640) — **J.B. Hunt** · Dallas, TX - W. Kiest Blvd.; Houston, TX - Gellhorn Dr.
-- [Trailer Technician Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Trailer-Technician-Trainee_00636694) — **J.B. Hunt** · Location not provided
-- [Tractor Technician Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Phoenix-AZ---3720-W-Lower-Buckeye-Rd/Tractor-Technician-Trainee_00636696) — **J.B. Hunt** · Phoenix, AZ - 3720 W Lower Buckeye Rd
-- [Trailer Technician Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Sumner-WA---540-142nd/Trailer-Technician-Trainee_00636728) — **J.B. Hunt** · Sumner, WA - 540 142nd
-- [Tractor Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Pittston-PA---122-Armstrong-Rd/Tractor-Technician_00641508) — **J.B. Hunt** · Pittston, PA - 122 Armstrong Rd
-- [Manager Trainee](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Haslet-TX---1150-Intermodal-Parkway/Manager-Trainee_00641898-1) — **J.B. Hunt** · Haslet, TX - 1150 Intermodal Parkway
-- [Trailer Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Mt-Pleasant-WI---2151-SE-Frontage-Rd/Trailer-Technician_00642078) — **J.B. Hunt** · Mt Pleasant, WI - 2151 SE Frontage Rd
-- [Trailer Technician II](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Dallas-TX---3141-S-Walton-Walker-Blvd/Trailer-Technician-II_00642567) — **J.B. Hunt** · Dallas, TX - 3141 S Walton Walker Blvd
-- [Mobile Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Harrisburg-PA---Sycamore-Str/Mobile-Technician_00643311) — **J.B. Hunt** · Harrisburg, PA - Sycamore Str
-- [Tractor Technician I](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Bethlehem-PA---Easton-Road/Tractor-Technician-II_00644184) — **J.B. Hunt** · Bethlehem, PA - Easton Road
-- [Transportation Manager II](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Haslet-TX---1150-Intermodal-Parkway/Transportation-Manager-II_00648353-1) — **J.B. Hunt** · Haslet, TX - 1150 Intermodal Parkway
-- [Sr Body Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Dallas-TX---W-Kiest-Blvd/Sr-Body-Technician_00651491-1) — **J.B. Hunt** · Dallas, TX - W. Kiest Blvd.
-- [Parts Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Pittston-PA---122-Armstrong-Rd/Parts-Technician_00651550) — **J.B. Hunt** · Pittston, PA - 122 Armstrong Rd
-- [Mobile Tire Technician](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Chicago-IL---3642-W-47th-Str/Mobile-Tire-Technician_00652846) — **J.B. Hunt** · Chicago, IL - 3642 W. 47th Str
-- [Overnight Dispatcher](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/Overnight-Dispatcher_00655074-1) — **J.B. Hunt** · Lowell, AR - JB Hunt Corporate A & Marketing · northwest_ar
-- [Operations Internship Spring 2027](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Selma-CA---16277-S-McCall-Ave/Operations-Internship-Spring-2027_00656724) — **J.B. Hunt** · Selma, CA - 16277 S McCall Ave
-- [Transportation Manager II](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Memphis-TN---4949-Tuggle-Road/Transportation-Manager-II_00657616) — **J.B. Hunt** · Memphis, TN - 4949 Tuggle Road
-- [Nurse Technician - Intensive Care Unit](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/South-Campus---Hospital/Nurse-Technician---Intensive-Care-Unit_JR18048) — **Saint Francis Health System** · South Campus - Hospital
-- [Licensed Therapist I (Adult Eating Disorders/OCD Program)](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Laureate-Campus/Licensed-Therapist-I--Adult-Eating-Disorders-OCD-Program-_JR18537) — **Saint Francis Health System** · Laureate Campus
-- [Registered Nurse, RN - Laureate Eating Disorders](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Laureate-Campus/Registered-Nurse--RN---Laureate-Eating-Disorders_JR18607) — **Saint Francis Health System** · Laureate Campus
-- [Surgical Technologist](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/South-Campus---Hospital/Surgical-Technologist-I_JR27761) — **Saint Francis Health System** · South Campus - Hospital
-- [Clinical Secretary - Cardiac Telemetry Heart Failure](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Clinical-Secretary---Cardiac-Telemetry-Heart-Failure_JR29164) — **Saint Francis Health System** · Yale Campus - Hospital
-- [RN, Registered Nurse, Vinita Medical Unit - ECB](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Vinita-Campus---Hospital/RN--Registered-Nurse--Vinita-Medical-Unit---ECB_JR30676) — **Saint Francis Health System** · Vinita Campus - Hospital
-- [LPN I](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Warren-Clinic---Langley/LPN-I_JR30819-1) — **Saint Francis Health System** · Warren Clinic - Langley
-- [Surgery Assistant](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Surgery-Assistant_JR32088) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Registered Nurse, RN-General Surgery-Trauma](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Registered-Nurse-I-General-Surgery-Trauma_JR32198) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Registered Nurse, RN - Cardiac Telemetry](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Registered-Nurse--RN---Cardiac-Telemetry_JR32201-1) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Revenue Cycle Patient Access Representative I](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/South-Campus---Hospital/Revenue-Cycle-Patient-Access-Representative-I_JR32870) — **Saint Francis Health System** · South Campus - Hospital
-- [Patient Service Representative - Ophthalmology - Natalie 301](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Natalie-Building/Patient-Service-Representative---Ophthalmology---Natalie-301_JR32902) — **Saint Francis Health System** · Yale Campus - Natalie Building
-- [LPN - Medical Surgical](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Tower/LPN-II-Med-Surg-7-Tower_JR33041) — **Saint Francis Health System** · Muskogee Campus - Tower
-- [Nurse Technician - Surgical Trauma Neuro ICU](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Nurse-Technician---Surgical-Trauma-Neuro-ICU_JR33256) — **Saint Francis Health System** · Yale Campus - Hospital
-- [LPN - Warren Clinic TBJ](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Warren-Clinic---TBJ-Tulsa-Main/LPN---Warren-Clinic-TBJ_JR33281) — **Saint Francis Health System** · Warren Clinic - TBJ Tulsa Main · tulsa_ok
-- [LPN - Medical Surgical](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Tower/LPN---Medical-Surgical_JR33395) — **Saint Francis Health System** · Muskogee Campus - Tower
-- [Laundry Worker, Saint Francis Yale Hospital](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Laundry-Worker--Saint-Francis-Yale-Hospital_JR33563) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Clinical Secretary - Mother Baby](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Clinical-Secretary_JR33630) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Patient Service Representative - Cardiology](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Heart-Hospital/Patient-Service-Representative---Cardiology_JR33916) — **Saint Francis Health System** · Yale Campus - Heart Hospital
-- [Psychiatric Technician I - Eating Disorders](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Laureate-Campus/Psychiatric-Technician-I---Eating-Disorders_JR33995) — **Saint Francis Health System** · Laureate Campus
-- [Patient Service Representative - Pediatric Gastroenterology - Warren Building](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Warren-Building/Patient-Service-Representative---Pediatric-Gastroenterology---Warren-Building_JR34024) — **Saint Francis Health System** · Yale Campus - Warren Building
-- [Case Manager RN](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Case-Manager-RN_JR34084) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Patient Access Scheduler I (Diagnostic)](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Remote---OK/Patient-Access-Scheduler-I--Diagnostic-_JR34153) — **Saint Francis Health System** · Remote - OK · tulsa_ok
-- [Medical Assistant - Urgent Care - BA North](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Warren-Clinic---Broken-Arrow-North/Medical-Assistant---Urgent-Care---BA-North_JR34316) — **Saint Francis Health System** · Warren Clinic - Broken Arrow North · tulsa_ok
-- [Environmental Services Worker](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Environmental-Services-Worker_JR34379) — **Saint Francis Health System** · Muskogee Campus - Hospital
-- [Registered Ultrasound Technologist](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Muskogee-Campus---Hospital/Registered-Ultrasound-Technologist--Muskogee-_JR34407) — **Saint Francis Health System** · Muskogee Campus - Hospital
-- [Patient Service Representative (LPCH)](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Remote---OK/Patient-Service-Representative--LPCH-_JR34498-1) — **Saint Francis Health System** · Remote - OK · tulsa_ok
-- [Nurse Technician - General Surgery Trauma](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/Nurse-Technician---General-Surgery-Trauma_JR34515) — **Saint Francis Health System** · Yale Campus - Hospital
-- [Registered Nurse, RN - Internal Traveler - Progressive Care Unit](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/South-Campus---Hospital/Registered-Nurse--RN---Internal-Traveler---Progressive-Care-Unit_JR34554) — **Saint Francis Health System** · South Campus - Hospital
-- [Physician Office Supervisor - GI, Warren Clinic](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Warren-Clinic---Springer/Physician-Office-Supervisor---GI--Warren-Clinic_JR34574) — **Saint Francis Health System** · Warren Clinic - Springer
-- [Medical Assistant - Urgent Care - Bartlesville North](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Warren-Clinic---Bartlesville/Medical-Assistant---Urgent-Care---Bartlesville-North_JR34603) — **Saint Francis Health System** · Warren Clinic - Bartlesville · tulsa_ok
-- [Personal Banker I](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Farwell-TX/Personal-Banker-I_R-9646-1) — **UMB Bank** · Farwell TX
-- [Branch Transaction Specialist](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/KS---Russell---507-North-Main-Street/Branch-Transaction-Specialist_R-9757-1) — **UMB Bank** · KS - Russell - 507 North Main Street
-- [Commercial Loan Closing Coordinator II](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Comml-Loan-Closing-Coordinator-II--Hybrid-Schedule-_R-9762) — **UMB Bank** · Kansas City MO; Dubuque IA; Denver CO
-- [Operations Process Analyst](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Operations-Process-Analyst_R-9802) — **UMB Bank** · Kansas City MO
-- [Mechanical Designer - Autodesk Inventor](https://jobs.lever.co/zeeco/f52ad912-8045-4905-9db4-7dda0e197b1d) — **Zeeco** · Pune, Maharashtra
+- [Boca de Pozo sin experiencia](https://hpinc.wd5.myworkdayjobs.com/en-US/HPINC/job/Aelo--NQN/Boca-de-Pozo-sin-experiencia_REQ-1982) — **Helmerich & Payne** · Añelo – NQN
+- [Coordinador de HSE de Campo](https://hpinc.wd5.myworkdayjobs.com/en-US/HPINC/job/Neuqun-Yard/Coordinador-de-HSE-de-Campo_REQ-2897) — **Helmerich & Payne** · Neuquén Yard
+- [Manual Machine Operator](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Manual-Machine-Operator_REQ-03596) — **TD Williamson** · USA, OK, Tulsa · tulsa_ok
+- [Buyer](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/India-Gujarat-Vadodara/Buyer_REQ-03668) — **TD Williamson** · India, Gujarat, Vadodara
+- [Regional Sales Manager – APAC](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/Singapore/Regional-Sales-Manager---APAC_REQ-04036) — **TD Williamson** · Singapore; Australia, VIC, Melbourne; Malaysia, Kuala Lumpur
+- [Mechanical Engineer II](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/India-Gujarat-Vadodara/Mechanical-Engineer-II_REQ-04037-1) — **TD Williamson** · India, Gujarat, Vadodara
+- [HR DOT Coordinator](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/HR-DOT-Coordinator_REQ-04044) — **TD Williamson** · USA, OK, Tulsa · tulsa_ok
+- [Sales Representative](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Sales-Representative_REQ-04058) — **TD Williamson** · USA, OK, Tulsa · tulsa_ok
+- [Senior UX & Business Analyst](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/Singapore/Senior-UX---Business-Analyst_REQ-04068) — **TD Williamson** · Singapore
 
 ## Sources that need attention
 
 - **ONEOK** (`oneok`): SourceFetchError: HTTP 429 from https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs
 - **Williams** (`williams`): SourceFetchError: HTTP 429 from https://williams.wd5.myworkdayjobs.com/wday/cxs/williams/External/jobs
-- **Helmerich & Payne** (`helmerich_payne`): SourceFetchError: HTTP 429 from https://hpinc.wd5.myworkdayjobs.com/wday/cxs/hpinc/HPINC/jobs
-- **TD Williamson** (`td_williamson`): SourceFetchError: HTTP 429 from https://tdwilliamson.wd1.myworkdayjobs.com/wday/cxs/tdwilliamson/TDWCareers/jobs
 - **Simmons Bank** (`simmons_bank`): SourceFetchError: HTTP 429 from https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs
 - **Airgas** (`airgas`): SourceFetchError: HTTP 429 from https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirgasExternalCareer/jobs
 - **ConocoPhillips** (`conocophillips`): SourceFetchError: HTTP 429 from https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs
 - **UMB Bank** (`umb_bank`): SourceFetchError: HTTP 429 from https://umb.wd1.myworkdayjobs.com/wday/cxs/umb/UMBExternal/jobs
 - **Walmart** (`walmart`): SourceFetchError: HTTP 429 from https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs
-- **Tyson Foods** (`tyson_foods`): SourceFetchError: HTTP 429 from https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN1/jobs
+- **George's Inc.** (`georges`): SourceFetchError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs
+- **Ingredion** (`ingredion`): SourceFetchError: HTTP 429 from https://ingredion.wd1.myworkdayjobs.com/wday/cxs/ingredion/IngredionCareers/jobs
