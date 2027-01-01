@@ -1,9 +1,9 @@
 # Job Watcher updates — 2027-01-01
 
-Employer boards collected successfully: **23 of 25**.
-New postings: **1206**
-Reopened postings: **59**
-Removed postings: **1276**
+Employer boards collected successfully: **17 of 25**.
+New postings: **1212**
+Reopened postings: **60**
+Removed postings: **1283**
 
 ## New postings
 
@@ -26,6 +26,12 @@ Removed postings: **1276**
 - [Relationship Banker II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Maumelle-AR/Relationship-Banker-II_R115970) — **Simmons Bank** · Maumelle, AR
 - [Relationship Banker II](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Cleveland-TN/Relationship-Banker-II_R115974) — **Simmons Bank** · Cleveland, TN
 - [Compliance Business Partner](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Fort-Worth-TX/Compliance-Business-Partner_R115975) — **Simmons Bank** · Fort Worth, TX
+- [Infrastructure Engineer](https://job-boards.greenhouse.io/tenstreet/jobs/8521458) — **Tenstreet** · Tulsa, Oklahoma · tulsa_ok
+- [Infrastructure Engineer](https://job-boards.greenhouse.io/tenstreet/jobs/8521471) — **Tenstreet** · Bentonville, Arkansas · northwest_ar
+- [Sales Development Representative](https://job-boards.greenhouse.io/tenstreet/jobs/8521479) — **Tenstreet** · Tulsa, Oklahoma · tulsa_ok
+- [I'm Great!  Hire Me!](https://job-boards.greenhouse.io/tenstreet/jobs/8521485) — **Tenstreet** · Tulsa · tulsa_ok
+- [Sales Fellowship](https://job-boards.greenhouse.io/tenstreet/jobs/8521508) — **Tenstreet** · Tulsa, Oklahoma · tulsa_ok
+- [Client Operations Services Coordinator](https://job-boards.greenhouse.io/tenstreet/jobs/8521540) — **Tenstreet** · Tulsa, Oklahoma · tulsa_ok
 - [Capital Markets Sales Intern](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Capital-Markets-Sales-Intern_R-9927) — **UMB Bank** · Kansas City MO
 - [Staff Pharmacist- $60,000 Sign on bonus and Relocation](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-ABILENE-00535-WM-SUPERCENTER/Staff-Pharmacist_R-2463371) — **Walmart** · (USA) TX ABILENE 00535 WM SUPERCENTER
 - [Staff Pharmacist - $50,000 Sign-On Bonus and Relocation Assistance](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-IN-TERRE-HAUTE-04235-WM-SUPERCENTER/Staff-Pharmacist_R-2488372) — **Walmart** · (USA) IN TERRE HAUTE 04235 WM SUPERCENTER
@@ -1216,6 +1222,7 @@ Removed postings: **1276**
 
 ## Reopened postings
 
+- [Operations Intern Summer 2027](https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Portland-OR---Suttle-Rd/Operations-Intern-Summer-2027_00652369) — **J.B. Hunt** · Portland, OR - Suttle Rd.
 - [Relationship Banker I](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Athens-TX/Relationship-Banker-I_R115753) — **Simmons Bank** · Athens, TX
 - [Commercial Portfolio Manager I](https://simmonsbank.wd5.myworkdayjobs.com/en-US/SimmonsCareers/job/Memphis-TN/Commercial-Portfolio-Manager-I_R115788) — **Simmons Bank** · Memphis, TN
 - [Pharmacy Manager ($75,000 Sign-on Bonus + Relocation)](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-LA-SULPHUR-00331-WM-SUPERCENTER/Pharmacy-Manager_R-2463706-1) — **Walmart** · (USA) LA SULPHUR 00331 WM SUPERCENTER
@@ -1278,7 +1285,13 @@ Removed postings: **1276**
 
 ## Removed postings
 
+- [Teller- Bilingual](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,18717,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Rogers, AR · northwest_ar
+- [TMPS Sales Advisor 1](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19007,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Tulsa, OK · tulsa_ok
+- [Business Banker 1](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19010,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Bartlesville, OK · tulsa_ok
+- [Teller- Bilingual](https://css-arvest-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%28ARV,19020,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=ARV&csk.showusingxi=true) — **Arvest Bank** · Rogers, AR · northwest_ar
+- [Intern, Information Technology 2027](https://conocophillips.wd1.myworkdayjobs.com/en-US/External/job/Bartlesville-OK/Intern--Information-Technology-2027_REQ-006200) — **ConocoPhillips** · Bartlesville, OK; Houston, TX; Anchorage, AK · tulsa_ok
 - [Senior Counsel, Alaska](https://conocophillips.wd1.myworkdayjobs.com/en-US/External/job/Anchorage-AK/Senior-Counsel--Alaska_REQ-006577) — **ConocoPhillips** · Anchorage, AK
+- [Production Services Technician - Eagle Ford](https://conocophillips.wd1.myworkdayjobs.com/en-US/External/job/Kenedy-TX/Production-Services-Technician---Eagle-Ford_REQ-006882) — **ConocoPhillips** · Kenedy, TX
 - [Refrigerated "Reefer" Trailer Technician *2000.00 SIGN ON BONUS*](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Springdale-AR/Refrigerated--Reefer--Trailer-Technician_JR-2025003269) — **George's Inc.** · Springdale, AR · northwest_ar
 - [Intern-12](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Springdale-AR/Intern-12_JR-2026008349) — **George's Inc.** · Springdale, AR; Batesville, AR; Batesville Live Operations; Cassville, MO; Harrisonburg, VA; Rogers, AR · northwest_ar
 - [Pilot](https://georgesinc.wd5.myworkdayjobs.com/en-US/JoinGeorges/job/Springdale-AR/Pilot_JR-2026008939) — **George's Inc.** · Springdale, AR · northwest_ar
@@ -1298,6 +1311,7 @@ Removed postings: **1276**
 - [Storage Operator - Intermediate](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Erath-LA/Storage-Operator---Intermediate_R9084-2) — **ONEOK** · Erath, LA
 - [Director - Enterprise Facilities](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Tulsa-OK/Director---Enterprise-Facilities_R9193) — **ONEOK** · Tulsa, OK · tulsa_ok
 - [Plant Operator - Intermediate](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Mentone-TX/Plant-Operator---Intermediate_R9194-1) — **ONEOK** · Mentone, TX
+- [Instrumentation/Electric Technician (Lenorah, Midland, Big Spring, TX areas)](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Lenorah-TX/Instrumentation-Electric-Technician--Lenorah--Midland--Big-Spring--TX-areas-_R9218-1) — **ONEOK** · Lenorah, TX
 - [Commercial Business Analyst II, Natural Gas Liquids](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Tulsa-OK/Commercial-Business-Analyst-II--Natural-Gas-Liquids_R9275-1) — **ONEOK** · Tulsa, OK · tulsa_ok
 - [Plant Operator (Shift Work Available)](https://oneok.wd1.myworkdayjobs.com/en-US/ONEOK/job/Orla-TX/Plant-Operator--Shift-Work-Available-_R9310) — **ONEOK** · Orla, TX
 - [RN, Charge Nurse, Recovery PACU](https://saintfrancis.wd115.myworkdayjobs.com/en-US/External/job/Yale-Campus---Hospital/RN--Charge-Nurse--Recovery-PACU_JR24337) — **Saint Francis Health System** · Yale Campus - Hospital
@@ -2557,5 +2571,11 @@ Removed postings: **1276**
 
 ## Sources that need attention
 
+- **Simmons Bank** (`simmons_bank`): SourceFetchError: HTTP 429 from https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs
 - **Airgas** (`airgas`): SourceFetchError: HTTP 429 from https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirgasExternalCareer/jobs
+- **UMB Bank** (`umb_bank`): SourceFetchError: HTTP 429 from https://umb.wd1.myworkdayjobs.com/wday/cxs/umb/UMBExternal/jobs
+- **Walmart** (`walmart`): SourceFetchError: HTTP 429 from https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs
+- **Tyson Foods** (`tyson_foods`): SourceFetchError: HTTP 429 from https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN1/jobs
+- **Saint Francis Health System** (`saint_francis_health_system`): SourceFetchError: HTTP 429 from https://saintfrancis.wd115.myworkdayjobs.com/wday/cxs/saintfrancis/External/jobs
+- **George's Inc.** (`georges`): SourceFetchError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs
 - **Ingredion** (`ingredion`): SourceFetchError: HTTP 429 from https://ingredion.wd1.myworkdayjobs.com/wday/cxs/ingredion/IngredionCareers/jobs
